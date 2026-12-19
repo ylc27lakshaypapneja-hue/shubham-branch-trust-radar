@@ -1,0 +1,652 @@
+{
+  "fetchedAt": "2026-12-19T07:42:00.666295+00:00",
+  "appId": "com.nucleus.finnone.mobile.shubham.mserve.eng",
+  "title": "Shubham mServe",
+  "score": 3.1485147,
+  "ratings": 134,
+  "reviewsCount": 63,
+  "installs": "10,000+",
+  "realInstalls": 33177,
+  "version": "Varies with device",
+  "updated": null,
+  "histogram": [
+    53,
+    7,
+    3,
+    3,
+    65
+  ],
+  "collectedReviewsCount": 63,
+  "reviews": [
+    {
+      "reviewId": "play-0001",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-17T18:27:44",
+      "content": "This app is practically useless for tracking a loan. It shows basic details everyone already knows—rate type, disbursal date, due date, and balance installments—while hiding what matters most: \"Principle Outstanding\" and \"Future Principle\" are both masked as \"XXXXX\". Previously these were visible. Without the pending balance, borrowers can't verify if EMIs are updating. Support even asks Rs. 590 for a certificate just to check it. Please unhide the live pending balance in the summary screen.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0002",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-14T15:08:20",
+      "content": "very good app for customer support",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0003",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-10T10:38:24",
+      "content": "ye shubham finance bahut bekar hai, iska staff commission leta hai tabhi loan krega , agr 5-7 percent loan ka commission ni doge to loan approve ni krwayege, or agr commission dedo to poora kaam krwa dengey mene 8 lakh ke loan pr 60,000 amount ka commission shubham finance ke staff ko diya hai apne loan pr or ye meri majboori thi , or loan karne se phle khte hai ki aapko subsidy dilayenge pr ,koi subsidy ni dilate apna paisa khaa lete hai or kuch ni , staff cheq le lete hai phle hi",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0004",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": null,
+      "at": "2026-12-09T17:17:44",
+      "content": "Good app to support",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0005",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": null,
+      "at": "2026-12-09T16:40:00",
+      "content": "Great experience 😃",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0006",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": null,
+      "at": "2026-12-09T16:32:00",
+      "content": "amazing app",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0007",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-09T11:26:51",
+      "content": "very useful app. recommende to use",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0008",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-09T11:22:57",
+      "content": "Very Good App for customer, live loan detail available",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0009",
+      "score": 1,
+      "thumbsUpCount": 4,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-05T16:27:15",
+      "content": "very bad service customer support not connected any time, Loan agents also busy they are not pic any calls.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0010",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.6.3",
+      "at": "2026-12-05T15:31:34",
+      "content": "very very bat",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0011",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-11-02T16:16:42",
+      "content": "exilencee",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0012",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-10-30T12:58:49",
+      "content": "sab se bekaar bank hai pura staff paise leta hai nd loan karta nahi mujhe 5months ghumaya paise leye nd last mai koi bi reason deke mana karta nd paise pure leye totally fraud hai scam hai nd staff bikul corporate nahi karta mere ghar ki puri condition kharab kardi plzz es bank se kabhi loan naah lee nahi kabhi es bank ke scam mai aye 5months hume ghumaya than bola ab nahi payega paise lene ke baad",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0013",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-10-28T19:41:37",
+      "content": "worst has server never works",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0014",
+      "score": 2,
+      "thumbsUpCount": 7,
+      "appVersion": "6.5.5.3",
+      "at": "2026-10-05T13:53:33",
+      "content": "Please add Repayment Payment, Download your own schedule statement, SOA and many more options in application.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0015",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-10-04T23:40:36",
+      "content": "very bad experience with this finance, they are yearly increase ROI and not follow RBI REPO rate system. it's monopoly bank.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0016",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-10-01T21:35:18",
+      "content": "these fraud are using my cibil account and make my cibil low",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0017",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-09-25T17:09:03",
+      "content": "frauds pls don't take loans if your taking loan pls see the documents otherwise they will cheat you",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0018",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.3",
+      "at": "2026-09-23T05:41:59",
+      "content": "Pathetic application with no details of outstanding loan. No statement, not any other documents we can download. They all are taking money for all documents request which is pathetic. Changing interest rates any time. Do not take any loan from this housing finance.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0019",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": null,
+      "at": "2026-09-16T23:03:52",
+      "content": "very worst Housing Finance and Bad Service",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0020",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-09-04T12:05:01",
+      "content": "bakvas Application",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0021",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": null,
+      "at": "2026-08-05T19:27:46",
+      "content": "Good",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0022",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-08-03T21:26:58",
+      "content": "app not open many time error show",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0023",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-07-30T13:57:45",
+      "content": "good",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0024",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": null,
+      "at": "2026-07-22T16:39:31",
+      "content": "Fraud krte hai shubham finance wale koi bhi inse loan na lai",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0025",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-07-05T01:21:48",
+      "content": "worst app not working",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0026",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-06-17T00:09:58",
+      "content": "worst application, worst service and worst bank ever. The government needs to stake strict action against these types of NBFC",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0027",
+      "score": 1,
+      "thumbsUpCount": 12,
+      "appVersion": "6.5.5.3",
+      "at": "2026-06-04T14:44:12",
+      "content": "Very disappointing experience. Before approving the loan, the staff were very polite, but their attitude changed afterward. There were too many charges, and I was even asked to pay commission for transferring funds. Getting information about my loan was difficult, and customer support was often rude and unhelpful. I would not recommend Subham Finance based on my experience. sabsa ghatiya company hai",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0028",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-05-16T11:53:32",
+      "content": "always shows noconnection or please wait for sometime very bad service",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0029",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": null,
+      "at": "2026-05-09T17:13:58",
+      "content": "not login apps this app only show please try again",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0030",
+      "score": 2,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-05-09T11:01:32",
+      "content": "Good",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0031",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": null,
+      "at": "2026-05-04T21:27:33",
+      "content": "castumar saport no reply 😭 bahut ghatya sarvis hai 🥵",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0032",
+      "score": 1,
+      "thumbsUpCount": 3,
+      "appVersion": null,
+      "at": "2026-05-02T15:46:43",
+      "content": "don't take any loan from this company",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0033",
+      "score": 1,
+      "thumbsUpCount": 8,
+      "appVersion": "6.5.5.3",
+      "at": "2026-04-27T18:33:18",
+      "content": "“Very poor experience with Shubham Housing Development Finance Company. Non-transparent charges, no proper receipts, and continuous pressure for additional payments. Even after multiple emails and escalations, no response has been provided. Highly unprofessional service.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0034",
+      "score": 1,
+      "thumbsUpCount": 4,
+      "appVersion": "6.5.5.3",
+      "at": "2026-04-21T19:47:56",
+      "content": "Shubham Housing Finance is a third class finance where the customer has to pay for every service. The employees there do not treat the customer properly and talk sweetly while making loans.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0035",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-04-04T15:11:59",
+      "content": "poor servise",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0036",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-03-13T17:21:46",
+      "content": "very bad service",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0037",
+      "score": 5,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-03-12T20:38:39",
+      "content": "very good",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0038",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2026-03-11T21:56:57",
+      "content": "too bad",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0039",
+      "score": 5,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.3",
+      "at": "2026-03-11T00:13:47",
+      "content": "app working well and one problem loan statement not available in this app so I suggest statement option please available in your app Thank you so much Subham housing finance private limited company.❤️",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0040",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.3",
+      "at": "2026-03-05T15:54:10",
+      "content": "Ghatiya bank h Koi support nhi h loan lene k bad jhuut bolte h Loan loge to fasoge",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0041",
+      "score": 1,
+      "thumbsUpCount": 4,
+      "appVersion": "6.5.5.3",
+      "at": "2026-03-05T13:10:48",
+      "content": "logo ko lutne ke kaam karte hai uttrakhand haridwar me aur bhut hi bekar service hai jhooth bolte hai inke argent",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0042",
+      "score": 5,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-25T12:42:54",
+      "content": "good experience",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0043",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-25T08:58:55",
+      "content": "worst app very slow",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0044",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-23T17:29:36",
+      "content": "not working aap",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0045",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": null,
+      "at": "2026-02-23T10:52:44",
+      "content": "always fail to open",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0046",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-23T07:43:57",
+      "content": "not working",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0047",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-21T08:39:00",
+      "content": "not open app ....",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0048",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-20T14:38:38",
+      "content": "loading problem",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0049",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-14T13:25:09",
+      "content": "third class app",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0050",
+      "score": 1,
+      "thumbsUpCount": 7,
+      "appVersion": "6.5.5.3",
+      "at": "2026-02-04T14:18:08",
+      "content": "“I’ve been trying to open this app since last month, but it won’t open and keeps saying ‘Please try again later.’”",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0051",
+      "score": 1,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.3",
+      "at": "2025-12-22T20:06:24",
+      "content": "worst app sometimes my own details not showing, when i want to update address showing only aadhar option after update open app asking me to update but aap is already updated then asking again",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0052",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.2",
+      "at": "2025-12-06T20:19:02",
+      "content": "worst service",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0053",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-20T18:31:27",
+      "content": "no working this app not working",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0054",
+      "score": 1,
+      "thumbsUpCount": 2,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-20T15:52:41",
+      "content": "app is not open error",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0055",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-19T20:42:53",
+      "content": "ek bar open hone ke baad, ab app open hi nahi ho raha h, it is showing something went wrong everytime",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0056",
+      "score": 1,
+      "thumbsUpCount": 3,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-19T20:34:21",
+      "content": "very poor not opend",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0057",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-19T18:30:10",
+      "content": "useless app open ni hundi",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0058",
+      "score": 1,
+      "thumbsUpCount": 3,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-19T08:56:40",
+      "content": "this app is not working this worst app and no facility proper and no maintain app click one aap not open",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0059",
+      "score": 3,
+      "thumbsUpCount": 0,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-18T17:23:34",
+      "content": "app open hi nahin ho raha hai download karne ke bad",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0060",
+      "score": 1,
+      "thumbsUpCount": 1,
+      "appVersion": null,
+      "at": "2025-11-18T08:42:51",
+      "content": "it's just freeze and gets close again and again just frustrated from these app pls don't use these",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0061",
+      "score": 5,
+      "thumbsUpCount": 1,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-17T11:33:37",
+      "content": "very nice",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0062",
+      "score": 1,
+      "thumbsUpCount": 7,
+      "appVersion": "6.5.5.2",
+      "at": "2025-11-15T15:46:13",
+      "content": "too much slow while loading the app and taking time to proceed to the next step.",
+      "hasReply": false,
+      "replyAt": null
+    },
+    {
+      "reviewId": "play-0063",
+      "score": 5,
+      "thumbsUpCount": 4,
+      "appVersion": "6.5.5.2",
+      "at": "2025-10-31T14:30:34",
+      "content": "nice app",
+      "hasReply": false,
+      "replyAt": null
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Branch Trust Radar — 227-Branch Live Public Audit</title>
+  <meta name="description" content="Independent public-data branch trust, Google Maps hygiene, and M Serve Play Store audit across all 227 Shubham Housing Finance branches in India." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="assets/styles.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <!-- Top Navy Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="eyebrow-row">
+          <span class="eyebrow-pill">Executive Audit · CEO / COO / CRO</span>
+          <span class="eyebrow-muted">Shubham Housing Development Finance Co. Ltd.</span>
+        </div>
+        <h1>Shubham Branch Trust Radar</h1>
+        <p class="header-byline">
+          100% Live Public Data across all 227 branches &amp; M Serve App · Built by <strong>Lakshay Papneja</strong> ·
+          <a href="mailto:thefinancialnerds@gmail.com">thefinancialnerds@gmail.com</a> ·
+          <a href="https://lakshaypapneja.me" target="_blank" rel="noopener noreferrer">lakshaypapneja.me</a>
+        </p>
+      </div>
+      <div class="header-right">
+        <div class="snapshot-pills">
+          <div class="meta-pill">
+            <span class="meta-label">Data Pull</span>
+            <strong class="meta-value mono" id="pull-date">—</strong>
+          </div>
+          <div class="meta-pill">
+            <span class="meta-label">Official Branches</span>
+            <strong class="meta-value mono" id="meta-branches">227</strong>
+          </div>
+        </div>
+        <button id="btn-download-pdf" class="btn-primary no-print" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download PDF Summary
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Independent Disclaimer Strip -->
+  <div class="provenance-bar">
+    <div class="container provenance-inner" id="provenance-strip">
+      <span><strong>Independent Public-Data Audit:</strong> Not affiliated with or endorsed by Shubham Housing Development Finance Co. Ltd. Zero reviewer PII stored.</span>
+    </div>
+  </div>
+
+  <!-- 10-Second Executive Brief -->
+  <section class="exec-brief-wrap" aria-label="Executive Brief">
+    <div class="container">
+      <div class="exec-brief-card">
+        <div class="exec-brief-head">
+          <span class="exec-kicker">10-Second Executive Brief</span>
+          <span class="badge badge-live">100% LIVE PUBLIC DATA</span>
+        </div>
+        <div class="exec-bullets" id="exec-bullets">
+          <div class="exec-bullet">Loading live audit findings…</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPI Strip -->
+  <section class="container kpi-section" aria-label="Headline KPIs">
+    <div class="kpi-grid" id="headline-kpis"></div>
+  </section>
+
+  <!-- Tab Navigation -->
+  <nav class="tab-nav no-print" aria-label="Dashboard views">
+    <div class="container tab-list" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="hygiene" type="button">
+        <span class="tab-num">01</span>
+        <span>Maps Hygiene &amp; Hijacks</span>
+        <span class="tab-count danger" id="count-hygiene">—</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="branches" type="button">
+        <span class="tab-num">02</span>
+        <span>All 227 Branches &amp; Map</span>
+        <span class="tab-count" id="count-branches">227</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="themes" type="button">
+        <span class="tab-num">03</span>
+        <span>Conduct &amp; RBI Risk Themes</span>
+        <span class="tab-count warn" id="count-themes">6</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="playstore" type="button">
+        <span class="tab-num">04</span>
+        <span>M Serve App Friction</span>
+        <span class="tab-count danger" id="count-play">—</span>
+      </button>
+      <button class="tab-btn tab-right" role="tab" aria-selected="false" data-tab="methodology" type="button">
+        <span>Methodology &amp; Privacy</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container main-content">
+    <div id="load-error" class="alert-banner error hidden" role="alert"></div>
+
+    <!-- ================================================================ -->
+    <!-- TAB 1: MAPS HYGIENE & COMPETITOR HIJACKS                         -->
+    <!-- ================================================================ -->
+    <section id="tab-hygiene" class="tab-panel active" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2>1. Google Maps Visibility, Competitor Hijacks &amp; Phone Hygiene</h2>
+          <p class="section-sub">
+            Every official branch from <code>shubham.co/branch-network</code> audited against Google Places API (New) with a 35 km radius and strict brand verification.
+          </p>
+        </div>
+      </div>
+
+      <!-- Highlight Callout Cards -->
+      <div class="hygiene-grid">
+        <div class="card border-danger">
+          <div class="card-head">
+            <div>
+              <h3>Direct Competitor Hijacks (<span id="hijack-count">0</span> Branches)</h3>
+              <p class="card-sub">Searching Shubham's branch name + state on Google Maps returns a rival housing finance company.</p>
+            </div>
+            <span class="badge badge-danger">HIGH RISK</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table compact">
+              <thead>
+                <tr>
+                  <th>Official Shubham Branch</th>
+                  <th>State</th>
+                  <th>Returned Instead on Google Maps</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-hijacks"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card border-warn">
+          <div class="card-head">
+            <div>
+              <h3>Active Branches Marked CLOSED on Maps (<span id="closed-count">0</span>)</h3>
+              <p class="card-sub">Listed as active on <code>shubham.co</code>, yet Google Maps tells borrowers the branch is closed.</p>
+            </div>
+            <span class="badge badge-warn">FIX QUICKLY</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table compact">
+              <thead>
+                <tr>
+                  <th>Branch</th>
+                  <th>State</th>
+                  <th>Google Maps Status</th>
+                  <th>Reviews</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-closed"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Karnataka Blindspot + Unrelated Business Returns -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Unrelated Businesses Returned Instead of Shubham (<span id="unrelated-count">0</span> Branches — incl. 0/9 in Karnataka)</h3>
+            <p class="card-sub">Because no official Shubham listing exists locally, borrowers searching Google Maps land on unrelated businesses sharing the word "Shubham" (e.g., <em>Shubham Associates</em>, <em>Shubham Properties</em>, saree shops).</p>
+          </div>
+          <span class="badge badge-danger">KARNATAKA 0/9</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table compact">
+            <thead>
+              <tr>
+                <th>Official Shubham Branch</th>
+                <th>State</th>
+                <th>Pincode</th>
+                <th>Unrelated Business Returned on Maps</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-unrelated"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- State Coverage & Rating Chart -->
+      <div class="two-col-charts">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>State-Wise Google Maps Coverage (227 Branches)</h3>
+              <p class="card-sub">Unique verified local listing vs missing/broken/duplicate per state.</p>
+            </div>
+          </div>
+          <div class="chart-box tall">
+            <canvas id="chart-state-coverage"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Worst-Rated Branches (≥ 5 Google Maps Reviews)</h3>
+              <p class="card-sub">Highest-signal problem branches ranked by Google Maps star rating.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table compact">
+              <thead>
+                <tr>
+                  <th>Branch</th>
+                  <th>State</th>
+                  <th>Rating</th>
+                  <th>Reviews</th>
+                  <th>Phone</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-worst"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 2: ALL 227 BRANCHES & INTERACTIVE INDIA MAP                  -->
+    <!-- ================================================================ -->
+    <section id="tab-branches" class="tab-panel" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2>2. National Branch Table &amp; Interactive India Map (All 227)</h2>
+          <p class="section-sub">Click any map pin or table row to inspect branch Maps status, phone hygiene, and anonymized verbatim reviews.</p>
+        </div>
+        <button id="btn-export-csv" class="btn-secondary no-print" type="button">Export Filtered CSV</button>
+      </div>
+
+      <!-- Leaflet Map -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Pan-India Branch Trust Map (227 Official Coordinates)</h3>
+            <p class="card-sub">Color-coded by Google Maps status and rating band.</p>
+          </div>
+          <div class="map-legend">
+            <span><i class="dot dot-green"></i> Healthy (≥3.8★)</span>
+            <span><i class="dot dot-amber"></i> Watch (2.5–3.7★)</span>
+            <span><i class="dot dot-red"></i> Critical (&lt;2.5★)</span>
+            <span><i class="dot dot-blue"></i> 0 Reviews</span>
+            <span><i class="dot dot-slate"></i> Missing / Broken / Closed</span>
+          </div>
+        </div>
+        <div id="india-map" class="map-container"></div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="card">
+        <div class="filter-bar no-print">
+          <input type="search" id="filter-search" class="input-control" placeholder="Search branch, city, pincode, or state…" />
+          <select id="filter-state" class="select-control">
+            <option value="">All 13 States</option>
+          </select>
+          <select id="filter-hygiene" class="select-control">
+            <option value="">All Maps Statuses</option>
+            <option value="critical_rating">Critical Rating (&lt;2.5★)</option>
+            <option value="watch_rating">Watch Rating (2.5–3.7★)</option>
+            <option value="healthy">Healthy (≥3.8★)</option>
+            <option value="zero_reviews">Matched — 0 Reviews</option>
+            <option value="competitor_hijack">Competitor Hijack</option>
+            <option value="unrelated_business">Unrelated Business</option>
+            <option value="distant_fallback">Distant Fallback (&gt;35 km)</option>
+            <option value="shared_listing">Shared / Duplicate Listing</option>
+            <option value="marked_closed">Marked CLOSED on Maps</option>
+          </select>
+          <select id="filter-phone" class="select-control">
+            <option value="">All Phone Statuses</option>
+            <option value="missing">Missing Phone</option>
+            <option value="official_tollfree">Official Toll-Free</option>
+            <option value="official_whatsapp">Official WhatsApp</option>
+            <option value="mobile_number">Mobile Number</option>
+            <option value="landline_or_other">Landline / Other</option>
+          </select>
+          <select id="filter-sort" class="select-control">
+            <option value="reviews_desc">Sort: Most Reviews</option>
+            <option value="rating_asc">Sort: Lowest Rating</option>
+            <option value="rating_desc">Sort: Highest Rating</option>
+            <option value="name_asc">Sort: Branch A–Z</option>
+          </select>
+        </div>
+        <div class="table-meta-row">
+          <span id="table-showing-count">Showing 227 of 227 branches</span>
+          <span class="hint-text">Click any row to view anonymized reviews &amp; Google Maps link</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Branch</th>
+                <th>State</th>
+                <th>Maps Status</th>
+                <th>Rating</th>
+                <th>Reviews</th>
+                <th>Phone Hygiene</th>
+                <th>Top 1–2★ Theme</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-branches"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 3: CONDUCT & RBI RISK THEMES                                 -->
+    <!-- ================================================================ -->
+    <section id="tab-themes" class="tab-panel" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2>3. Cross-Channel Conduct &amp; RBI Risk Themes (1–2★ Reviews)</h2>
+          <p class="section-sub">
+            Every negative text review across Google Maps (sampled branch reviews) and Google Play Store (M Serve) classified into 6 housing-finance conduct and regulatory themes.
+          </p>
+        </div>
+      </div>
+
+      <div class="rbi-callout">
+        <strong>Regulatory Hook — RBI Sept 2023 Title Deed Directive:</strong> Regulated Entities (including HFCs) must release original immovable property documents within <strong>30 days of full loan repayment</strong> or compensate borrowers at <strong>₹5,000 per day of delay</strong>. Public reviews already flag NOC and original document release friction across Shubham branches.
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>1–2★ Complaint Volume by Theme (Google Maps vs M Serve Play Store)</h3>
+            <p class="card-sub">Note: a single review may mention more than one theme (e.g., upfront fee + unresponsive staff).</p>
+          </div>
+        </div>
+        <div class="chart-box">
+          <canvas id="chart-themes"></canvas>
+        </div>
+      </div>
+
+      <div class="themes-grid" id="themes-cards"></div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 4: M SERVE APP FRICTION (PLAY STORE)                         -->
+    <!-- ================================================================ -->
+    <section id="tab-playstore" class="tab-panel" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2>4. Digital App Friction — M Serve (Google Play Store)</h2>
+          <p class="section-sub">
+            Live pull of all public Google Play reviews for <code>com.nucleus.finnone.mobile.shubham.mserve.eng</code>. Reviewer names stripped; phone numbers and loan IDs redacted.
+          </p>
+        </div>
+      </div>
+
+      <div class="kpi-grid four-col" id="play-kpis"></div>
+
+      <div class="two-col-charts">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Quarterly Average Rating &amp; Review Volume</h3>
+              <p class="card-sub">Average star rating per quarter across all 63 public written reviews.</p>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="chart-play-trend"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Rating Distribution (All 134 Play Store Ratings)</h3>
+              <p class="card-sub">Bimodal split — written reviews skew heavily 1★ (73%) with 0% developer replies.</p>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="chart-play-hist"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Fixes -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Top 5 Immediate Digital Quick Wins</h3>
+            <p class="card-sub">High-leverage fixes directly grounded in the 63 live M Serve reviews.</p>
+          </div>
+        </div>
+        <div class="fixes-grid">
+          <div class="fix-card">
+            <span class="fix-num">01</span>
+            <h4>Turn On Play Store Replies (0% → 100%)</h4>
+            <p>Zero out of 63 written reviews have a response. Replying to every 1★ review with a direct escalation handle + toll-free <code>1800-258-2225</code> immediately signals accountability.</p>
+          </div>
+          <div class="fix-card">
+            <span class="fix-num">02</span>
+            <h4>Fix Login / OTP &amp; Registration Loop</h4>
+            <p>The #1 digital complaint (23 mentions) is borrowers unable to log in, register their loan account number, or receive OTPs after app updates.</p>
+          </div>
+          <div class="fix-card">
+            <span class="fix-num">03</span>
+            <h4>Self-Serve Statement &amp; NOC Tracker</h4>
+            <p>Expose real-time principal/interest ledger, EMI payment receipts, and a transparent post-closure document release countdown inside M Serve.</p>
+          </div>
+          <div class="fix-card">
+            <span class="fix-num">04</span>
+            <h4>Instant UPI Payment Reconciliation</h4>
+            <p>Multiple 1★ reviews report EMI debited via UPI/app but not reflected in loan balance, triggering unwarranted bounce calls.</p>
+          </div>
+          <div class="fix-card">
+            <span class="fix-num">05</span>
+            <h4>In-App Branch Escalation Matrix</h4>
+            <p>Let borrowers escalate unresponsive field officers directly to Regional Manager / Nodal Officer instead of venting on public Play Store &amp; Google Maps.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Searchable Play Store Feed -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>All 63 Anonymized M Serve Reviews</h3>
+            <p class="card-sub">Filter by star rating or search keyword.</p>
+          </div>
+          <div class="inline-filters no-print">
+            <input type="search" id="play-search" class="input-control small" placeholder="Search app reviews…" />
+            <select id="play-star-filter" class="select-control small">
+              <option value="">All Stars</option>
+              <option value="1">1★ Only</option>
+              <option value="2">2★ Only</option>
+              <option value="3">3★ Only</option>
+              <option value="4">4★ Only</option>
+              <option value="5">5★ Only</option>
+            </select>
+          </div>
+        </div>
+        <div class="reviews-list" id="play-reviews-list"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 5: METHODOLOGY & PRIVACY                                     -->
+    <!-- ================================================================ -->
+    <section id="tab-methodology" class="tab-panel" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2>5. Methodology, Sampling &amp; Privacy Verification</h2>
+          <p class="section-sub">Complete transparency on how every number on this dashboard was collected, matched, deduplicated, and anonymized.</p>
+        </div>
+      </div>
+
+      <div class="method-grid">
+        <div class="card">
+          <h3>Data Sources</h3>
+          <ul class="clean-list">
+            <li><strong>Official Branch Directory:</strong> Scraped directly from <code>https://www.shubham.co/branch-network</code> — 227 active branches across 13 states with official coordinates and pincodes.</li>
+            <li><strong>Google Maps Audit:</strong> Queried via Google Places API (New) <code>places:searchText</code> with a 20 km location bias around each branch's official coordinates.</li>
+            <li><strong>Google Play Store:</strong> Pulled live via <code>google-play-scraper</code> for <code>com.nucleus.finnone.mobile.shubham.mserve.eng</code> (India / English).</li>
+            <li><strong>Official Contact Baseline:</strong> Verified toll-free <code>1800-258-2225</code> and WhatsApp <code>7048951418</code> from <code>shubham.co</code>.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Strict Brand Verification &amp; Deduplication</h3>
+          <ul class="clean-list">
+            <li><strong>Brand Regex Filter:</strong> A Places match is only accepted if the listing title matches <code>/shubham.*(housing|finance|home loan|shdfc|development)/i</code>. This prevented false positives like <em>Shubham Associates</em> (186 reviews, Bengaluru) or <em>Shubham Properties</em> from inflating Shubham's metrics.</li>
+            <li><strong>Distance Guardrail:</strong> Listings more than 35 km from the official branch coordinates are flagged as <code>Distant Fallback</code> rather than credited to the local branch.</li>
+            <li><strong>Zero Double-Counting:</strong> When multiple official branches resolve to the same Google Place ID (e.g., Gurgaon branch + Gurgaon Head Office), review counts are counted once.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Sampling Limitations</h3>
+          <ul class="clean-list">
+            <li>Google Places API (New) returns exact total <code>userRatingCount</code> and lifetime <code>rating</code> per listing, plus up to 5 featured text reviews per place (245 sampled Maps reviews fetched).</li>
+            <li>Review counts reflect public Google Maps and Play Store feedback only — they are not official internal Shubham NPS or RBI Ombudsman metrics.</li>
+            <li>Theme classification uses deterministic housing-finance keyword rules applied to 1–2★ text reviews.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Privacy &amp; Zero-PII Guarantee</h3>
+          <ul class="clean-list">
+            <li>Zero reviewer names, Google profile URLs, avatars, or user IDs are stored anywhere in <code>data/</code>.</li>
+            <li>All email addresses, 10-digit Indian mobile numbers, and 10+ digit loan/account IDs are automatically redacted to <code>[email]</code>, <code>[phone]</code>, and <code>[id]</code> during collection.</li>
+            <li>Static zero-backend architecture: all data lives in <code>data/dashboard-data.json</code> with no tracking scripts or external database calls.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Branch Detail Drawer / Modal -->
+  <div id="branch-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-branch-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <h3 id="modal-branch-title">Branch Name</h3>
+          <p id="modal-branch-sub" class="modal-sub"></p>
+        </div>
+        <button id="modal-close" class="btn-icon" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Shubham Branch Trust Radar · Independent Public-Data Analysis · Prepared by Lakshay Papneja</span>
+      <span>Not affiliated with, sponsored by, or endorsed by Shubham Housing Development Finance Company Limited.</span>
+    </div>
+  </footer>
+</body>
+</html>

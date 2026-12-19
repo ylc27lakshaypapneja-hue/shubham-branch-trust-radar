@@ -1,0 +1,566 @@
+{
+  "generatedAt": "2026-12-19T07:43:43.912Z",
+  "branchNetwork": {
+    "officialTotal": 227,
+    "statusCounts": {
+      "matched": 171,
+      "fallback_distant": 38,
+      "competitor_or_unrelated": 18
+    },
+    "uniqueMatchedListings": 140,
+    "sharedDuplicateMatches": 31,
+    "distantFallbackCount": 38,
+    "competitorReturnedCount": 18,
+    "notFoundCount": 0,
+    "closedListingsCount": 6,
+    "closedListings": [
+      {
+        "branchName": "Gwalior",
+        "state": "Madhya Pradesh",
+        "businessStatus": "CLOSED_PERMANENTLY"
+      },
+      {
+        "branchName": "Ahmednagar",
+        "state": "Maharashtra",
+        "businessStatus": "CLOSED_PERMANENTLY"
+      },
+      {
+        "branchName": "Latur",
+        "state": "Maharashtra",
+        "businessStatus": "CLOSED_TEMPORARILY"
+      },
+      {
+        "branchName": "Nandurbar",
+        "state": "Maharashtra",
+        "businessStatus": "CLOSED_PERMANENTLY"
+      },
+      {
+        "branchName": "Amritsar",
+        "state": "Punjab",
+        "businessStatus": "CLOSED_PERMANENTLY"
+      },
+      {
+        "branchName": "Patiala",
+        "state": "Punjab",
+        "businessStatus": "CLOSED_PERMANENTLY"
+      }
+    ],
+    "phoneCounts": {
+      "official_tollfree": 93,
+      "official_whatsapp": 4,
+      "missing": 40,
+      "mobile_number": 2,
+      "landline_or_other": 1
+    }
+  },
+  "mapsReviews": {
+    "totalDeduplicatedReviews": 436,
+    "weightedAvgRating": 2.68,
+    "simpleAvgRating": 2.84,
+    "ratedListingsCount": 99,
+    "reviewBuckets": {
+      "0": 41,
+      "1-5": 85,
+      "6-15": 12,
+      "16-50": 1,
+      "51+": 1
+    },
+    "sampledTextReviewsTotal": 245,
+    "sampledNegTextReviews": 103,
+    "topByVolume": [
+      {
+        "branchName": "Gurgaon",
+        "state": "Haryana",
+        "mapsName": "Shubham Housing Finance - Head Office",
+        "rating": 2.7,
+        "reviews": 146,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Greater Noida",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Development Finance CO. - Noida",
+        "rating": 2.4,
+        "reviews": 17,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Belapur",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Belapur",
+        "rating": 1.3,
+        "reviews": 13,
+        "phoneStatus": "missing"
+      },
+      {
+        "branchName": "Ahmedabad",
+        "state": "Gujarat",
+        "mapsName": "Shubham Housing Finance - Ahmedabad",
+        "rating": 1,
+        "reviews": 11,
+        "phoneStatus": "missing"
+      },
+      {
+        "branchName": "Najafgarh",
+        "state": "Delhi / NCR",
+        "mapsName": "Shubham Housing Finance - Dwarka Mor, Delhi",
+        "rating": 2.7,
+        "reviews": 9,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Burari",
+        "state": "Delhi / NCR",
+        "mapsName": "Shubham Housing Finance - Burari",
+        "rating": 2.1,
+        "reviews": 9,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Mahavir Enclave",
+        "state": "Delhi / NCR",
+        "mapsName": "Shubham Housing Finance - Mangolpuri, New Delhi",
+        "rating": 2.4,
+        "reviews": 9,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Badlapur",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Badlapur",
+        "rating": 1.6,
+        "reviews": 7,
+        "phoneStatus": "missing"
+      },
+      {
+        "branchName": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "mapsName": "Shubham Housing Finance - West Tambaram, Chennai",
+        "rating": 2.1,
+        "reviews": 7,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Lucknow",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Finance - Lucknow",
+        "rating": 2.4,
+        "reviews": 7,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Gomti Nagar, Lucknow",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Finance - Ayodhya Road, Lucknow",
+        "rating": 3.3,
+        "reviews": 7,
+        "phoneStatus": "missing"
+      },
+      {
+        "branchName": "Lucknow - IIM Road",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Finance - IIM Road, Lucknow",
+        "rating": 3.7,
+        "reviews": 7,
+        "phoneStatus": "missing"
+      },
+      {
+        "branchName": "Nagpur - C.A.Road",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Nagpur",
+        "rating": 1,
+        "reviews": 6,
+        "phoneStatus": "official_tollfree"
+      },
+      {
+        "branchName": "Vasai",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Vasai",
+        "rating": 2.8,
+        "reviews": 6,
+        "phoneStatus": "missing"
+      },
+      {
+        "branchName": "Kalyan",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Kalyan",
+        "rating": 1,
+        "reviews": 5,
+        "phoneStatus": "official_tollfree"
+      }
+    ],
+    "worstRated": [
+      {
+        "branchName": "Ahmedabad",
+        "state": "Gujarat",
+        "mapsName": "Shubham Housing Finance - Ahmedabad",
+        "rating": 1,
+        "reviews": 11
+      },
+      {
+        "branchName": "Nagpur - C.A.Road",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Nagpur",
+        "rating": 1,
+        "reviews": 6
+      },
+      {
+        "branchName": "Kalyan",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Kalyan",
+        "rating": 1,
+        "reviews": 5
+      },
+      {
+        "branchName": "Belapur",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Belapur",
+        "rating": 1.3,
+        "reviews": 13
+      },
+      {
+        "branchName": "Badlapur",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Badlapur",
+        "rating": 1.6,
+        "reviews": 7
+      },
+      {
+        "branchName": "Burari",
+        "state": "Delhi / NCR",
+        "mapsName": "Shubham Housing Finance - Burari",
+        "rating": 2.1,
+        "reviews": 9
+      },
+      {
+        "branchName": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "mapsName": "Shubham Housing Finance - West Tambaram, Chennai",
+        "rating": 2.1,
+        "reviews": 7
+      },
+      {
+        "branchName": "Greater Noida",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Development Finance CO. - Noida",
+        "rating": 2.4,
+        "reviews": 17
+      },
+      {
+        "branchName": "Mahavir Enclave",
+        "state": "Delhi / NCR",
+        "mapsName": "Shubham Housing Finance - Mangolpuri, New Delhi",
+        "rating": 2.4,
+        "reviews": 9
+      },
+      {
+        "branchName": "Lucknow",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Finance - Lucknow",
+        "rating": 2.4,
+        "reviews": 7
+      },
+      {
+        "branchName": "Gurgaon",
+        "state": "Haryana",
+        "mapsName": "Shubham Housing Finance - Head Office",
+        "rating": 2.7,
+        "reviews": 146
+      },
+      {
+        "branchName": "Najafgarh",
+        "state": "Delhi / NCR",
+        "mapsName": "Shubham Housing Finance - Dwarka Mor, Delhi",
+        "rating": 2.7,
+        "reviews": 9
+      },
+      {
+        "branchName": "Vasai",
+        "state": "Maharashtra",
+        "mapsName": "Shubham Housing Finance - Vasai",
+        "rating": 2.8,
+        "reviews": 6
+      },
+      {
+        "branchName": "Gomti Nagar, Lucknow",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Finance - Ayodhya Road, Lucknow",
+        "rating": 3.3,
+        "reviews": 7
+      },
+      {
+        "branchName": "Saharanpur",
+        "state": "Uttar Pradesh",
+        "mapsName": "Shubham Housing Finance - Saharanpur",
+        "rating": 3.4,
+        "reviews": 5
+      }
+    ]
+  },
+  "playStore": {
+    "appId": "com.nucleus.finnone.mobile.shubham.mserve.eng",
+    "title": "Shubham mServe",
+    "score": 3.15,
+    "ratingsTotal": 134,
+    "reviewsMetaCount": 63,
+    "collectedTextReviews": 63,
+    "installs": "10,000+",
+    "histogram": [
+      53,
+      7,
+      3,
+      3,
+      65
+    ],
+    "collectedScoreDist": {
+      "1": 46,
+      "2": 2,
+      "3": 1,
+      "5": 14
+    },
+    "repliedCount": 0,
+    "negTextReviews": 48
+  },
+  "competitorHijacks": [
+    {
+      "branchName": "Preet Vihar",
+      "state": "Delhi / NCR",
+      "returnedInstead": "Shubham"
+    },
+    {
+      "branchName": "Gandhidham",
+      "state": "Gujarat",
+      "returnedInstead": "SHUBHAM FINANCIAL SERVICES"
+    },
+    {
+      "branchName": "Bengaluru-Attibele",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Bengaluru-HSR Layout",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Bengaluru-Hoskote",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Bengaluru-Kengeri",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Bengaluru-Nelamangala",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Bengaluru-Peenya",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Bengaluru-Yelahanka",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Mysore",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Properties"
+    },
+    {
+      "branchName": "Ramanagar",
+      "state": "Karnataka",
+      "returnedInstead": "Shubham Associates"
+    },
+    {
+      "branchName": "Chhatrapati Sambhajinagar",
+      "state": "Maharashtra",
+      "returnedInstead": "Shubham Industries"
+    },
+    {
+      "branchName": "Deoli",
+      "state": "Rajasthan",
+      "returnedInstead": "Ummeed Housing Finance Pvt. Ltd - Deoli"
+    },
+    {
+      "branchName": "Rajsamand",
+      "state": "Rajasthan",
+      "returnedInstead": "Ummeed Housing Finance Pvt Ltd - Rajsamand"
+    },
+    {
+      "branchName": "Udaipur",
+      "state": "Rajasthan",
+      "returnedInstead": "Shubham Properties"
+    },
+    {
+      "branchName": "Theni",
+      "state": "Tamil Nadu",
+      "returnedInstead": "Aham Housing Finance Limited - Theni"
+    },
+    {
+      "branchName": "Raebareli",
+      "state": "Uttar Pradesh",
+      "returnedInstead": "Grihum Housing Finance Limited - Home Loan Raebareli"
+    },
+    {
+      "branchName": "Shahjahanpur",
+      "state": "Uttar Pradesh",
+      "returnedInstead": "Grihum Housing Finance Limited - Home Loan Shahjahanpur"
+    }
+  ],
+  "themeSummary": [
+    {
+      "id": "staff_conduct_support",
+      "label": "Rude Staff / Unresponsive Support / Conduct",
+      "mapsNegCount": 36,
+      "playNegCount": 6,
+      "totalNegCount": 42
+    },
+    {
+      "id": "app_tech_friction",
+      "label": "App / Login / OTP / Payment Technical Glitches",
+      "mapsNegCount": 5,
+      "playNegCount": 23,
+      "totalNegCount": 28
+    },
+    {
+      "id": "upfront_fees",
+      "label": "Upfront / Filing / Processing Fees & Non-Refund",
+      "mapsNegCount": 15,
+      "playNegCount": 7,
+      "totalNegCount": 22
+    },
+    {
+      "id": "interest_rate_terms",
+      "label": "Interest Rate Hike / EMI / Terms Mismatch",
+      "mapsNegCount": 17,
+      "playNegCount": 4,
+      "totalNegCount": 21
+    },
+    {
+      "id": "delays_disbursement",
+      "label": "Disbursement & Loan Processing Delays",
+      "mapsNegCount": 10,
+      "playNegCount": 3,
+      "totalNegCount": 13
+    },
+    {
+      "id": "property_docs_noc",
+      "label": "Property Papers / NOC / Loan Closure Delays",
+      "mapsNegCount": 4,
+      "playNegCount": 1,
+      "totalNegCount": 5
+    }
+  ],
+  "stateRows": [
+    {
+      "state": "Maharashtra",
+      "officialBranches": 34,
+      "uniqueMatched": 26,
+      "missingOrBroken": 8,
+      "totalReviews": 69,
+      "weightedAvgRating": 2.14
+    },
+    {
+      "state": "Uttar Pradesh",
+      "officialBranches": 29,
+      "uniqueMatched": 23,
+      "missingOrBroken": 6,
+      "totalReviews": 69,
+      "weightedAvgRating": 2.98
+    },
+    {
+      "state": "Tamil Nadu",
+      "officialBranches": 27,
+      "uniqueMatched": 11,
+      "missingOrBroken": 16,
+      "totalReviews": 16,
+      "weightedAvgRating": 2.99
+    },
+    {
+      "state": "Delhi / NCR",
+      "officialBranches": 21,
+      "uniqueMatched": 14,
+      "missingOrBroken": 7,
+      "totalReviews": 51,
+      "weightedAvgRating": 2.41
+    },
+    {
+      "state": "Rajasthan",
+      "officialBranches": 21,
+      "uniqueMatched": 7,
+      "missingOrBroken": 14,
+      "totalReviews": 4,
+      "weightedAvgRating": 3.03
+    },
+    {
+      "state": "Madhya Pradesh",
+      "officialBranches": 17,
+      "uniqueMatched": 15,
+      "missingOrBroken": 2,
+      "totalReviews": 20,
+      "weightedAvgRating": 3.25
+    },
+    {
+      "state": "Gujarat",
+      "officialBranches": 16,
+      "uniqueMatched": 6,
+      "missingOrBroken": 10,
+      "totalReviews": 22,
+      "weightedAvgRating": 2.05
+    },
+    {
+      "state": "Telangana",
+      "officialBranches": 16,
+      "uniqueMatched": 8,
+      "missingOrBroken": 8,
+      "totalReviews": 8,
+      "weightedAvgRating": 3.13
+    },
+    {
+      "state": "Andhra Pradesh",
+      "officialBranches": 12,
+      "uniqueMatched": 10,
+      "missingOrBroken": 2,
+      "totalReviews": 12,
+      "weightedAvgRating": 3.93
+    },
+    {
+      "state": "Haryana",
+      "officialBranches": 12,
+      "uniqueMatched": 9,
+      "missingOrBroken": 3,
+      "totalReviews": 153,
+      "weightedAvgRating": 2.67
+    },
+    {
+      "state": "Karnataka",
+      "officialBranches": 9,
+      "uniqueMatched": 0,
+      "missingOrBroken": 9,
+      "totalReviews": 0,
+      "weightedAvgRating": null
+    },
+    {
+      "state": "Punjab",
+      "officialBranches": 8,
+      "uniqueMatched": 6,
+      "missingOrBroken": 2,
+      "totalReviews": 4,
+      "weightedAvgRating": 3
+    },
+    {
+      "state": "Uttarakhand",
+      "officialBranches": 5,
+      "uniqueMatched": 5,
+      "missingOrBroken": 0,
+      "totalReviews": 8,
+      "weightedAvgRating": 3.5
+    }
+  ]
+}
