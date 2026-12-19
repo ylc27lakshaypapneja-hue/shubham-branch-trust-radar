@@ -90,10 +90,11 @@ function renderAll() {
 
 function renderExecutiveBrief() {
   const { kpis } = DATA;
+  const avgPerMatched = (kpis.totalMapsReviews / kpis.uniqueMatched).toFixed(1);
   const bullets = [
     `<strong>${kpis.missingOrBroken} of ${kpis.officialBranches} branches (${kpis.missingOrBrokenPct}%)</strong> lack a unique local Google Maps listing — including <strong>0 of 9 in Karnataka</strong>, <strong>${kpis.competitorHijacksCount} returning direct competitors</strong> (Ummeed, Grihum, Aham), and <strong>${kpis.markedClosedCount} active branches marked CLOSED</strong>.`,
-    `National Google Maps rating is <strong>${kpis.weightedAvgRating}★ across ${kpis.totalMapsReviews} deduplicated reviews</strong> — led by Gurgaon Head Office at <strong>${kpis.gurgaonHORating}★ (${kpis.gurgaonHOReviews} reviews)</strong>, with Ahmedabad, Nagpur &amp; Kalyan sitting at 1.0★.`,
-    `<strong>M Serve App</strong> sits at <strong>${kpis.playRating}★</strong> (${kpis.playRatingsTotal} ratings, ${kpis.playTextReviews} written reviews), where <strong>${kpis.playOneStarPct}% of written reviews are 1★</strong> and Shubham has a <strong>0% developer reply rate (0/${kpis.playTextReviews})</strong>.`,
+    `National Google Maps rating is <strong>${kpis.weightedAvgRating}★ across ${kpis.totalMapsReviews} reviews</strong> — averaging just <strong>~${avgPerMatched} reviews per matched branch</strong> (with <strong>${kpis.zeroReviewsCount} matched branches at 0 reviews</strong>), so low volume amplifies negative skew; Gurgaon HO alone holds ${kpis.gurgaonHOReviews} reviews (${kpis.gurgaonHORating}★).`,
+    `<strong>0 developer replies across all ${kpis.playTextReviews} written M Serve Play Store reviews</strong> — where <strong>${kpis.playOneStarCount} of ${kpis.playTextReviews} written reviews (${kpis.playOneStarPct}%) are 1★</strong> (app overall: ${kpis.playRating}★ across ${kpis.playRatingsTotal} star ratings).`,
   ];
   document.getElementById('exec-bullets').innerHTML = bullets
     .map(b => `<div class="exec-bullet">${b}</div>`)
@@ -102,6 +103,7 @@ function renderExecutiveBrief() {
 
 function renderHeadlineKpis() {
   const { kpis } = DATA;
+  const avgPerMatched = (kpis.totalMapsReviews / kpis.uniqueMatched).toFixed(1);
   const cards = [
     {
       label: 'Missing / Broken on Maps',
@@ -119,9 +121,9 @@ function renderHeadlineKpis() {
     },
     {
       label: 'National Maps Rating',
-      tag: `${kpis.totalMapsReviews} rev`,
+      tag: `~${avgPerMatched}/branch`,
       value: `${kpis.weightedAvgRating}★`,
-      sub: `Gurgaon HO: ${kpis.gurgaonHORating}★ (${kpis.gurgaonHOReviews} rev)`,
+      sub: `${kpis.totalMapsReviews} rev across ${kpis.uniqueMatched} matched (${kpis.zeroReviewsCount} have 0) · HO ${kpis.gurgaonHORating}★`,
       cls: 'text-warn',
     },
     {
@@ -133,9 +135,9 @@ function renderHeadlineKpis() {
     },
     {
       label: 'M Serve Play Store',
-      tag: '0% Replies',
+      tag: `0/${kpis.playTextReviews} Replies`,
       value: `${kpis.playRating}★`,
-      sub: `${kpis.playOneStarPct}% of ${kpis.playTextReviews} text reviews are 1★`,
+      sub: `${kpis.playOneStarCount}/${kpis.playTextReviews} written reviews (${kpis.playOneStarPct}%) are 1★ · ${kpis.playRatingsTotal} ratings`,
       cls: 'text-danger',
     },
   ];
@@ -437,7 +439,7 @@ function renderPlayStoreTab() {
   const { playStore, kpis } = DATA;
   const pkpis = [
     { label: 'Play Store Rating', tag: 'Live', value: `${playStore.score}★`, sub: `${playStore.ratingsTotal} total ratings · ${playStore.installs} installs`, cls: 'text-warn' },
-    { label: '1★ Share (Written Reviews)', tag: `${kpis.playOneStarCount}/${kpis.playTextReviews}`, value: `${kpis.playOneStarPct}%`, sub: 'Heavily negative written sentiment', cls: 'text-danger' },
+    { label: '1★ Share (Written Reviews)', tag: `${kpis.playOneStarCount} of ${kpis.playTextReviews}`, value: `${kpis.playOneStarPct}%`, sub: `Among ${kpis.playTextReviews} written reviews (${playStore.ratingsTotal} total star ratings)`, cls: 'text-danger' },
     { label: 'Developer Reply Rate', tag: '0 Replies', value: '0%', sub: `0 of ${kpis.playTextReviews} reviews answered`, cls: 'text-danger' },
     { label: 'Current Version', tag: 'Android', value: `v${playStore.version || '—'}`, sub: 'M Serve – Shubham Housing Finance', cls: '' },
   ];
