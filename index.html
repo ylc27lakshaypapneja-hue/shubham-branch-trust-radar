@@ -73,7 +73,7 @@
         </div>
         <div class="exec-bullets" id="exec-bullets">
           <div class="exec-bullet">
-            <strong>1. More than half the branch network is invisible on Maps (128 / 227):</strong> Only <strong>99 of 227 branches</strong> carry a rating — <strong>87 have no unique local listing or a broken one</strong> (concentrated in Karnataka 0/9, Rajasthan 7/21, Gujarat 6/16, Tamil Nadu 11/27; plus 6 marked CLOSED), and <strong>41 matched listings have zero reviews</strong>.
+            <strong>1. 87 branches invisible on Maps, 41 live but unrated (only 99 of 227 carry a rating):</strong> <strong>87 have no unique local listing or a broken one</strong> (concentrated in Karnataka 0/9, Rajasthan 7/21, Gujarat 6/16, Tamil Nadu 11/27; plus 6 marked CLOSED), and <strong>41 matched listings have zero reviews</strong>.
           </div>
           <div class="exec-bullet">
             <strong>2. Immediate branch fixes — worst ratings &amp; 5 competitor hijacks:</strong> The two sharpest branch alerts are <strong>Belapur (1.3★ from 13 reviews)</strong> and <strong>Ahmedabad (1.0★ from 11 reviews)</strong>. Five branches return a rival HFC on Maps (fixable in a week): <strong>Deoli (RJ)</strong> &amp; <strong>Rajsamand (RJ)</strong> &rarr; <em>Ummeed</em>; <strong>Theni (TN)</strong> &rarr; <em>Aham</em>; <strong>Raebareli (UP)</strong> &amp; <strong>Shahjahanpur (UP)</strong> &rarr; <em>Grihum</em>.
@@ -115,9 +115,9 @@
   <section class="container kpi-section" aria-label="Headline KPIs">
     <div class="kpi-grid" id="headline-kpis">
       <article class="kpi-card">
-        <div class="kpi-header"><span class="kpi-label">Invisible on Google Maps</span><span class="kpi-tag">56.4%</span></div>
-        <div class="kpi-value mono text-danger">128 / 227</div>
-        <div class="kpi-sub">87 missing/broken + 41 matched with 0 reviews · only 99 rated</div>
+        <div class="kpi-header"><span class="kpi-label">Unlisted + Unrated</span><span class="kpi-tag">56.4%</span></div>
+        <div class="kpi-value mono text-danger">87 + 41</div>
+        <div class="kpi-sub">87 invisible (missing/broken) + 41 live with 0 reviews · 99 rated</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-header"><span class="kpi-label">Two Worst Rated Branches</span><span class="kpi-tag">Call Today</span></div>
@@ -183,7 +183,7 @@
         <div>
           <h2>1. Google Maps Visibility, Competitor Hijacks &amp; Phone Hygiene</h2>
           <p class="section-sub">
-            Every official branch from <code>shubham.co/branch-network</code> audited against Google Places API (New) with a 35 km radius and strict brand verification.
+            Every official branch from <code>shubham.co/branch-network</code> audited against Google Places API (New) using a 20 km location bias and a 35 km distance guardrail (anything beyond 35 km is flagged as a distant fallback), plus strict brand verification.
           </p>
         </div>
       </div>

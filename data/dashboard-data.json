@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T08:11:52.456Z",
+    "generatedAt": "2026-12-21T06:31:52.018Z",
     "pullDate": "2026-12-19",
     "officialBranchCount": 227,
     "statesCount": 13,
@@ -43,7 +43,7 @@
       "markedClosed": 3,
       "missingPhone": 10,
       "totalReviews": 69,
-      "weightedSum": 147.89999999999998,
+      "weightedSum": 147.9,
       "coveragePct": 76.5,
       "weightedAvgRating": 2.14,
       "ratingReliable": true
@@ -57,7 +57,7 @@
       "markedClosed": 0,
       "missingPhone": 10,
       "totalReviews": 69,
-      "weightedSum": 205.6,
+      "weightedSum": 205.60000000000002,
       "coveragePct": 79.3,
       "weightedAvgRating": 2.98,
       "ratingReliable": true
@@ -237,7 +237,7 @@
         },
         {
           "source": "Google Maps",
-          "context": "Gurgaon, Haryana",
+          "context": "Gurgaon - Head Office, Haryana",
           "rating": 1,
           "date": "2026-08-17",
           "text": "Extremely disappointing experience. We were made to run around for almost two months regarding the home loan process, and throughout we were repeatedly told that everything was done and the loan would be approved. Despite this, we were never provided any fo…"
@@ -284,7 +284,7 @@
         },
         {
           "source": "Google Maps",
-          "context": "Gurgaon, Haryana",
+          "context": "Gurgaon - Head Office, Haryana",
           "rating": 1,
           "date": "2026-10-07",
           "text": "Would rate in negative if possible..worst service..rates are already high .n they keep increasing during the tenure...they charge you for disclosing your own loan account details..for SOA.. FORECLOSURE.. for outstanding principal.. everything you ask for!!"
@@ -317,14 +317,14 @@
         },
         {
           "source": "Google Maps",
-          "context": "Gomti Nagar, Lucknow, Uttar Pradesh",
+          "context": "Lucknow - Ayodhya  Road, Uttar Pradesh",
           "rating": 1,
           "date": "2022-08-10",
           "text": "Bahut hi bekar Bank h inka dusti kist Dene mekarmchari bahut bhrst va ghuskhor h  Bina paise ka koi kam ni laxhmi Kant pande chinhat Lucknow bahut hi ghuskhor h"
         },
         {
           "source": "Google Maps",
-          "context": "Gomti Nagar, Lucknow, Uttar Pradesh",
+          "context": "Lucknow - Ayodhya  Road, Uttar Pradesh",
           "rating": 1,
           "date": "2024-01-06",
           "text": "Worst .... agents ke through ye logon ko fasate h yaha pr ..uske baad penalty ke taur pe khoob paisa vasulte h..."
@@ -357,7 +357,7 @@
         },
         {
           "source": "Google Maps",
-          "context": "Rajendra Place, Delhi / NCR",
+          "context": "Burari, Delhi / NCR",
           "rating": 1,
           "date": "2026-01-31",
           "text": "Ghatiya bank h\nKoi support nhi h loan lene k bad jhuut bolte h\nLoan loge to fasoge"
@@ -1745,50 +1745,21 @@
       "latitude": 28.6453201,
       "longitude": 77.1755377,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 2.97,
       "mapsName": "Shubham Housing Finance - Jhandewalan, New Delhi",
       "mapsAddress": "3rd Floor, No 47, Rani Jhansi Rd, Jhandewalan, Motia Khan, Sadar Bazar, New Delhi, Delhi 110055, India",
       "mapsUri": "https://maps.google.com/?cid=9842195185729459727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 1,
-      "userRatingCount": 3,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "staff_conduct_support",
-      "sampledReviews": [
-        {
-          "reviewId": "rajendra-place-r1",
-          "rating": 1,
-          "publishTime": "2025-05-27T06:21:48.808729Z",
-          "relativeTime": "a year ago",
-          "text": "Irresponsible Staff, unprofessional behaviour. Bad services, low response and they don’t have the capacity to fund loans as well.\nEven if it is your last option for any loan, don’t consider them at all. They don’t value your time and money plus they will judge you and behave unprofessional",
-          "themes": [
-            "staff_conduct_support"
-          ]
-        },
-        {
-          "reviewId": "rajendra-place-r2",
-          "rating": 1,
-          "publishTime": "2026-01-31T07:48:08.426114965Z",
-          "relativeTime": "10 months ago",
-          "text": "Ghatiya bank h\nKoi support nhi h loan lene k bad jhuut bolte h\nLoan loge to fasoge",
-          "themes": [
-            "staff_conduct_support"
-          ]
-        },
-        {
-          "reviewId": "rajendra-place-r3",
-          "rating": 1,
-          "publishTime": "2024-12-26T09:04:47.707543Z",
-          "relativeTime": "a year ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6b06b5d7b343d338a5297e00",
@@ -1801,38 +1772,21 @@
       "latitude": 28.5682102,
       "longitude": 77.188528,
       "matchStatus": "matched",
-      "hygieneStatus": "watch_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 6.87,
       "mapsName": "Shubham Housing Finance - Bhogal, New Delhi",
       "mapsAddress": "No 102, J, 2nd Floor, Siddhartha Enclave, Hari Nagar Ashram, New Delhi, Delhi 110014, India",
       "mapsUri": "https://maps.google.com/?cid=10337714760235989245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 3,
-      "userRatingCount": 2,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": [
-        {
-          "reviewId": "bhikaji-cama-place-r1",
-          "rating": 1,
-          "publishTime": "2026-10-01T16:01:26.334069907Z",
-          "relativeTime": "2 months ago",
-          "text": "this is fruad loan company, they will keep track u and harras your family and humilate u",
-          "themes": []
-        },
-        {
-          "reviewId": "bhikaji-cama-place-r2",
-          "rating": 5,
-          "publishTime": "2025-10-10T07:03:53.181284377Z",
-          "relativeTime": "a year ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6b06b5dbb343d338a52986cf",
@@ -1845,66 +1799,21 @@
       "latitude": 28.61374321,
       "longitude": 76.9911264,
       "matchStatus": "matched",
-      "hygieneStatus": "watch_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 3.6,
       "mapsName": "Shubham Housing Finance - Dwarka Mor, Delhi",
       "mapsAddress": "Metro Pillar No: 801, Plot No: 7, Najafgarh Rd, Dwarka Mor, Vipin Garden Extension, Sector 15 Dwarka, Dwarka, New Delhi, Delhi, 110059, India",
       "mapsUri": "https://maps.google.com/?cid=9677247582751343570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 2.7,
-      "userRatingCount": 9,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "staff_conduct_support",
-      "sampledReviews": [
-        {
-          "reviewId": "najafgarh-r1",
-          "rating": 1,
-          "publishTime": "2025-05-22T10:56:26.622238Z",
-          "relativeTime": "a year ago",
-          "text": "I have been their customer, and trust me — they offer the worst service imaginable. Their customer care team never picks up calls, the staff is extremely rude, and there’s this guy named Rajiv who is downright unprofessional. He constantly makes excuses like “this is not functioning” just to avoid doing any actual work.\n\nI would never recommend this company for a home loan. I was so frustrated with their pathetic service that I transferred my home loan to another provider as soon as I got the chance.\n\nThey shamelessly charge you for every single request — even the very first one! According to them, everything is \"chargeable.\" Absolutely ridiculous. Horrible company, horrible staff. I honestly don’t understand how they are still in business.",
-          "themes": [
-            "staff_conduct_support"
-          ]
-        },
-        {
-          "reviewId": "najafgarh-r2",
-          "rating": 1,
-          "publishTime": "2026-07-07T11:20:11.495326727Z",
-          "relativeTime": "5 months ago",
-          "text": "Thay are not helping vary bad behaviour",
-          "themes": [
-            "staff_conduct_support"
-          ]
-        },
-        {
-          "reviewId": "najafgarh-r3",
-          "rating": 5,
-          "publishTime": "2026-10-24T17:23:20.564651325Z",
-          "relativeTime": "a month ago",
-          "text": "very good comapany",
-          "themes": []
-        },
-        {
-          "reviewId": "najafgarh-r4",
-          "rating": 1,
-          "publishTime": "2026-09-18T17:10:51.794287355Z",
-          "relativeTime": "3 months ago",
-          "text": "Very bad experience I request koi bhi na jaye loan lena yha.",
-          "themes": []
-        },
-        {
-          "reviewId": "najafgarh-r5",
-          "rating": 1,
-          "publishTime": "2024-12-16T11:48:14.125926Z",
-          "relativeTime": "2 years ago",
-          "text": "Faroud compeny hai sale pase le lete hai fir wapies bhi nahi karte",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37ada5617949545c7d7ed",
@@ -1961,21 +1870,38 @@
       "latitude": 28.57369879,
       "longitude": 77.25864635,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "watch_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - Bhogal, New Delhi",
       "mapsAddress": "No 102, J, 2nd Floor, Siddhartha Enclave, Hari Nagar Ashram, New Delhi, Delhi 110014, India",
       "mapsUri": "https://maps.google.com/?cid=10337714760235989245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 3,
+      "userRatingCount": 2,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "bhogal-r1",
+          "rating": 1,
+          "publishTime": "2026-10-01T16:01:26.334069907Z",
+          "relativeTime": "2 months ago",
+          "text": "this is fruad loan company, they will keep track u and harras your family and humilate u",
+          "themes": []
+        },
+        {
+          "reviewId": "bhogal-r2",
+          "rating": 5,
+          "publishTime": "2025-10-10T07:03:53.181284377Z",
+          "relativeTime": "a year ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37adb5617949545c7d7ff",
@@ -2107,21 +2033,66 @@
       "latitude": 28.6193,
       "longitude": 77.0279,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "watch_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0.04,
       "mapsName": "Shubham Housing Finance - Dwarka Mor, Delhi",
       "mapsAddress": "Metro Pillar No: 801, Plot No: 7, Najafgarh Rd, Dwarka Mor, Vipin Garden Extension, Sector 15 Dwarka, Dwarka, New Delhi, Delhi, 110059, India",
       "mapsUri": "https://maps.google.com/?cid=9677247582751343570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 2.7,
+      "userRatingCount": 9,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "staff_conduct_support",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "dwarka-mor-r1",
+          "rating": 1,
+          "publishTime": "2025-05-22T10:56:26.622238Z",
+          "relativeTime": "a year ago",
+          "text": "I have been their customer, and trust me — they offer the worst service imaginable. Their customer care team never picks up calls, the staff is extremely rude, and there’s this guy named Rajiv who is downright unprofessional. He constantly makes excuses like “this is not functioning” just to avoid doing any actual work.\n\nI would never recommend this company for a home loan. I was so frustrated with their pathetic service that I transferred my home loan to another provider as soon as I got the chance.\n\nThey shamelessly charge you for every single request — even the very first one! According to them, everything is \"chargeable.\" Absolutely ridiculous. Horrible company, horrible staff. I honestly don’t understand how they are still in business.",
+          "themes": [
+            "staff_conduct_support"
+          ]
+        },
+        {
+          "reviewId": "dwarka-mor-r2",
+          "rating": 1,
+          "publishTime": "2026-07-07T11:20:11.495326727Z",
+          "relativeTime": "5 months ago",
+          "text": "Thay are not helping vary bad behaviour",
+          "themes": [
+            "staff_conduct_support"
+          ]
+        },
+        {
+          "reviewId": "dwarka-mor-r3",
+          "rating": 5,
+          "publishTime": "2026-10-24T17:23:20.564651325Z",
+          "relativeTime": "a month ago",
+          "text": "very good comapany",
+          "themes": []
+        },
+        {
+          "reviewId": "dwarka-mor-r4",
+          "rating": 1,
+          "publishTime": "2026-09-18T17:10:51.794287355Z",
+          "relativeTime": "3 months ago",
+          "text": "Very bad experience I request koi bhi na jaye loan lena yha.",
+          "themes": []
+        },
+        {
+          "reviewId": "dwarka-mor-r5",
+          "rating": 1,
+          "publishTime": "2024-12-16T11:48:14.125926Z",
+          "relativeTime": "2 years ago",
+          "text": "Faroud compeny hai sale pase le lete hai fir wapies bhi nahi karte",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37add5617949545c7d81b",
@@ -2134,21 +2105,50 @@
       "latitude": 28.649441,
       "longitude": 77.205568,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - Jhandewalan, New Delhi",
       "mapsAddress": "3rd Floor, No 47, Rani Jhansi Rd, Jhandewalan, Motia Khan, Sadar Bazar, New Delhi, Delhi 110055, India",
       "mapsUri": "https://maps.google.com/?cid=9842195185729459727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 1,
+      "userRatingCount": 3,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "staff_conduct_support",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "jhandewalan-r1",
+          "rating": 1,
+          "publishTime": "2025-05-27T06:21:48.808729Z",
+          "relativeTime": "a year ago",
+          "text": "Irresponsible Staff, unprofessional behaviour. Bad services, low response and they don’t have the capacity to fund loans as well.\nEven if it is your last option for any loan, don’t consider them at all. They don’t value your time and money plus they will judge you and behave unprofessional",
+          "themes": [
+            "staff_conduct_support"
+          ]
+        },
+        {
+          "reviewId": "jhandewalan-r2",
+          "rating": 1,
+          "publishTime": "2026-01-31T07:48:08.426114965Z",
+          "relativeTime": "10 months ago",
+          "text": "Ghatiya bank h\nKoi support nhi h loan lene k bad jhuut bolte h\nLoan loge to fasoge",
+          "themes": [
+            "staff_conduct_support"
+          ]
+        },
+        {
+          "reviewId": "jhandewalan-r3",
+          "rating": 1,
+          "publishTime": "2024-12-26T09:04:47.707543Z",
+          "relativeTime": "a year ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37add5617949545c7d824",
@@ -2286,67 +2286,21 @@
       "latitude": 28.598426,
       "longitude": 77.08138,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 10.63,
       "mapsName": "Shubham Housing Finance - Mangolpuri, New Delhi",
       "mapsAddress": "1st Floor, No K-1248, opp. SANJAY GANDHI MEMORIAL HOSPITAL, Mangolpuri, New Delhi, Delhi, 110083, India",
       "mapsUri": "https://maps.google.com/?cid=1909940617495018212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 2.4,
-      "userRatingCount": 9,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "interest_rate_terms",
-      "sampledReviews": [
-        {
-          "reviewId": "mahavir-enclave-r1",
-          "rating": 5,
-          "publishTime": "2026-04-02T08:55:11.911653107Z",
-          "relativeTime": "8 months ago",
-          "text": "Had a smooth experience with Shubham Housing Finance Company. The process was straightforward, and the staff was helpful throughout. Everything was handled efficiently, making the overall experience hassle-free.",
-          "themes": []
-        },
-        {
-          "reviewId": "mahavir-enclave-r2",
-          "rating": 1,
-          "publishTime": "2024-01-29T06:21:12.426363Z",
-          "relativeTime": "2 years ago",
-          "text": "I regret to inform you that my experience with your institution has been less than satisfactory and really pathetic. Despite my initial optimism, I have encountered a series of challenges and difficulties throughout the process, which have left me concerned about the feasibility and viability of continuing with them. Will BT my loan to another bank. I wanted to highlight some to the people from Mundka branch- Pratish Shukla, Vijay and & chandan Chouhan they made fake promises they don't know how talk with Customer. Pratish shukla was my relationship manager and he alway pass the worng information just to make his customers. Bank started deducting my EMI amount without giving me my loan amount.\nI will never recommend this Bank to anyone.",
-          "themes": [
-            "interest_rate_terms",
-            "staff_conduct_support"
-          ]
-        },
-        {
-          "reviewId": "mahavir-enclave-r3",
-          "rating": 1,
-          "publishTime": "2020-05-14T08:44:44.169094Z",
-          "relativeTime": "6 years ago",
-          "text": "total waste of time and money.. they just keep your loan applications pending for months giving false hopes and at the end they just reject the application without any valid answer because they  really do not have an answer.. Never ever go to them. You will get nothing, just disappointment.",
-          "themes": [
-            "delays_disbursement"
-          ]
-        },
-        {
-          "reviewId": "mahavir-enclave-r4",
-          "rating": 2,
-          "publishTime": "2018-03-19T15:12:19.546Z",
-          "relativeTime": "8 years ago",
-          "text": "Good property dealers",
-          "themes": []
-        },
-        {
-          "reviewId": "mahavir-enclave-r5",
-          "rating": 1,
-          "publishTime": "2020-08-18T05:04:26.815012Z",
-          "relativeTime": "6 years ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37adf5617949545c7d848",
@@ -2359,21 +2313,67 @@
       "latitude": 28.6950862,
       "longitude": 77.0821985,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0.19,
       "mapsName": "Shubham Housing Finance - Mangolpuri, New Delhi",
       "mapsAddress": "1st Floor, No K-1248, opp. SANJAY GANDHI MEMORIAL HOSPITAL, Mangolpuri, New Delhi, Delhi, 110083, India",
       "mapsUri": "https://maps.google.com/?cid=1909940617495018212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 2.4,
+      "userRatingCount": 9,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "interest_rate_terms",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "mangolpuri-r1",
+          "rating": 5,
+          "publishTime": "2026-04-02T08:55:11.911653107Z",
+          "relativeTime": "8 months ago",
+          "text": "Had a smooth experience with Shubham Housing Finance Company. The process was straightforward, and the staff was helpful throughout. Everything was handled efficiently, making the overall experience hassle-free.",
+          "themes": []
+        },
+        {
+          "reviewId": "mangolpuri-r2",
+          "rating": 1,
+          "publishTime": "2024-01-29T06:21:12.426363Z",
+          "relativeTime": "2 years ago",
+          "text": "I regret to inform you that my experience with your institution has been less than satisfactory and really pathetic. Despite my initial optimism, I have encountered a series of challenges and difficulties throughout the process, which have left me concerned about the feasibility and viability of continuing with them. Will BT my loan to another bank. I wanted to highlight some to the people from Mundka branch- Pratish Shukla, Vijay and & chandan Chouhan they made fake promises they don't know how talk with Customer. Pratish shukla was my relationship manager and he alway pass the worng information just to make his customers. Bank started deducting my EMI amount without giving me my loan amount.\nI will never recommend this Bank to anyone.",
+          "themes": [
+            "interest_rate_terms",
+            "staff_conduct_support"
+          ]
+        },
+        {
+          "reviewId": "mangolpuri-r3",
+          "rating": 1,
+          "publishTime": "2020-05-14T08:44:44.169094Z",
+          "relativeTime": "6 years ago",
+          "text": "total waste of time and money.. they just keep your loan applications pending for months giving false hopes and at the end they just reject the application without any valid answer because they  really do not have an answer.. Never ever go to them. You will get nothing, just disappointment.",
+          "themes": [
+            "delays_disbursement"
+          ]
+        },
+        {
+          "reviewId": "mangolpuri-r4",
+          "rating": 2,
+          "publishTime": "2018-03-19T15:12:19.546Z",
+          "relativeTime": "8 years ago",
+          "text": "Good property dealers",
+          "themes": []
+        },
+        {
+          "reviewId": "mangolpuri-r5",
+          "rating": 1,
+          "publishTime": "2020-08-18T05:04:26.815012Z",
+          "relativeTime": "6 years ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37ae05617949545c7d851",
@@ -3054,54 +3054,21 @@
       "latitude": 20.944176,
       "longitude": 72.920584,
       "matchStatus": "matched",
-      "hygieneStatus": "healthy",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 28.17,
       "mapsName": "Shubham Housing Finance - Surat",
       "mapsAddress": "Upper Ground Floor, 21st Century Building, No 1004, Ring Rd, Maan Darwaja, Rustampura, Surat, Gujarat 395002, India",
       "mapsUri": "https://maps.google.com/?cid=15278581029149788255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 4,
-      "userRatingCount": 4,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": [
-        {
-          "reviewId": "navsari-r1",
-          "rating": 5,
-          "publishTime": "2024-12-03T16:00:24.979366Z",
-          "relativeTime": "2 years ago",
-          "text": "One of the best HFC",
-          "themes": []
-        },
-        {
-          "reviewId": "navsari-r2",
-          "rating": 1,
-          "publishTime": "2026-11-08T10:05:03.908231582Z",
-          "relativeTime": "a month ago",
-          "text": "",
-          "themes": []
-        },
-        {
-          "reviewId": "navsari-r3",
-          "rating": 5,
-          "publishTime": "2026-03-28T13:34:16.041677084Z",
-          "relativeTime": "8 months ago",
-          "text": "",
-          "themes": []
-        },
-        {
-          "reviewId": "navsari-r4",
-          "rating": 5,
-          "publishTime": "2025-03-28T14:10:01.870695Z",
-          "relativeTime": "a year ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37aeb5617949545c7d8f4",
@@ -3185,21 +3152,54 @@
       "latitude": 21.184201,
       "longitude": 72.833788,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "healthy",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - Surat",
       "mapsAddress": "Upper Ground Floor, 21st Century Building, No 1004, Ring Rd, Maan Darwaja, Rustampura, Surat, Gujarat 395002, India",
       "mapsUri": "https://maps.google.com/?cid=15278581029149788255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 4,
+      "userRatingCount": 4,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "surat-r1",
+          "rating": 5,
+          "publishTime": "2024-12-03T16:00:24.979366Z",
+          "relativeTime": "2 years ago",
+          "text": "One of the best HFC",
+          "themes": []
+        },
+        {
+          "reviewId": "surat-r2",
+          "rating": 1,
+          "publishTime": "2026-11-08T10:05:03.908231582Z",
+          "relativeTime": "a month ago",
+          "text": "",
+          "themes": []
+        },
+        {
+          "reviewId": "surat-r3",
+          "rating": 5,
+          "publishTime": "2026-03-28T13:34:16.041677084Z",
+          "relativeTime": "8 months ago",
+          "text": "",
+          "themes": []
+        },
+        {
+          "reviewId": "surat-r4",
+          "rating": 5,
+          "publishTime": "2025-03-28T14:10:01.870695Z",
+          "relativeTime": "a year ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37aed5617949545c7d90f",
@@ -3304,71 +3304,21 @@
       "latitude": 28.47684,
       "longitude": 77.01638,
       "matchStatus": "matched",
-      "hygieneStatus": "watch_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 6.44,
       "mapsName": "Shubham Housing Finance - Head Office",
       "mapsAddress": "Shubham House, 425, Phase IV, Udyog Vihar, Sector 18, Gurugram, Haryana 122015, India",
       "mapsUri": "https://maps.google.com/?cid=14953326951092341532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 2.7,
-      "userRatingCount": 146,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "property_docs_noc",
-      "sampledReviews": [
-        {
-          "reviewId": "gurgaon-r1",
-          "rating": 1,
-          "publishTime": "2026-08-17T13:41:08.477819216Z",
-          "relativeTime": "4 months ago",
-          "text": "Extremely disappointing experience. We were made to run around for almost two months regarding the home loan process, and throughout we were repeatedly told that everything was done and the loan would be approved. Despite this, we were never provided any formal sanction letter or proper written confirmation of the loan status.\n\nAfter wasting so much of our time and keeping us assured until the very end, we were suddenly informed about an issue regarding the registry of the floor we intended to purchase. This information should have been clarified much earlier instead of repeatedly giving us false hope that everything would be sorted.\n\nWe also had to make arrangements and shift our living situation based on the assurance that the purchase would go through. The amount of time, stress and inconvenience caused by this entire process has been extremely frustrating.\n\nIf you are considering dealing with them, get every commitment, loan status and property/registry detail in writing before making any payment or making any arrangements. Do not rely on repeated verbal assurances like “ho jayega.”",
-          "themes": [
-            "property_docs_noc",
-            "delays_disbursement"
-          ]
-        },
-        {
-          "reviewId": "gurgaon-r2",
-          "rating": 1,
-          "publishTime": "2026-10-07T07:53:41.979012932Z",
-          "relativeTime": "2 months ago",
-          "text": "Would rate in negative if possible..worst service..rates are already high .n they keep increasing during the tenure...they charge you for disclosing your own loan account details..for SOA.. FORECLOSURE.. for outstanding principal.. everything you ask for!!",
-          "themes": [
-            "interest_rate_terms"
-          ]
-        },
-        {
-          "reviewId": "gurgaon-r3",
-          "rating": 1,
-          "publishTime": "2026-09-11T03:54:34.787967834Z",
-          "relativeTime": "3 months ago",
-          "text": "The manager of the Shubham Housing Finance Hathras branch, Brijpal Singh, is a very uncool man. He has no manners of communication at all.They do not understand any problem of any customer.",
-          "themes": [
-            "staff_conduct_support"
-          ]
-        },
-        {
-          "reviewId": "gurgaon-r4",
-          "rating": 5,
-          "publishTime": "2026-03-28T13:34:08.197873405Z",
-          "relativeTime": "8 months ago",
-          "text": "Shubham Housing Development Finance Company is a great company to work with. The team is professional, responsive and clearly focused on helping customers achieve their dream of home ownership. They offer simple documentation, flexible EMI options and transparent communication throughout the loan process. What stands out is their understanding of diverse income profiles and their effort to make housing finance affordable and accessible. Highly recommended if you are looking for a reliable and customer‑centric housing finance partner.",
-          "themes": [
-            "interest_rate_terms"
-          ]
-        },
-        {
-          "reviewId": "gurgaon-r5",
-          "rating": 1,
-          "publishTime": "2026-10-01T15:34:21.005567103Z",
-          "relativeTime": "2 months ago",
-          "text": "never ever take loan from these guy, these are frauds,\napko harrassed karenge raat din, and will abuse your family",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37aef5617949545c7d933",
@@ -3381,21 +3331,71 @@
       "latitude": 28.49943628,
       "longitude": 77.07716785,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "watch_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0.02,
       "mapsName": "Shubham Housing Finance - Head Office",
       "mapsAddress": "Shubham House, 425, Phase IV, Udyog Vihar, Sector 18, Gurugram, Haryana 122015, India",
       "mapsUri": "https://maps.google.com/?cid=14953326951092341532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 2.7,
+      "userRatingCount": 146,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "property_docs_noc",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "gurgaon-head-office-r1",
+          "rating": 1,
+          "publishTime": "2026-08-17T13:41:08.477819216Z",
+          "relativeTime": "4 months ago",
+          "text": "Extremely disappointing experience. We were made to run around for almost two months regarding the home loan process, and throughout we were repeatedly told that everything was done and the loan would be approved. Despite this, we were never provided any formal sanction letter or proper written confirmation of the loan status.\n\nAfter wasting so much of our time and keeping us assured until the very end, we were suddenly informed about an issue regarding the registry of the floor we intended to purchase. This information should have been clarified much earlier instead of repeatedly giving us false hope that everything would be sorted.\n\nWe also had to make arrangements and shift our living situation based on the assurance that the purchase would go through. The amount of time, stress and inconvenience caused by this entire process has been extremely frustrating.\n\nIf you are considering dealing with them, get every commitment, loan status and property/registry detail in writing before making any payment or making any arrangements. Do not rely on repeated verbal assurances like “ho jayega.”",
+          "themes": [
+            "property_docs_noc",
+            "delays_disbursement"
+          ]
+        },
+        {
+          "reviewId": "gurgaon-head-office-r2",
+          "rating": 1,
+          "publishTime": "2026-10-07T07:53:41.979012932Z",
+          "relativeTime": "2 months ago",
+          "text": "Would rate in negative if possible..worst service..rates are already high .n they keep increasing during the tenure...they charge you for disclosing your own loan account details..for SOA.. FORECLOSURE.. for outstanding principal.. everything you ask for!!",
+          "themes": [
+            "interest_rate_terms"
+          ]
+        },
+        {
+          "reviewId": "gurgaon-head-office-r3",
+          "rating": 1,
+          "publishTime": "2026-09-11T03:54:34.787967834Z",
+          "relativeTime": "3 months ago",
+          "text": "The manager of the Shubham Housing Finance Hathras branch, Brijpal Singh, is a very uncool man. He has no manners of communication at all.They do not understand any problem of any customer.",
+          "themes": [
+            "staff_conduct_support"
+          ]
+        },
+        {
+          "reviewId": "gurgaon-head-office-r4",
+          "rating": 5,
+          "publishTime": "2026-03-28T13:34:08.197873405Z",
+          "relativeTime": "8 months ago",
+          "text": "Shubham Housing Development Finance Company is a great company to work with. The team is professional, responsive and clearly focused on helping customers achieve their dream of home ownership. They offer simple documentation, flexible EMI options and transparent communication throughout the loan process. What stands out is their understanding of diverse income profiles and their effort to make housing finance affordable and accessible. Highly recommended if you are looking for a reliable and customer‑centric housing finance partner.",
+          "themes": [
+            "interest_rate_terms"
+          ]
+        },
+        {
+          "reviewId": "gurgaon-head-office-r5",
+          "rating": 1,
+          "publishTime": "2026-10-01T15:34:21.005567103Z",
+          "relativeTime": "2 months ago",
+          "text": "never ever take loan from these guy, these are frauds,\napko harrassed karenge raat din, and will abuse your family",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37af05617949545c7d93c",
@@ -3444,38 +3444,21 @@
       "latitude": 29.692932,
       "longitude": 76.996156,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 34.29,
       "mapsName": "Shubham Housing Finance - Panipat",
       "mapsAddress": "2nd Floor, Kamal Cinema Complex, No 3673/3/1, Sanjay Chowk, Netaji Colony, Panipat, Haryana 132103, India",
       "mapsUri": "https://maps.google.com/?cid=7461946591505320360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 1,
-      "userRatingCount": 2,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": [
-        {
-          "reviewId": "karnal-r1",
-          "rating": 1,
-          "publishTime": "2026-03-26T13:48:47.030955176Z",
-          "relativeTime": "8 months ago",
-          "text": "Inke bharose m apna nuksaan krwa liya hai bhot jyda",
-          "themes": []
-        },
-        {
-          "reviewId": "karnal-r2",
-          "rating": 1,
-          "publishTime": "2026-10-05T18:29:41.613584773Z",
-          "relativeTime": "2 months ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37af15617949545c7d94f",
@@ -3515,21 +3498,38 @@
       "latitude": 29.385239,
       "longitude": 76.972063,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - Panipat",
       "mapsAddress": "2nd Floor, Kamal Cinema Complex, No 3673/3/1, Sanjay Chowk, Netaji Colony, Panipat, Haryana 132103, India",
       "mapsUri": "https://maps.google.com/?cid=7461946591505320360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 1,
+      "userRatingCount": 2,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "panipat-r1",
+          "rating": 1,
+          "publishTime": "2026-03-26T13:48:47.030955176Z",
+          "relativeTime": "8 months ago",
+          "text": "Inke bharose m apna nuksaan krwa liya hai bhot jyda",
+          "themes": []
+        },
+        {
+          "reviewId": "panipat-r2",
+          "rating": 1,
+          "publishTime": "2026-10-05T18:29:41.613584773Z",
+          "relativeTime": "2 months ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37af25617949545c7d961",
@@ -4787,49 +4787,21 @@
       "latitude": 18.75971647,
       "longitude": 73.85930391,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 12.88,
       "mapsName": "Shubham Housing Finance - Pimpri Chinchwad",
       "mapsAddress": "No GP 184, 2nd floor, AVANI BIZWORLD, behind Kundan Hyundai Showroom, G Block, Ajantha Nagar, Thermax Chowk, Pimpri-Chinchwad, Maharashtra 411019, India",
       "mapsUri": "https://maps.google.com/?cid=9378080499234260245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 2.3,
-      "userRatingCount": 3,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "upfront_fees",
-      "sampledReviews": [
-        {
-          "reviewId": "chakan-r1",
-          "rating": 1,
-          "publishTime": "2026-10-06T12:57:59.755580119Z",
-          "relativeTime": "2 months ago",
-          "text": "Very bad experience, person is taking comission from the customer, and not doing the work properly, and keeping terms and conditions, dhanajay has taken 7,000/- comission from me and now he is refusing, telling that that money is our visiting charges, more and more terms and conditions are been kept in front of me. And they are delay for the loan and blaming customer.",
-          "themes": [
-            "upfront_fees",
-            "delays_disbursement"
-          ]
-        },
-        {
-          "reviewId": "chakan-r2",
-          "rating": 1,
-          "publishTime": "2025-11-28T14:45:40.878383867Z",
-          "relativeTime": "a year ago",
-          "text": "",
-          "themes": []
-        },
-        {
-          "reviewId": "chakan-r3",
-          "rating": 5,
-          "publishTime": "2024-12-09T08:26:15.908299Z",
-          "relativeTime": "2 years ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37b045617949545c7da86",
@@ -5624,21 +5596,49 @@
       "latitude": 18.66254,
       "longitude": 73.792666,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - Pimpri Chinchwad",
       "mapsAddress": "No GP 184, 2nd floor, AVANI BIZWORLD, behind Kundan Hyundai Showroom, G Block, Ajantha Nagar, Thermax Chowk, Pimpri-Chinchwad, Maharashtra 411019, India",
       "mapsUri": "https://maps.google.com/?cid=9378080499234260245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 2.3,
+      "userRatingCount": 3,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "upfront_fees",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "pimpri-chinchwad-r1",
+          "rating": 1,
+          "publishTime": "2026-10-06T12:57:59.755580119Z",
+          "relativeTime": "2 months ago",
+          "text": "Very bad experience, person is taking comission from the customer, and not doing the work properly, and keeping terms and conditions, dhanajay has taken 7,000/- comission from me and now he is refusing, telling that that money is our visiting charges, more and more terms and conditions are been kept in front of me. And they are delay for the loan and blaming customer.",
+          "themes": [
+            "upfront_fees",
+            "delays_disbursement"
+          ]
+        },
+        {
+          "reviewId": "pimpri-chinchwad-r2",
+          "rating": 1,
+          "publishTime": "2025-11-28T14:45:40.878383867Z",
+          "relativeTime": "a year ago",
+          "text": "",
+          "themes": []
+        },
+        {
+          "reviewId": "pimpri-chinchwad-r3",
+          "rating": 5,
+          "publishTime": "2024-12-09T08:26:15.908299Z",
+          "relativeTime": "2 years ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37b0f5617949545c7db33",
@@ -6855,68 +6855,21 @@
       "latitude": null,
       "longitude": null,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": null,
       "mapsName": "Shubham Housing Finance - West Tambaram, Chennai",
       "mapsAddress": "1, 2nd Floor Mudichur Road, Krishnagar, West Tambaram, Tambaram, Chennai, Tambaram, Tamil Nadu 600045, India",
       "mapsUri": "https://maps.google.com/?cid=16755247297850654975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 2.1,
-      "userRatingCount": 7,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "upfront_fees",
-      "sampledReviews": [
-        {
-          "reviewId": "chengalpattu-r1",
-          "rating": 5,
-          "publishTime": "2025-11-04T17:25:00.087735433Z",
-          "relativeTime": "a year ago",
-          "text": "Shubham housing finance company is excellent growth in year by year.!!!!",
-          "themes": []
-        },
-        {
-          "reviewId": "chengalpattu-r2",
-          "rating": 1,
-          "publishTime": "2026-04-04T06:42:37.871597557Z",
-          "relativeTime": "8 months ago",
-          "text": "Tambaram branch is worst and not responding properly.not nice",
-          "themes": []
-        },
-        {
-          "reviewId": "chengalpattu-r3",
-          "rating": 1,
-          "publishTime": "2026-10-09T07:46:08.813084227Z",
-          "relativeTime": "2 months ago",
-          "text": "Very worst service fraud company Tambaram branch connecter & DSA yarum file intha finance la case kudukathinga anga ulla staf namma ku theriyama case misuse pannuvanga customer kitta nammaku theriyama vera finance la panranu poi solli emathiduvanga namma kitta solla kudathunu solliduvanga Anga  irukkura  JEEVANANTHAM ivangathan intha velaiya panga so yarum anga file kudukka vendam..",
-          "themes": [
-            "upfront_fees"
-          ]
-        },
-        {
-          "reviewId": "chengalpattu-r4",
-          "rating": 1,
-          "publishTime": "2026-06-20T11:48:42.450815840Z",
-          "relativeTime": "6 months ago",
-          "text": "Loan process kaga shubham la file kodutha ivanunga customer kita oru amount enakea theriyama vanguranga ippadi irukura person ku file yarum tharadhinga, DSA code la panna file ku payout la oru amount eduthukuranga fraud pasanga shubham la work pandravanga yarum file share pannadhinga",
-          "themes": [
-            "upfront_fees"
-          ]
-        },
-        {
-          "reviewId": "chengalpattu-r5",
-          "rating": 1,
-          "publishTime": "2026-03-30T18:18:18.197670375Z",
-          "relativeTime": "8 months ago",
-          "text": "Very worst service from  Tambaram branch connecter & DSA yarum file intha finance ikku case kudukathinga anga ulla staffs namba case aah namakeya theriyama misuse pandranga CHANDHIRAN and JEEVANANTHAM yarum anga file kudukka vendam…….very worst behaviour and unfit for sales we will share this review to our entire dsi group and connector not to share cases them..",
-          "themes": [
-            "staff_conduct_support"
-          ]
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37b225617949545c7dc82",
@@ -6929,21 +6882,68 @@
       "latitude": 12.922567,
       "longitude": 80.096035,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - West Tambaram, Chennai",
       "mapsAddress": "1, 2nd Floor Mudichur Road, Krishnagar, West Tambaram, Tambaram, Chennai, Tambaram, Tamil Nadu 600045, India",
       "mapsUri": "https://maps.google.com/?cid=16755247297850654975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 2.1,
+      "userRatingCount": 7,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "upfront_fees",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "chennai-r1",
+          "rating": 5,
+          "publishTime": "2025-11-04T17:25:00.087735433Z",
+          "relativeTime": "a year ago",
+          "text": "Shubham housing finance company is excellent growth in year by year.!!!!",
+          "themes": []
+        },
+        {
+          "reviewId": "chennai-r2",
+          "rating": 1,
+          "publishTime": "2026-04-04T06:42:37.871597557Z",
+          "relativeTime": "8 months ago",
+          "text": "Tambaram branch is worst and not responding properly.not nice",
+          "themes": []
+        },
+        {
+          "reviewId": "chennai-r3",
+          "rating": 1,
+          "publishTime": "2026-10-09T07:46:08.813084227Z",
+          "relativeTime": "2 months ago",
+          "text": "Very worst service fraud company Tambaram branch connecter & DSA yarum file intha finance la case kudukathinga anga ulla staf namma ku theriyama case misuse pannuvanga customer kitta nammaku theriyama vera finance la panranu poi solli emathiduvanga namma kitta solla kudathunu solliduvanga Anga  irukkura  JEEVANANTHAM ivangathan intha velaiya panga so yarum anga file kudukka vendam..",
+          "themes": [
+            "upfront_fees"
+          ]
+        },
+        {
+          "reviewId": "chennai-r4",
+          "rating": 1,
+          "publishTime": "2026-06-20T11:48:42.450815840Z",
+          "relativeTime": "6 months ago",
+          "text": "Loan process kaga shubham la file kodutha ivanunga customer kita oru amount enakea theriyama vanguranga ippadi irukura person ku file yarum tharadhinga, DSA code la panna file ku payout la oru amount eduthukuranga fraud pasanga shubham la work pandravanga yarum file share pannadhinga",
+          "themes": [
+            "upfront_fees"
+          ]
+        },
+        {
+          "reviewId": "chennai-r5",
+          "rating": 1,
+          "publishTime": "2026-03-30T18:18:18.197670375Z",
+          "relativeTime": "8 months ago",
+          "text": "Very worst service from  Tambaram branch connecter & DSA yarum file intha finance ikku case kudukathinga anga ulla staffs namba case aah namakeya theriyama misuse pandranga CHANDHIRAN and JEEVANANTHAM yarum anga file kudukka vendam…….very worst behaviour and unfit for sales we will share this review to our entire dsi group and connector not to share cases them..",
+          "themes": [
+            "staff_conduct_support"
+          ]
+        }
+      ]
     },
     {
       "id": "6aa37b235617949545c7dc8b",
@@ -6983,34 +6983,21 @@
       "latitude": null,
       "longitude": null,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": null,
       "mapsName": "Shubham Housing Finance - Kumbakonam",
       "mapsAddress": "No. 111-B/68, Indira Gandhi Salai, near Morning Star School, Gandhi Adigal Salai, Valayapettai Agraharam, Kumbakonam, Tamil Nadu 612001, India",
       "mapsUri": "https://maps.google.com/?cid=13079952171540075760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 1,
-      "userRatingCount": 1,
-      "phone": "070489 51418",
-      "phoneStatus": "official_whatsapp",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "interest_rate_terms",
-      "sampledReviews": [
-        {
-          "reviewId": "chidambaram-r1",
-          "rating": 1,
-          "publishTime": "2026-05-11T07:21:34.440443463Z",
-          "relativeTime": "7 months ago",
-          "text": "I have maintained sufficient balance in my account for EMI auto-debit. However, the EMI payment is repeatedly getting delayed from your side, which has severely affected my CIBIL score.\nThis issue has already happened multiple times. I tried contacting customer support, but I did not receive any proper response or resolution. This delay is causing me financial loss and inconvenience.\nKindly resolve this issue immediately and correct my CIBIL records. If this is not resolved at the earliest, I will be forced to take legal action and file a case against the company for the inconvenience and damage caused to my credit score.\nI expect your immediate response and resolution.",
-          "themes": [
-            "interest_rate_terms",
-            "staff_conduct_support",
-            "delays_disbursement"
-          ]
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37b245617949545c7dc9d",
@@ -7210,21 +7197,34 @@
       "latitude": 10.95672,
       "longitude": 79.37712,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - Kumbakonam",
       "mapsAddress": "No. 111-B/68, Indira Gandhi Salai, near Morning Star School, Gandhi Adigal Salai, Valayapettai Agraharam, Kumbakonam, Tamil Nadu 612001, India",
       "mapsUri": "https://maps.google.com/?cid=13079952171540075760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 1,
+      "userRatingCount": 1,
+      "phone": "070489 51418",
+      "phoneStatus": "official_whatsapp",
       "topReturnedNonShubham": null,
       "primaryTheme": "interest_rate_terms",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "kumbakonam-r1",
+          "rating": 1,
+          "publishTime": "2026-05-11T07:21:34.440443463Z",
+          "relativeTime": "7 months ago",
+          "text": "I have maintained sufficient balance in my account for EMI auto-debit. However, the EMI payment is repeatedly getting delayed from your side, which has severely affected my CIBIL score.\nThis issue has already happened multiple times. I tried contacting customer support, but I did not receive any proper response or resolution. This delay is causing me financial loss and inconvenience.\nKindly resolve this issue immediately and correct my CIBIL records. If this is not resolved at the earliest, I will be forced to take legal action and file a case against the company for the inconvenience and damage caused to my credit score.\nI expect your immediate response and resolution.",
+          "themes": [
+            "interest_rate_terms",
+            "staff_conduct_support",
+            "delays_disbursement"
+          ]
+        }
+      ]
     },
     {
       "id": "6aa37b285617949545c7dcdc",
@@ -7291,30 +7291,21 @@
       "latitude": null,
       "longitude": null,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": null,
       "mapsName": "Shubham Housing Finance - Villupuram",
       "mapsAddress": "No. 2/2, 1st Floor Kandhaswamy Layout 1st Street, KK Rd, Mandhakarai, Viluppuram, Tamil Nadu 605103, India",
       "mapsUri": "https://maps.google.com/?cid=1107209406222260756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 1,
-      "userRatingCount": 1,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": [
-        {
-          "reviewId": "panruti-r1",
-          "rating": 1,
-          "publishTime": "2025-03-03T11:46:45.750312Z",
-          "relativeTime": "a year ago",
-          "text": "Very poor service for the costomer, No proper response to costomer queries. Not explain about the procedure to the customer before taking the loan. Wort Financing.",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37b2a5617949545c7dcf7",
@@ -7685,21 +7676,30 @@
       "latitude": 11.9383161,
       "longitude": 79.4927524,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0.01,
       "mapsName": "Shubham Housing Finance - Villupuram",
       "mapsAddress": "No. 2/2, 1st Floor Kandhaswamy Layout 1st Street, KK Rd, Mandhakarai, Viluppuram, Tamil Nadu 605103, India",
       "mapsUri": "https://maps.google.com/?cid=1107209406222260756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 1,
+      "userRatingCount": 1,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": null,
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "villupuram-r1",
+          "rating": 1,
+          "publishTime": "2025-03-03T11:46:45.750312Z",
+          "relativeTime": "a year ago",
+          "text": "Very poor service for the costomer, No proper response to costomer queries. Not explain about the procedure to the customer before taking the loan. Wort Financing.",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37b315617949545c7dd6d",
@@ -7739,8 +7739,8 @@
       "latitude": 17.333403,
       "longitude": 78.40924605,
       "matchStatus": "matched",
-      "hygieneStatus": "zero_reviews",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 17.03,
       "mapsName": "Shubham Housing Finance - LB Nagar, Hyderabad",
@@ -7749,8 +7749,8 @@
       "businessStatus": "OPERATIONAL",
       "rating": null,
       "userRatingCount": 0,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": null,
       "sampledReviews": []
@@ -7845,8 +7845,8 @@
       "latitude": 17.333731,
       "longitude": 78.569694,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "zero_reviews",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Finance - LB Nagar, Hyderabad",
@@ -7855,8 +7855,8 @@
       "businessStatus": "OPERATIONAL",
       "rating": null,
       "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": null,
       "sampledReviews": []
@@ -8525,64 +8525,21 @@
       "latitude": 28.56839859,
       "longitude": 77.44542452,
       "matchStatus": "matched",
-      "hygieneStatus": "critical_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 12.88,
       "mapsName": "Shubham Housing Development Finance CO. - Noida",
       "mapsAddress": "First Floor, C-51, C Block, Sector 2, Noida, Uttar Pradesh 201301, India",
       "mapsUri": "https://maps.google.com/?cid=9532347920226560261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 2.4,
-      "userRatingCount": 17,
-      "phone": "1800 258 2225",
-      "phoneStatus": "official_tollfree",
+      "rating": null,
+      "userRatingCount": 0,
+      "phone": null,
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "interest_rate_terms",
-      "sampledReviews": [
-        {
-          "reviewId": "greater-noida-r1",
-          "rating": 1,
-          "publishTime": "2023-02-08T15:29:59.475324Z",
-          "relativeTime": "3 years ago",
-          "text": "Beware of them , Check their documents property & thoroughly before signing agreement ,These people in meeting promise Loan on fixed rate but in documents mention as floating rate . So When Repo rate increases Loaner have to extra amount thus EMI amount is hiked. I as witness of my neighbor , had experienced that",
-          "themes": [
-            "interest_rate_terms"
-          ]
-        },
-        {
-          "reviewId": "greater-noida-r2",
-          "rating": 5,
-          "publishTime": "2025-08-18T15:24:06.466574622Z",
-          "relativeTime": "a year ago",
-          "text": "My experience is good",
-          "themes": []
-        },
-        {
-          "reviewId": "greater-noida-r3",
-          "rating": 5,
-          "publishTime": "2026-03-28T13:41:32.705331652Z",
-          "relativeTime": "8 months ago",
-          "text": "Good",
-          "themes": []
-        },
-        {
-          "reviewId": "greater-noida-r4",
-          "rating": 1,
-          "publishTime": "2025-06-02T05:27:51.240298Z",
-          "relativeTime": "a year ago",
-          "text": "Bad service",
-          "themes": []
-        },
-        {
-          "reviewId": "greater-noida-r5",
-          "rating": 5,
-          "publishTime": "2024-02-20T14:05:08.423533Z",
-          "relativeTime": "2 years ago",
-          "text": "Good 💯😊",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37b3f5617949545c7de4f",
@@ -8847,66 +8804,21 @@
       "latitude": 26.862397,
       "longitude": 80.996253,
       "matchStatus": "matched",
-      "hygieneStatus": "watch_rating",
-      "isPrimaryForPlaceId": true,
+      "hygieneStatus": "shared_listing",
+      "isPrimaryForPlaceId": false,
       "isSharedListing": true,
       "distanceKm": 4.94,
       "mapsName": "Shubham Housing Finance - Ayodhya Road, Lucknow",
       "mapsAddress": "Plot No. 5, 5A, Deva Rd, Kanchanpur, Matiyari, Chinhat, Lucknow, Uttar Pradesh 226028, India",
       "mapsUri": "https://maps.google.com/?cid=15449451417152207379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": 3.3,
-      "userRatingCount": 7,
+      "rating": null,
+      "userRatingCount": 0,
       "phone": null,
-      "phoneStatus": "missing",
+      "phoneStatus": null,
       "topReturnedNonShubham": null,
       "primaryTheme": "upfront_fees",
-      "sampledReviews": [
-        {
-          "reviewId": "gomti-nagar-lucknow-r1",
-          "rating": 1,
-          "publishTime": "2022-07-23T00:17:57.270217Z",
-          "relativeTime": "4 years ago",
-          "text": "Worst",
-          "themes": []
-        },
-        {
-          "reviewId": "gomti-nagar-lucknow-r2",
-          "rating": 1,
-          "publishTime": "2022-08-10T17:07:00.579853Z",
-          "relativeTime": "4 years ago",
-          "text": "Bahut hi bekar Bank h inka dusti kist Dene mekarmchari bahut bhrst va ghuskhor h  Bina paise ka koi kam ni laxhmi Kant pande chinhat Lucknow bahut hi ghuskhor h",
-          "themes": [
-            "upfront_fees"
-          ]
-        },
-        {
-          "reviewId": "gomti-nagar-lucknow-r3",
-          "rating": 1,
-          "publishTime": "2024-01-06T17:06:38.861044Z",
-          "relativeTime": "2 years ago",
-          "text": "Worst .... agents ke through ye logon ko fasate h yaha pr ..uske baad penalty ke taur pe khoob paisa vasulte h...",
-          "themes": [
-            "upfront_fees"
-          ]
-        },
-        {
-          "reviewId": "gomti-nagar-lucknow-r4",
-          "rating": 5,
-          "publishTime": "2026-08-11T08:37:08.286127652Z",
-          "relativeTime": "4 months ago",
-          "text": "",
-          "themes": []
-        },
-        {
-          "reviewId": "gomti-nagar-lucknow-r5",
-          "rating": 5,
-          "publishTime": "2024-01-19T19:59:23.546651Z",
-          "relativeTime": "2 years ago",
-          "text": "",
-          "themes": []
-        }
-      ]
+      "sampledReviews": []
     },
     {
       "id": "6aa37b415617949545c7de7d",
@@ -8919,21 +8831,66 @@
       "latitude": 26.88357617,
       "longitude": 81.04075482,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "watch_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0.09,
       "mapsName": "Shubham Housing Finance - Ayodhya Road, Lucknow",
       "mapsAddress": "Plot No. 5, 5A, Deva Rd, Kanchanpur, Matiyari, Chinhat, Lucknow, Uttar Pradesh 226028, India",
       "mapsUri": "https://maps.google.com/?cid=15449451417152207379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
+      "rating": 3.3,
+      "userRatingCount": 7,
       "phone": null,
-      "phoneStatus": null,
+      "phoneStatus": "missing",
       "topReturnedNonShubham": null,
       "primaryTheme": "upfront_fees",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "lucknow-ayodhya-road-r1",
+          "rating": 1,
+          "publishTime": "2022-07-23T00:17:57.270217Z",
+          "relativeTime": "4 years ago",
+          "text": "Worst",
+          "themes": []
+        },
+        {
+          "reviewId": "lucknow-ayodhya-road-r2",
+          "rating": 1,
+          "publishTime": "2022-08-10T17:07:00.579853Z",
+          "relativeTime": "4 years ago",
+          "text": "Bahut hi bekar Bank h inka dusti kist Dene mekarmchari bahut bhrst va ghuskhor h  Bina paise ka koi kam ni laxhmi Kant pande chinhat Lucknow bahut hi ghuskhor h",
+          "themes": [
+            "upfront_fees"
+          ]
+        },
+        {
+          "reviewId": "lucknow-ayodhya-road-r3",
+          "rating": 1,
+          "publishTime": "2024-01-06T17:06:38.861044Z",
+          "relativeTime": "2 years ago",
+          "text": "Worst .... agents ke through ye logon ko fasate h yaha pr ..uske baad penalty ke taur pe khoob paisa vasulte h...",
+          "themes": [
+            "upfront_fees"
+          ]
+        },
+        {
+          "reviewId": "lucknow-ayodhya-road-r4",
+          "rating": 5,
+          "publishTime": "2026-08-11T08:37:08.286127652Z",
+          "relativeTime": "4 months ago",
+          "text": "",
+          "themes": []
+        },
+        {
+          "reviewId": "lucknow-ayodhya-road-r5",
+          "rating": 5,
+          "publishTime": "2024-01-19T19:59:23.546651Z",
+          "relativeTime": "2 years ago",
+          "text": "",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37b425617949545c7de86",
@@ -9196,21 +9153,64 @@
       "latitude": 28.582821,
       "longitude": 77.314517,
       "matchStatus": "matched",
-      "hygieneStatus": "shared_listing",
-      "isPrimaryForPlaceId": false,
+      "hygieneStatus": "critical_rating",
+      "isPrimaryForPlaceId": true,
       "isSharedListing": true,
       "distanceKm": 0,
       "mapsName": "Shubham Housing Development Finance CO. - Noida",
       "mapsAddress": "First Floor, C-51, C Block, Sector 2, Noida, Uttar Pradesh 201301, India",
       "mapsUri": "https://maps.google.com/?cid=9532347920226560261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "businessStatus": "OPERATIONAL",
-      "rating": null,
-      "userRatingCount": 0,
-      "phone": null,
-      "phoneStatus": null,
+      "rating": 2.4,
+      "userRatingCount": 17,
+      "phone": "1800 258 2225",
+      "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
       "primaryTheme": "interest_rate_terms",
-      "sampledReviews": []
+      "sampledReviews": [
+        {
+          "reviewId": "noida-r1",
+          "rating": 1,
+          "publishTime": "2023-02-08T15:29:59.475324Z",
+          "relativeTime": "3 years ago",
+          "text": "Beware of them , Check their documents property & thoroughly before signing agreement ,These people in meeting promise Loan on fixed rate but in documents mention as floating rate . So When Repo rate increases Loaner have to extra amount thus EMI amount is hiked. I as witness of my neighbor , had experienced that",
+          "themes": [
+            "interest_rate_terms"
+          ]
+        },
+        {
+          "reviewId": "noida-r2",
+          "rating": 5,
+          "publishTime": "2025-08-18T15:24:06.466574622Z",
+          "relativeTime": "a year ago",
+          "text": "My experience is good",
+          "themes": []
+        },
+        {
+          "reviewId": "noida-r3",
+          "rating": 5,
+          "publishTime": "2026-03-28T13:41:32.705331652Z",
+          "relativeTime": "8 months ago",
+          "text": "Good",
+          "themes": []
+        },
+        {
+          "reviewId": "noida-r4",
+          "rating": 1,
+          "publishTime": "2025-06-02T05:27:51.240298Z",
+          "relativeTime": "a year ago",
+          "text": "Bad service",
+          "themes": []
+        },
+        {
+          "reviewId": "noida-r5",
+          "rating": 5,
+          "publishTime": "2024-02-20T14:05:08.423533Z",
+          "relativeTime": "2 years ago",
+          "text": "Good 💯😊",
+          "themes": []
+        }
+      ]
     },
     {
       "id": "6aa37b465617949545c7dec5",

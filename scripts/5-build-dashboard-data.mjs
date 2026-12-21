@@ -78,6 +78,33 @@ function isDirectCompetitor(name) {
   return /(housing finance|home finance|home loan|ummeed|grihum|aham|aavas|aptus|aadhar|vridhi|nivara|indiabulls|pnb housing|lic housing)/i.test(name);
 }
 
+// Ensure shared placeIds assign primary ownership to the closest name match (e.g. "Head Office" -> "Gurgaon - Head Office")
+const placeGroups = {};
+for (const raw of maps.branches) {
+  if (raw.matchStatus === 'matched' && raw.placeId && VALID_BRAND_RE.test(raw.mapsName || '')) {
+    (placeGroups[raw.placeId] ||= []).push(raw);
+  }
+}
+const primaryBranchByPlace = {};
+for (const [pid, group] of Object.entries(placeGroups)) {
+  if (group.length === 1) {
+    primaryBranchByPlace[pid] = group[0].slug;
+  } else {
+    const scored = [...group].sort((a, b) => {
+      const mName = (a.mapsName || '').toLowerCase();
+      const score = x => {
+        let s = 0;
+        if (mName.includes('head office') && x.branchName.toLowerCase().includes('head office')) s += 100;
+        if (mName.includes(x.branchName.toLowerCase())) s += 50;
+        if (typeof x.distanceKm === 'number') s -= x.distanceKm;
+        return s;
+      };
+      return score(b) - score(a);
+    });
+    primaryBranchByPlace[pid] = scored[0].slug;
+  }
+}
+
 // Normalize all 227 branches with strict brand verification
 const branches = maps.branches.map(raw => {
   const b = { ...raw };
@@ -93,6 +120,9 @@ const branches = maps.branches.map(raw => {
     b.businessStatus = null;
     b.mapsUri = null;
     b.sampledReviews = [];
+  } else if (b.matchStatus === 'matched' && b.placeId) {
+    b.isPrimaryForPlaceId = primaryBranchByPlace[b.placeId] === b.slug;
+    b.isSharedListing = (placeGroups[b.placeId]?.length || 0) > 1;
   }
 
   let hygieneStatus = 'healthy';

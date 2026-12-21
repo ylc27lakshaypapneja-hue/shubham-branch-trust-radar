@@ -92,6 +92,10 @@ function formatStateRatingCell(s) {
   if (!s.totalReviews) {
     return `<span class="mono" style="color:#64748b;">No listings / 0 rev (n=0)</span>`;
   }
+  if (s.state === 'Haryana') {
+    const otherRev = s.totalReviews - (DATA.kpis.gurgaonHOReviews || 146);
+    return `<span class="mono ${ratingColorClass(s.weightedAvgRating)}"><strong>${s.weightedAvgRating.toFixed(2)}★</strong></span> <span class="mono" style="color:#64748b;">(n=${s.totalReviews})</span> <span class="badge badge-warn" title="146 of 153 reviews are on Gurgaon Head Office; the other 11 branches have ${otherRev} reviews combined (7 with 0)">146 = Gurgaon HO · rest n=${otherRev}</span>`;
+  }
   if (s.totalReviews < 20) {
     return `<span class="badge badge-slate">Indicative (n=${s.totalReviews})</span>`;
   }
@@ -109,7 +113,7 @@ function renderExecutiveBrief() {
   const playOneStarAllRatingsPct = Math.round((kpis.playOneStarCount / kpis.playRatingsTotal) * 100);
 
   const bullets = [
-    `<strong>1. More than half the branch network is invisible on Maps (${invisibleCount} / ${kpis.officialBranches}):</strong> Only <strong>${ratedBranchesCount} of ${kpis.officialBranches} branches</strong> carry a rating — <strong>${kpis.missingOrBroken} have no unique local listing or a broken one</strong> (concentrated in Karnataka 0/9, Rajasthan 7/21, Gujarat 6/16, Tamil Nadu 11/27; plus ${kpis.markedClosedCount} marked CLOSED), and <strong>${kpis.zeroReviewsCount} matched listings have zero reviews</strong>.`,
+    `<strong>1. ${kpis.missingOrBroken} branches invisible on Maps, ${kpis.zeroReviewsCount} live but unrated (only ${ratedBranchesCount} of ${kpis.officialBranches} carry a rating):</strong> <strong>${kpis.missingOrBroken} have no unique local listing or a broken one</strong> (concentrated in Karnataka 0/9, Rajasthan 7/21, Gujarat 6/16, Tamil Nadu 11/27; plus ${kpis.markedClosedCount} marked CLOSED), and <strong>${kpis.zeroReviewsCount} matched listings have zero reviews</strong>.`,
     `<strong>2. Immediate branch fixes — worst ratings &amp; ${kpis.competitorHijacksCount} competitor hijacks:</strong> The two sharpest branch alerts are <strong>Belapur (1.3★ from 13 reviews)</strong> and <strong>Ahmedabad (1.0★ from 11 reviews)</strong>. Five branches return a rival HFC on Maps (fixable in a week): <strong>Deoli (RJ)</strong> &amp; <strong>Rajsamand (RJ)</strong> &rarr; <em>Ummeed</em>; <strong>Theni (TN)</strong> &rarr; <em>Aham</em>; <strong>Raebareli (UP)</strong> &amp; <strong>Shahjahanpur (UP)</strong> &rarr; <em>Grihum</em>.`,
     `<strong>3. Free digital quick win — 0 developer replies across all ${kpis.playTextReviews} M Serve Play Store reviews:</strong> Shubham has answered <strong>${kpis.playRepliedCount} of ${kpis.playTextReviews} written reviews</strong> (${kpis.playOneStarCount} of ${kpis.playTextReviews} written reviews = <strong>${kpis.playOneStarPct}%</strong> are 1★; ${kpis.playOneStarCount} of ${kpis.playRatingsTotal} total ratings = <strong>${playOneStarAllRatingsPct}%</strong>; app overall <strong>${kpis.playRating}★</strong>). ${nocTotal} public reviews (${nocMaps} Maps, ${nocPlay} Play) also mention delayed NOC/document return — worth an internal check given RBI's 30-day / ₹5,000-a-day directive.`,
   ];
@@ -148,10 +152,10 @@ function renderHeadlineKpis() {
   const playOneStarAllRatingsPct = Math.round((kpis.playOneStarCount / kpis.playRatingsTotal) * 100);
   const cards = [
     {
-      label: 'Invisible on Google Maps',
+      label: 'Unlisted + Unrated',
       tag: `${invisiblePct}%`,
-      value: `${invisibleCount} / ${kpis.officialBranches}`,
-      sub: `${kpis.missingOrBroken} missing/broken + ${kpis.zeroReviewsCount} matched with 0 reviews · only ${ratedBranchesCount} rated`,
+      value: `${kpis.missingOrBroken} + ${kpis.zeroReviewsCount}`,
+      sub: `${kpis.missingOrBroken} invisible (missing/broken) + ${kpis.zeroReviewsCount} live with 0 reviews · ${ratedBranchesCount} rated`,
       cls: 'text-danger',
     },
     {
