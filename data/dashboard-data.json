@@ -1,9 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T06:37:56.109Z",
+    "generatedAt": "2026-12-21T06:49:36.040Z",
     "pullDate": "2026-12-19",
     "officialBranchCount": 227,
-    "statesCount": 14,
+    "statesCount": 13,
+    "stateSummaryRowsCount": 14,
     "officialTollFree": "1800-258-2225",
     "officialWhatsApp": "7048951418",
     "playStoreAppId": "com.nucleus.finnone.mobile.shubham.mserve.eng"

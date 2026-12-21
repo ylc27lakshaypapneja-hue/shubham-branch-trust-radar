@@ -278,7 +278,7 @@
         <div class="card">
           <div class="card-head">
             <div>
-              <h3>State-Wise Google Maps Coverage &amp; Rating (All 13 States)</h3>
+              <h3>State-Wise Google Maps Coverage &amp; Rating (13 States + Head Office)</h3>
               <p class="card-sub">Every state rating shows sample size <code>n</code>. States with <code>n &lt; 20</code> reviews are marked <strong>Indicative</strong> and not shown as comparable ratings.</p>
             </div>
           </div>
@@ -368,7 +368,7 @@
         <div class="filter-bar no-print">
           <input type="search" id="filter-search" class="input-control" placeholder="Search branch, city, pincode, or state…" />
           <select id="filter-state" class="select-control">
-            <option value="">All 13 States</option>
+            <option value="">All 13 States (incl. Gurgaon HO)</option>
           </select>
           <select id="filter-hygiene" class="select-control">
             <option value="">All Maps Statuses</option>
@@ -578,7 +578,7 @@
         <div class="card">
           <h3>Data Sources</h3>
           <ul class="clean-list">
-            <li><strong>Official Branch Directory:</strong> Scraped directly from <code>https://www.shubham.co/branch-network</code> — 227 active branches across 13 states with official coordinates and pincodes.</li>
+            <li><strong>Official Branch Directory:</strong> Scraped directly from <code>https://www.shubham.co/branch-network</code> — 227 active branches across 13 states with official coordinates and pincodes. In the state summary table, <strong>Gurgaon — Head Office</strong> (146 reviews) is shown as a separate 14th row from <strong>Haryana (ex-Head Office)</strong> (11 retail branches, 7 reviews) so one corporate building does not masquerade as a state-wide rating.</li>
             <li><strong>Google Maps Audit:</strong> Queried via Google Places API (New) <code>places:searchText</code> with a 20 km location bias around each branch's official coordinates.</li>
             <li><strong>Google Play Store:</strong> Pulled live via <code>google-play-scraper</code> for <code>com.nucleus.finnone.mobile.shubham.mserve.eng</code> (India / English).</li>
             <li><strong>Official Contact Baseline:</strong> Verified toll-free <code>1800-258-2225</code> and WhatsApp <code>7048951418</code> from <code>shubham.co</code>.</li>
