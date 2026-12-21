@@ -92,10 +92,6 @@ function formatStateRatingCell(s) {
   if (!s.totalReviews) {
     return `<span class="mono" style="color:#64748b;">No listings / 0 rev (n=0)</span>`;
   }
-  if (s.state === 'Haryana') {
-    const otherRev = s.totalReviews - (DATA.kpis.gurgaonHOReviews || 146);
-    return `<span class="mono ${ratingColorClass(s.weightedAvgRating)}"><strong>${s.weightedAvgRating.toFixed(2)}★</strong></span> <span class="mono" style="color:#64748b;">(n=${s.totalReviews})</span> <span class="badge badge-warn" title="146 of 153 reviews are on Gurgaon Head Office; the other 11 branches have ${otherRev} reviews combined (7 with 0)">146 = Gurgaon HO · rest n=${otherRev}</span>`;
-  }
   if (s.totalReviews < 20) {
     return `<span class="badge badge-slate">Indicative (n=${s.totalReviews})</span>`;
   }
@@ -263,21 +259,45 @@ function renderHygieneTab() {
     )
     .join('');
 
-  // Full 13-state spread table with n & Indicative flags
+  // Full 13-state spread table with n & Indicative flags (Haryana split into ex-HO retail branches + Gurgaon Head Office)
   const stateSpreadTbody = document.getElementById('tbody-state-spread');
   if (stateSpreadTbody) {
-    stateSpreadTbody.innerHTML = DATA.states
-      .map(s => {
+    const rows = [];
+    for (const s of DATA.states) {
+      if (s.state === 'Haryana') {
+        const hoRev = DATA.kpis.gurgaonHOReviews || 146;
+        const hoRating = DATA.kpis.gurgaonHORating || 2.7;
+        const restBranches = s.officialBranches - 1;
+        const restMatched = s.uniqueMatched - 1;
+        const restCov = Number(((restMatched / restBranches) * 100).toFixed(1));
+        const restRev = s.totalReviews - hoRev;
+        const covCls = restCov < 50 ? 'text-danger' : restCov < 75 ? 'text-warn' : 'text-success';
+        rows.push(`
+          <tr>
+            <td><strong>Haryana (ex-Head Office)</strong></td>
+            <td class="mono">${restMatched} / ${restBranches}</td>
+            <td class="mono ${covCls}">${restCov.toFixed(1)}%</td>
+            <td><span class="badge badge-slate">Indicative (n=${restRev})</span></td>
+          </tr>`);
+        rows.push(`
+          <tr style="background:#f8fafc;">
+            <td><strong>Gurgaon — Head Office</strong> <span style="font-size:11px;color:#64748b;">(separated)</span></td>
+            <td class="mono">1 / 1</td>
+            <td class="mono text-success">100.0%</td>
+            <td><span class="mono text-warn"><strong>${hoRating.toFixed(2)}★</strong></span> <span class="mono" style="color:#64748b;">(n=${hoRev})</span></td>
+          </tr>`);
+      } else {
         const covCls = s.coveragePct < 50 ? 'text-danger' : s.coveragePct < 75 ? 'text-warn' : 'text-success';
-        return `
+        rows.push(`
           <tr>
             <td><strong>${esc(s.state)}</strong></td>
             <td class="mono">${s.uniqueMatched} / ${s.officialBranches}</td>
             <td class="mono ${covCls}">${s.coveragePct.toFixed(1)}%</td>
             <td>${formatStateRatingCell(s)}</td>
-          </tr>`;
-      })
-      .join('');
+          </tr>`);
+      }
+    }
+    stateSpreadTbody.innerHTML = rows.join('');
   }
 
   // State coverage stacked bar chart
