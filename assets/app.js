@@ -88,56 +88,97 @@ function renderAll() {
   renderPlayStoreTab();
 }
 
+function formatStateRatingCell(s) {
+  if (!s.totalReviews) {
+    return `<span class="mono" style="color:#64748b;">No listings / 0 rev (n=0)</span>`;
+  }
+  if (s.totalReviews < 20) {
+    return `<span class="badge badge-slate">Indicative (n=${s.totalReviews})</span>`;
+  }
+  return `<span class="mono ${ratingColorClass(s.weightedAvgRating)}"><strong>${s.weightedAvgRating.toFixed(2)}★</strong></span> <span class="mono" style="color:#64748b;">(n=${s.totalReviews})</span>`;
+}
+
 function renderExecutiveBrief() {
   const { kpis } = DATA;
-  const avgPerMatched = (kpis.totalMapsReviews / kpis.uniqueMatched).toFixed(1);
+  const hijacks = DATA.branches.filter(b => b.hygieneStatus === 'competitor_hijack');
+  const hijackList = hijacks
+    .map(b => `<strong>${esc(b.branchName)} (${esc(b.state)})</strong> &rarr; <em>${esc(b.topReturnedNonShubham)}</em>`)
+    .join('; ');
+  const nocTheme = DATA.themes.find(t => t.id === 'property_docs_noc');
+  const nocTotal = nocTheme ? nocTheme.totalNegCount : 5;
+  const nocMaps = nocTheme ? nocTheme.mapsNegCount : 4;
+  const nocPlay = nocTheme ? nocTheme.playNegCount : 1;
+  const playOneStarAllRatingsPct = Math.round((kpis.playOneStarCount / kpis.playRatingsTotal) * 100);
+
   const bullets = [
-    `<strong>${kpis.missingOrBroken} of ${kpis.officialBranches} branches (${kpis.missingOrBrokenPct}%)</strong> lack a unique local Google Maps listing — including <strong>0 of 9 in Karnataka</strong>, <strong>${kpis.competitorHijacksCount} returning direct competitors</strong> (Ummeed, Grihum, Aham), and <strong>${kpis.markedClosedCount} active branches marked CLOSED</strong>.`,
-    `National Google Maps rating is <strong>${kpis.weightedAvgRating}★ across ${kpis.totalMapsReviews} reviews</strong> — averaging just <strong>~${avgPerMatched} reviews per matched branch</strong> (with <strong>${kpis.zeroReviewsCount} matched branches at 0 reviews</strong>), so low volume amplifies negative skew; Gurgaon HO alone holds ${kpis.gurgaonHOReviews} reviews (${kpis.gurgaonHORating}★).`,
-    `<strong>0 developer replies across all ${kpis.playTextReviews} written M Serve Play Store reviews</strong> — where <strong>${kpis.playOneStarCount} of ${kpis.playTextReviews} written reviews (${kpis.playOneStarPct}%) are 1★</strong> (app overall: ${kpis.playRating}★ across ${kpis.playRatingsTotal} star ratings).`,
+    `<strong>1. State-concentrated Maps gap, not a uniform national issue:</strong> Coverage collapses in <strong>Karnataka (0/9)</strong>, <strong>Rajasthan (7/21)</strong>, <strong>Gujarat (6/16)</strong>, and <strong>Tamil Nadu (11/27)</strong>, while <strong>Madhya Pradesh (15/17)</strong>, <strong>Uttar Pradesh (23/29)</strong>, and <strong>Maharashtra (26/34)</strong> are largely mapped. Plus <strong>${kpis.markedClosedCount} active branches are marked CLOSED</strong> on Google Maps.`,
+    `<strong>2. Five branches currently return a direct competitor on Google Maps (fixable in a week):</strong> ${hijackList}.`,
+    `<strong>3. Per-day RBI liability &amp; 0% Play Store replies:</strong> <strong>${nocTotal} borrowers (${nocMaps} Maps, ${nocPlay} Play Store) report delayed NOC or original property document return</strong> — against an RBI Sept 2023 rule that charges <strong>₹5,000/day past 30 days</strong>. Meanwhile, <strong>M Serve has 0 developer replies across all ${kpis.playTextReviews} written reviews</strong> (${kpis.playOneStarCount} of ${kpis.playTextReviews} written reviews = <strong>${kpis.playOneStarPct}%</strong> are 1★; ${kpis.playOneStarCount} of ${kpis.playRatingsTotal} total star ratings = <strong>${playOneStarAllRatingsPct}%</strong>).`,
   ];
   document.getElementById('exec-bullets').innerHTML = bullets
     .map(b => `<div class="exec-bullet">${b}</div>`)
     .join('');
+
+  // Populate the key state spread table inside the 10-second brief
+  const briefOrder = ['Tamil Nadu', 'Rajasthan', 'Gujarat', 'Karnataka', 'Delhi / NCR', 'Maharashtra', 'Uttar Pradesh', 'Madhya Pradesh'];
+  const briefStates = briefOrder
+    .map(name => DATA.states.find(s => s.state === name))
+    .filter(Boolean);
+  const briefTbody = document.getElementById('tbody-brief-states');
+  if (briefTbody) {
+    briefTbody.innerHTML = briefStates
+      .map(s => {
+        const covCls = s.coveragePct < 50 ? 'text-danger' : s.coveragePct < 75 ? 'text-warn' : 'text-success';
+        return `
+          <tr>
+            <td><strong>${esc(s.state)}</strong></td>
+            <td class="mono">${s.uniqueMatched} / ${s.officialBranches}</td>
+            <td class="mono ${covCls}">${s.coveragePct.toFixed(1)}%</td>
+            <td>${formatStateRatingCell(s)}</td>
+          </tr>`;
+      })
+      .join('');
+  }
 }
 
 function renderHeadlineKpis() {
   const { kpis } = DATA;
   const avgPerMatched = (kpis.totalMapsReviews / kpis.uniqueMatched).toFixed(1);
+  const playOneStarAllRatingsPct = Math.round((kpis.playOneStarCount / kpis.playRatingsTotal) * 100);
   const cards = [
     {
       label: 'Missing / Broken on Maps',
       tag: `${kpis.missingOrBrokenPct}%`,
       value: `${kpis.missingOrBroken} / ${kpis.officialBranches}`,
-      sub: `${kpis.uniqueMatched} unique verified listings`,
+      sub: `Concentrated in KA (0/9), RJ (7/21), GJ (6/16), TN (11/27)`,
       cls: 'text-danger',
     },
     {
       label: 'Competitor Hijacks + Closed',
-      tag: 'Urgent',
+      tag: 'Fix in 1 wk',
       value: `${kpis.competitorHijacksCount} + ${kpis.markedClosedCount}`,
-      sub: `${kpis.competitorHijacksCount} rival HFCs · ${kpis.markedClosedCount} marked closed`,
+      sub: `Deoli, Rajsamand, Theni, Raebareli, Shahjahanpur + ${kpis.markedClosedCount} closed`,
       cls: 'text-danger',
     },
     {
       label: 'National Maps Rating',
       tag: `~${avgPerMatched}/branch`,
       value: `${kpis.weightedAvgRating}★`,
-      sub: `${kpis.totalMapsReviews} rev across ${kpis.uniqueMatched} matched (${kpis.zeroReviewsCount} have 0) · HO ${kpis.gurgaonHORating}★`,
+      sub: `${kpis.totalMapsReviews} rev across ${kpis.uniqueMatched} matched (${kpis.zeroReviewsCount} have 0) · low volume skews low`,
       cls: 'text-warn',
     },
     {
-      label: 'Matched Missing Phone',
-      tag: 'Hygiene',
-      value: `${kpis.missingPhoneCount}`,
-      sub: `${((kpis.missingPhoneCount / kpis.uniqueMatched) * 100).toFixed(0)}% of matched listings`,
-      cls: 'text-warn',
+      label: 'NOC / Property Docs Risk',
+      tag: 'RBI ₹5k/day',
+      value: `5 reports`,
+      sub: `4 Maps + 1 Play Store · ₹5,000/day penalty past 30 days`,
+      cls: 'text-danger',
     },
     {
       label: 'M Serve Play Store',
       tag: `0/${kpis.playTextReviews} Replies`,
       value: `${kpis.playRating}★`,
-      sub: `${kpis.playOneStarCount}/${kpis.playTextReviews} written reviews (${kpis.playOneStarPct}%) are 1★ · ${kpis.playRatingsTotal} ratings`,
+      sub: `${kpis.playOneStarCount}/${kpis.playTextReviews} written (${kpis.playOneStarPct}%) are 1★ · ${playOneStarAllRatingsPct}% of ${kpis.playRatingsTotal} ratings`,
       cls: 'text-danger',
     },
   ];
@@ -216,6 +257,23 @@ function renderHygieneTab() {
       </tr>`
     )
     .join('');
+
+  // Full 13-state spread table with n & Indicative flags
+  const stateSpreadTbody = document.getElementById('tbody-state-spread');
+  if (stateSpreadTbody) {
+    stateSpreadTbody.innerHTML = DATA.states
+      .map(s => {
+        const covCls = s.coveragePct < 50 ? 'text-danger' : s.coveragePct < 75 ? 'text-warn' : 'text-success';
+        return `
+          <tr>
+            <td><strong>${esc(s.state)}</strong></td>
+            <td class="mono">${s.uniqueMatched} / ${s.officialBranches}</td>
+            <td class="mono ${covCls}">${s.coveragePct.toFixed(1)}%</td>
+            <td>${formatStateRatingCell(s)}</td>
+          </tr>`;
+      })
+      .join('');
+  }
 
   // State coverage stacked bar chart
   const ctx = document.getElementById('chart-state-coverage');
@@ -366,53 +424,34 @@ function renderMapMarkers(list) {
 }
 
 function renderThemesTab() {
-  const ctx = document.getElementById('chart-themes');
-  if (ctx && window.Chart) {
-    new Chart(ctx, {
-      type: 'bar',
-      data: {
-        labels: DATA.themes.map(t => t.label),
-        datasets: [
-          {
-            label: 'Google Maps (1–2★ Sampled)',
-            data: DATA.themes.map(t => t.mapsNegCount),
-            backgroundColor: '#004a98',
-            borderRadius: 4,
-          },
-          {
-            label: 'M Serve Play Store (1–2★)',
-            data: DATA.themes.map(t => t.playNegCount),
-            backgroundColor: '#f7931e',
-            borderRadius: 4,
-          },
-        ],
-      },
-      options: {
-        indexAxis: 'y',
-        responsive: true,
-        maintainAspectRatio: false,
-        scales: {
-          x: { stacked: true, grid: { color: '#e2e8f0' } },
-          y: { stacked: true, grid: { display: false } },
-        },
-        plugins: { legend: { position: 'top' } },
-      },
-    });
+  const matrixTbody = document.getElementById('tbody-exposure-matrix');
+  if (matrixTbody) {
+    matrixTbody.innerHTML = DATA.themes
+      .map(
+        t => `
+        <tr>
+          <td><strong>${esc(t.label)}</strong></td>
+          <td><span class="badge ${t.id === 'property_docs_noc' ? 'badge-danger' : 'badge-warn'}">${esc(t.rbiFlag)}</span></td>
+          <td class="mono">${t.mapsNegCount}</td>
+          <td class="mono">${t.playNegCount}</td>
+          <td style="font-size:12.5px;color:#475569;">${esc(t.exposureNote || t.description)}</td>
+        </tr>`
+      )
+      .join('');
   }
 
   document.getElementById('themes-cards').innerHTML = DATA.themes
     .map(
       t => `
-      <article class="theme-card">
+      <article class="theme-card ${t.id === 'property_docs_noc' ? 'border-danger' : ''}">
         <div class="theme-head">
           <h3>${esc(t.label)}</h3>
-          <span class="badge badge-danger">${esc(t.rbiFlag)}</span>
+          <span class="badge ${t.id === 'property_docs_noc' ? 'badge-danger' : 'badge-warn'}">${esc(t.rbiFlag)}</span>
         </div>
-        <p class="card-sub">${esc(t.description)}</p>
+        <p class="card-sub">${esc(t.exposureNote || t.description)}</p>
         <div class="theme-counts">
-          <span class="badge badge-navy">Total 1–2★: ${t.totalNegCount}</span>
-          <span class="badge badge-slate">Maps: ${t.mapsNegCount}</span>
-          <span class="badge badge-warn">Play Store: ${t.playNegCount}</span>
+          <span class="badge badge-slate">Maps 1–2★: ${t.mapsNegCount}</span>
+          <span class="badge badge-slate">Play Store 1–2★: ${t.playNegCount}</span>
         </div>
         ${
           t.quotes.length
@@ -439,7 +478,7 @@ function renderPlayStoreTab() {
   const { playStore, kpis } = DATA;
   const pkpis = [
     { label: 'Play Store Rating', tag: 'Live', value: `${playStore.score}★`, sub: `${playStore.ratingsTotal} total ratings · ${playStore.installs} installs`, cls: 'text-warn' },
-    { label: '1★ Share (Written Reviews)', tag: `${kpis.playOneStarCount} of ${kpis.playTextReviews}`, value: `${kpis.playOneStarPct}%`, sub: `Among ${kpis.playTextReviews} written reviews (${playStore.ratingsTotal} total star ratings)`, cls: 'text-danger' },
+    { label: '1★ Share (Written Reviews)', tag: `${kpis.playOneStarCount} of ${kpis.playTextReviews}`, value: `${kpis.playOneStarPct}%`, sub: `Written reviews (46/63 = 73%) · vs 34% of ${playStore.ratingsTotal} total star ratings`, cls: 'text-danger' },
     { label: 'Developer Reply Rate', tag: '0 Replies', value: '0%', sub: `0 of ${kpis.playTextReviews} reviews answered`, cls: 'text-danger' },
     { label: 'Current Version', tag: 'Android', value: `v${playStore.version || '—'}`, sub: 'M Serve – Shubham Housing Finance', cls: '' },
   ];

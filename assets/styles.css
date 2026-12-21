@@ -242,6 +242,26 @@ body {
 
 .exec-bullet strong { color: var(--slate-900); }
 
+.brief-state-wrap {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--slate-200);
+}
+
+.brief-state-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--slate-500);
+  margin-bottom: 8px;
+}
+
+.brief-table td, .brief-table th {
+  padding: 6px 10px !important;
+  font-size: 12px !important;
+}
+
 /* Badges */
 .badge {
   display: inline-flex;

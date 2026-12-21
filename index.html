@@ -37,7 +37,7 @@
         <div class="snapshot-pills">
           <div class="meta-pill">
             <span class="meta-label">Data Pull</span>
-            <strong class="meta-value mono" id="pull-date">—</strong>
+            <strong class="meta-value mono" id="pull-date">2026-12-19</strong>
           </div>
           <div class="meta-pill">
             <span class="meta-label">Official Branches</span>
@@ -63,7 +63,7 @@
     </div>
   </div>
 
-  <!-- 10-Second Executive Brief -->
+  <!-- 10-Second Executive Brief (pre-rendered for instant load & link previews) -->
   <section class="exec-brief-wrap" aria-label="Executive Brief">
     <div class="container">
       <div class="exec-brief-card">
@@ -72,15 +72,74 @@
           <span class="badge badge-live">100% LIVE PUBLIC DATA</span>
         </div>
         <div class="exec-bullets" id="exec-bullets">
-          <div class="exec-bullet">Loading live audit findings…</div>
+          <div class="exec-bullet">
+            <strong>1. State-concentrated Maps gap, not a uniform national issue:</strong> Coverage collapses in <strong>Karnataka (0/9)</strong>, <strong>Rajasthan (7/21)</strong>, <strong>Gujarat (6/16)</strong>, and <strong>Tamil Nadu (11/27)</strong>, while <strong>Madhya Pradesh (15/17)</strong>, <strong>Uttar Pradesh (23/29)</strong>, and <strong>Maharashtra (26/34)</strong> are largely mapped. Plus <strong>6 active branches are marked CLOSED</strong> on Google Maps.
+          </div>
+          <div class="exec-bullet">
+            <strong>2. Five branches currently return a direct competitor on Google Maps (fixable in a week):</strong> <strong>Deoli (RJ)</strong> &rarr; <em>Ummeed Housing Finance</em>; <strong>Rajsamand (RJ)</strong> &rarr; <em>Ummeed Housing Finance</em>; <strong>Theni (TN)</strong> &rarr; <em>Aham Housing Finance</em>; <strong>Raebareli (UP)</strong> &rarr; <em>Grihum Housing Finance</em>; <strong>Shahjahanpur (UP)</strong> &rarr; <em>Grihum Housing Finance</em>.
+          </div>
+          <div class="exec-bullet">
+            <strong>3. Per-day RBI liability &amp; 0% Play Store replies:</strong> <strong>5 borrowers (4 Maps, 1 Play Store) report delayed NOC or original property document return</strong> — against an RBI Sept 2023 rule that charges <strong>₹5,000/day past 30 days</strong>. Meanwhile, <strong>M Serve has 0 developer replies across all 63 written reviews</strong> (46 of 63 written reviews = <strong>73%</strong> are 1★; 46 of 134 total star ratings = <strong>34%</strong>).
+          </div>
+        </div>
+        <div class="brief-state-wrap">
+          <div class="brief-state-title">Key State Coverage &amp; Rating Spread (ratings with n &lt; 20 marked indicative)</div>
+          <div class="table-wrap">
+            <table class="data-table compact brief-table">
+              <thead>
+                <tr>
+                  <th>State</th>
+                  <th>Matched / Official</th>
+                  <th>Coverage</th>
+                  <th>Maps Rating (n)</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-brief-states">
+                <tr><td><strong>Tamil Nadu</strong></td><td class="mono">11 / 27</td><td class="mono text-danger">40.7%</td><td class="mono">Indicative (n=16)</td></tr>
+                <tr><td><strong>Rajasthan</strong></td><td class="mono">7 / 21</td><td class="mono text-danger">33.3%</td><td class="mono">Indicative (n=4)</td></tr>
+                <tr><td><strong>Gujarat</strong></td><td class="mono">6 / 16</td><td class="mono text-danger">37.5%</td><td class="mono text-danger"><strong>2.05★</strong> (n=22)</td></tr>
+                <tr><td><strong>Karnataka</strong></td><td class="mono">0 / 9</td><td class="mono text-danger">0.0%</td><td class="mono">No listings (n=0)</td></tr>
+                <tr><td><strong>Delhi / NCR</strong></td><td class="mono">14 / 21</td><td class="mono text-warn">66.7%</td><td class="mono text-danger"><strong>2.41★</strong> (n=51)</td></tr>
+                <tr><td><strong>Maharashtra</strong></td><td class="mono">26 / 34</td><td class="mono">76.5%</td><td class="mono text-danger"><strong>2.14★</strong> (n=69)</td></tr>
+                <tr><td><strong>Uttar Pradesh</strong></td><td class="mono">23 / 29</td><td class="mono">79.3%</td><td class="mono text-warn"><strong>2.98★</strong> (n=69)</td></tr>
+                <tr><td><strong>Madhya Pradesh</strong></td><td class="mono">15 / 17</td><td class="mono text-success">88.2%</td><td class="mono text-warn"><strong>3.25★</strong> (n=20)</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- KPI Strip -->
+  <!-- KPI Strip (pre-rendered for instant load & link previews) -->
   <section class="container kpi-section" aria-label="Headline KPIs">
-    <div class="kpi-grid" id="headline-kpis"></div>
+    <div class="kpi-grid" id="headline-kpis">
+      <article class="kpi-card">
+        <div class="kpi-header"><span class="kpi-label">Missing / Broken on Maps</span><span class="kpi-tag">38.3%</span></div>
+        <div class="kpi-value mono text-danger">87 / 227</div>
+        <div class="kpi-sub">Concentrated in KA (0/9), RJ (7/21), GJ (6/16), TN (11/27)</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-header"><span class="kpi-label">Competitor Hijacks + Closed</span><span class="kpi-tag">Fix in 1 wk</span></div>
+        <div class="kpi-value mono text-danger">5 + 6</div>
+        <div class="kpi-sub">Deoli, Rajsamand, Theni, Raebareli, Shahjahanpur + 6 closed</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-header"><span class="kpi-label">National Maps Rating</span><span class="kpi-tag">~3.1/branch</span></div>
+        <div class="kpi-value mono text-warn">2.68★</div>
+        <div class="kpi-sub">436 rev across 140 matched (41 have 0) · low volume skews low</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-header"><span class="kpi-label">NOC / Property Docs Risk</span><span class="kpi-tag">RBI ₹5k/day</span></div>
+        <div class="kpi-value mono text-danger">5 reports</div>
+        <div class="kpi-sub">4 Maps + 1 Play Store · ₹5,000/day penalty past 30 days</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-header"><span class="kpi-label">M Serve Play Store</span><span class="kpi-tag">0/63 Replies</span></div>
+        <div class="kpi-value mono text-danger">3.15★</div>
+        <div class="kpi-sub">46/63 written (73%) are 1★ · 34% of 134 ratings</div>
+      </article>
+    </div>
   </section>
 
   <!-- Tab Navigation -->
@@ -89,7 +148,7 @@
       <button class="tab-btn active" role="tab" aria-selected="true" data-tab="hygiene" type="button">
         <span class="tab-num">01</span>
         <span>Maps Hygiene &amp; Hijacks</span>
-        <span class="tab-count danger" id="count-hygiene">—</span>
+        <span class="tab-count danger" id="count-hygiene">87</span>
       </button>
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="branches" type="button">
         <span class="tab-num">02</span>
@@ -104,7 +163,7 @@
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="playstore" type="button">
         <span class="tab-num">04</span>
         <span>M Serve App Friction</span>
-        <span class="tab-count danger" id="count-play">—</span>
+        <span class="tab-count danger" id="count-play">3.15★</span>
       </button>
       <button class="tab-btn tab-right" role="tab" aria-selected="false" data-tab="methodology" type="button">
         <span>Methodology &amp; Privacy</span>
@@ -134,10 +193,10 @@
         <div class="card border-danger">
           <div class="card-head">
             <div>
-              <h3>Direct Competitor Hijacks (<span id="hijack-count">—</span> Branches)</h3>
+              <h3>Direct Competitor Hijacks (<span id="hijack-count">5</span> Branches)</h3>
               <p class="card-sub">Searching Shubham's branch name + state on Google Maps returns a rival housing finance company.</p>
             </div>
-            <span class="badge badge-danger">HIGH RISK</span>
+            <span class="badge badge-danger">FIX IN A WEEK</span>
           </div>
           <div class="table-wrap">
             <table class="data-table compact">
@@ -148,7 +207,13 @@
                   <th>Returned Instead on Google Maps</th>
                 </tr>
               </thead>
-              <tbody id="tbody-hijacks"></tbody>
+              <tbody id="tbody-hijacks">
+                <tr><td><strong>Deoli</strong></td><td>Rajasthan</td><td><span class="badge badge-danger">Ummeed Housing Finance Pvt. Ltd - Deoli</span></td></tr>
+                <tr><td><strong>Rajsamand</strong></td><td>Rajasthan</td><td><span class="badge badge-danger">Ummeed Housing Finance Pvt Ltd - Rajsamand</span></td></tr>
+                <tr><td><strong>Theni</strong></td><td>Tamil Nadu</td><td><span class="badge badge-danger">Aham Housing Finance Limited - Theni</span></td></tr>
+                <tr><td><strong>Raebareli</strong></td><td>Uttar Pradesh</td><td><span class="badge badge-danger">Grihum Housing Finance Limited - Home Loan Raebareli</span></td></tr>
+                <tr><td><strong>Shahjahanpur</strong></td><td>Uttar Pradesh</td><td><span class="badge badge-danger">Grihum Housing Finance Limited - Home Loan Shahjahanpur</span></td></tr>
+              </tbody>
             </table>
           </div>
         </div>
@@ -156,7 +221,7 @@
         <div class="card border-warn">
           <div class="card-head">
             <div>
-              <h3>Active Branches Marked CLOSED on Maps (<span id="closed-count">—</span>)</h3>
+              <h3>Active Branches Marked CLOSED on Maps (<span id="closed-count">6</span>)</h3>
               <p class="card-sub">Listed as active on <code>shubham.co</code>, yet Google Maps tells borrowers the branch is closed.</p>
             </div>
             <span class="badge badge-warn">FIX QUICKLY</span>
@@ -171,7 +236,14 @@
                   <th>Reviews</th>
                 </tr>
               </thead>
-              <tbody id="tbody-closed"></tbody>
+              <tbody id="tbody-closed">
+                <tr><td><strong>Gwalior</strong></td><td>Madhya Pradesh</td><td><span class="badge badge-warn">CLOSED_PERMANENTLY</span></td><td class="mono">4</td></tr>
+                <tr><td><strong>Ahmednagar</strong></td><td>Maharashtra</td><td><span class="badge badge-warn">CLOSED_PERMANENTLY</span></td><td class="mono">0</td></tr>
+                <tr><td><strong>Latur</strong></td><td>Maharashtra</td><td><span class="badge badge-warn">CLOSED_TEMPORARILY</span></td><td class="mono">3</td></tr>
+                <tr><td><strong>Nandurbar</strong></td><td>Maharashtra</td><td><span class="badge badge-warn">CLOSED_PERMANENTLY</span></td><td class="mono">0</td></tr>
+                <tr><td><strong>Amritsar</strong></td><td>Punjab</td><td><span class="badge badge-warn">CLOSED_PERMANENTLY</span></td><td class="mono">1</td></tr>
+                <tr><td><strong>Patiala</strong></td><td>Punjab</td><td><span class="badge badge-warn">CLOSED_PERMANENTLY</span></td><td class="mono">1</td></tr>
+              </tbody>
             </table>
           </div>
         </div>
@@ -181,7 +253,7 @@
       <div class="card">
         <div class="card-head">
           <div>
-            <h3>Unrelated Businesses Returned Instead of Shubham (<span id="unrelated-count">—</span> Branches — incl. 0/9 in Karnataka)</h3>
+            <h3>Unrelated Businesses Returned Instead of Shubham (<span id="unrelated-count">13</span> Branches — incl. 0/9 in Karnataka)</h3>
             <p class="card-sub">Because no official Shubham listing exists locally, borrowers searching Google Maps land on unrelated businesses sharing the word "Shubham" (e.g., <em>Shubham Associates</em>, <em>Shubham Properties</em>, saree shops).</p>
           </div>
           <span class="badge badge-danger">KARNATAKA 0/9</span>
@@ -201,40 +273,62 @@
         </div>
       </div>
 
-      <!-- State Coverage & Rating Chart -->
+      <!-- State Coverage & Rating Spread -->
       <div class="two-col-charts">
         <div class="card">
           <div class="card-head">
             <div>
-              <h3>State-Wise Google Maps Coverage (227 Branches)</h3>
-              <p class="card-sub">Unique verified local listing vs missing/broken/duplicate per state.</p>
-            </div>
-          </div>
-          <div class="chart-box tall">
-            <canvas id="chart-state-coverage"></canvas>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-head">
-            <div>
-              <h3>Worst-Rated Branches (≥ 5 Google Maps Reviews)</h3>
-              <p class="card-sub">Highest-signal problem branches ranked by Google Maps star rating.</p>
+              <h3>State-Wise Google Maps Coverage &amp; Rating (All 13 States)</h3>
+              <p class="card-sub">Every state rating shows sample size <code>n</code>. States with <code>n &lt; 20</code> reviews are marked <strong>Indicative</strong> and not shown as comparable ratings.</p>
             </div>
           </div>
           <div class="table-wrap">
             <table class="data-table compact">
               <thead>
                 <tr>
-                  <th>Branch</th>
                   <th>State</th>
-                  <th>Rating</th>
-                  <th>Reviews</th>
-                  <th>Phone</th>
+                  <th>Matched / Official</th>
+                  <th>Coverage</th>
+                  <th>Maps Rating (n)</th>
                 </tr>
               </thead>
-              <tbody id="tbody-worst"></tbody>
+              <tbody id="tbody-state-spread"></tbody>
             </table>
           </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>State Coverage Visual (Verified vs Missing/Broken)</h3>
+              <p class="card-sub">Unique local Google Maps listing vs missing/broken/hijacked per state.</p>
+            </div>
+          </div>
+          <div class="chart-box tall">
+            <canvas id="chart-state-coverage"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Worst-Rated Branches (≥ 5 Google Maps Reviews)</h3>
+            <p class="card-sub">Highest-signal problem branches ranked by Google Maps star rating.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table compact">
+            <thead>
+              <tr>
+                <th>Branch</th>
+                <th>State</th>
+                <th>Rating</th>
+                <th>Reviews</th>
+                <th>Phone</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-worst"></tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -332,26 +426,37 @@
     <section id="tab-themes" class="tab-panel" role="tabpanel">
       <div class="section-head">
         <div>
-          <h2>3. Cross-Channel Conduct &amp; RBI Risk Themes (1–2★ Reviews)</h2>
+          <h2>3. Cross-Channel Conduct &amp; Regulatory Exposure (Unordered)</h2>
           <p class="section-sub">
-            Every negative text review across Google Maps (sampled branch reviews) and Google Play Store (M Serve) classified into 6 housing-finance conduct and regulatory themes.
+            The negative review corpus across both sources is small (~103 Maps + 46 Play Store 1–2★ text reviews), so themes are <strong>not ranked by raw count</strong>. Each theme is paired with its regulatory exposure and presented with verbatim evidence.
           </p>
         </div>
       </div>
 
       <div class="rbi-callout">
-        <strong>Regulatory Hook — RBI Sept 2023 Title Deed Directive:</strong> Regulated Entities (including HFCs) must release original immovable property documents within <strong>30 days of full loan repayment</strong> or compensate borrowers at <strong>₹5,000 per day of delay</strong>. Public reviews already flag NOC and original document release friction across Shubham branches.
+        <strong>Primary Compliance Liability — 5 Borrowers Reporting Delayed NOC / Original Documents vs. RBI ₹5,000/day Rule:</strong> Four Google Maps reviews and one M Serve Play Store review report delayed NOC or original property title-deed return. Under the RBI September 2023 directive (applicable to HFCs), failure to release original immovable property documents within <strong>30 days of full repayment</strong> triggers a mandatory <strong>₹5,000 per day</strong> compensation penalty. Even one documented case is a per-day financial liability, not a routine service gripe.
       </div>
 
       <div class="card">
         <div class="card-head">
           <div>
-            <h3>1–2★ Complaint Volume by Theme (Google Maps vs M Serve Play Store)</h3>
-            <p class="card-sub">Note: a single review may mention more than one theme (e.g., upfront fee + unresponsive staff).</p>
+            <h3>Regulatory Exposure Matrix (Ordered by Compliance Risk, Not Count)</h3>
+            <p class="card-sub">Small-sample public complaints mapped to RBI Fair Practices, KFS, and title-deed rules. A single review may cite multiple issues.</p>
           </div>
         </div>
-        <div class="chart-box">
-          <canvas id="chart-themes"></canvas>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Theme</th>
+                <th>Regulatory / Risk Exposure</th>
+                <th>Maps (1–2★)</th>
+                <th>Play Store (1–2★)</th>
+                <th>Why It Matters</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-exposure-matrix"></tbody>
+          </table>
         </div>
       </div>
 

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T07:58:46.164Z",
+    "generatedAt": "2026-12-19T08:11:52.456Z",
     "pullDate": "2026-12-19",
     "officialBranchCount": 227,
     "statesCount": 13,
@@ -45,7 +45,8 @@
       "totalReviews": 69,
       "weightedSum": 147.89999999999998,
       "coveragePct": 76.5,
-      "weightedAvgRating": 2.14
+      "weightedAvgRating": 2.14,
+      "ratingReliable": true
     },
     {
       "state": "Uttar Pradesh",
@@ -58,7 +59,8 @@
       "totalReviews": 69,
       "weightedSum": 205.6,
       "coveragePct": 79.3,
-      "weightedAvgRating": 2.98
+      "weightedAvgRating": 2.98,
+      "ratingReliable": true
     },
     {
       "state": "Tamil Nadu",
@@ -71,7 +73,8 @@
       "totalReviews": 16,
       "weightedSum": 47.800000000000004,
       "coveragePct": 40.7,
-      "weightedAvgRating": 2.99
+      "weightedAvgRating": 2.99,
+      "ratingReliable": false
     },
     {
       "state": "Delhi / NCR",
@@ -84,7 +87,8 @@
       "totalReviews": 51,
       "weightedSum": 122.9,
       "coveragePct": 66.7,
-      "weightedAvgRating": 2.41
+      "weightedAvgRating": 2.41,
+      "ratingReliable": true
     },
     {
       "state": "Rajasthan",
@@ -97,7 +101,8 @@
       "totalReviews": 4,
       "weightedSum": 12.100000000000001,
       "coveragePct": 33.3,
-      "weightedAvgRating": 3.03
+      "weightedAvgRating": 3.03,
+      "ratingReliable": false
     },
     {
       "state": "Madhya Pradesh",
@@ -110,7 +115,8 @@
       "totalReviews": 20,
       "weightedSum": 64.9,
       "coveragePct": 88.2,
-      "weightedAvgRating": 3.25
+      "weightedAvgRating": 3.25,
+      "ratingReliable": true
     },
     {
       "state": "Gujarat",
@@ -123,7 +129,8 @@
       "totalReviews": 22,
       "weightedSum": 45.1,
       "coveragePct": 37.5,
-      "weightedAvgRating": 2.05
+      "weightedAvgRating": 2.05,
+      "ratingReliable": true
     },
     {
       "state": "Telangana",
@@ -136,7 +143,8 @@
       "totalReviews": 8,
       "weightedSum": 25,
       "coveragePct": 50,
-      "weightedAvgRating": 3.13
+      "weightedAvgRating": 3.13,
+      "ratingReliable": false
     },
     {
       "state": "Andhra Pradesh",
@@ -149,7 +157,8 @@
       "totalReviews": 12,
       "weightedSum": 47.1,
       "coveragePct": 83.3,
-      "weightedAvgRating": 3.93
+      "weightedAvgRating": 3.93,
+      "ratingReliable": false
     },
     {
       "state": "Haryana",
@@ -162,7 +171,8 @@
       "totalReviews": 153,
       "weightedSum": 408.20000000000005,
       "coveragePct": 75,
-      "weightedAvgRating": 2.67
+      "weightedAvgRating": 2.67,
+      "ratingReliable": true
     },
     {
       "state": "Karnataka",
@@ -175,7 +185,8 @@
       "totalReviews": 0,
       "weightedSum": 0,
       "coveragePct": 0,
-      "weightedAvgRating": null
+      "weightedAvgRating": null,
+      "ratingReliable": false
     },
     {
       "state": "Punjab",
@@ -188,7 +199,8 @@
       "totalReviews": 4,
       "weightedSum": 12,
       "coveragePct": 75,
-      "weightedAvgRating": 3
+      "weightedAvgRating": 3,
+      "ratingReliable": false
     },
     {
       "state": "Uttarakhand",
@@ -201,124 +213,48 @@
       "totalReviews": 8,
       "weightedSum": 28,
       "coveragePct": 100,
-      "weightedAvgRating": 3.5
+      "weightedAvgRating": 3.5,
+      "ratingReliable": false
     }
   ],
   "themes": [
     {
-      "id": "staff_conduct_support",
-      "label": "Rude Staff & Unresponsive Support",
-      "rbiFlag": "Fair Practices Code",
-      "description": "Branch officers unreachable post-login, rude staff behaviour, or poor escalation handling.",
-      "mapsNegCount": 36,
-      "playNegCount": 6,
-      "totalNegCount": 42,
+      "id": "property_docs_noc",
+      "label": "Property Papers / NOC & Closure Delays",
+      "rbiFlag": "RBI ₹5,000/day Penalty Rule",
+      "exposureNote": "Direct per-day financial liability under RBI Sept 2023 title-deed directive (>30 days post-closure).",
+      "description": "Delays returning original title deeds or issuing NOC after loan closure or cancellation.",
+      "mapsNegCount": 4,
+      "playNegCount": 1,
+      "totalNegCount": 5,
       "quotes": [
         {
-          "source": "Google Maps",
-          "context": "Rajahmundary, Andhra Pradesh",
-          "rating": 1,
-          "date": "2026-02-19",
-          "text": "Shubham Housing Finance is the worst finance in Rajahmundry,because Rajahmundry branch people and MD is not give customer support to the customers."
-        },
-        {
-          "source": "Google Maps",
-          "context": "Rajendra Place, Delhi / NCR",
-          "rating": 1,
-          "date": "2026-01-31",
-          "text": "Ghatiya bank h\nKoi support nhi h loan lene k bad jhuut bolte h\nLoan loge to fasoge"
-        },
-        {
-          "source": "Google Maps",
-          "context": "Burari, Delhi / NCR",
-          "rating": 1,
-          "date": "2024-05-09",
-          "text": "Prosess very slow DD Dene m late krte h customer care number pr call kro to uthae nhi h faltu ki documentation jada krte h bakwaas h zingi m shubham se kabhi lone nhi lunga or na hi kisi ko lene ki salah dunga"
-        },
-        {
-          "source": "Google Maps",
-          "context": "Mayur Vihar, Delhi / NCR",
-          "rating": 1,
-          "date": "2025-09-22",
-          "text": "They never responded our call and they never replied us"
-        }
-      ]
-    },
-    {
-      "id": "app_tech_friction",
-      "label": "App / Login / OTP & Payment Glitches",
-      "rbiFlag": "Digital Service Reliability",
-      "description": "M Serve login failures, OTP timeouts, missing loan statements, or UPI/EMI payment errors.",
-      "mapsNegCount": 5,
-      "playNegCount": 22,
-      "totalNegCount": 27,
-      "quotes": [
-        {
-          "source": "Google Maps",
-          "context": "Nanded, Maharashtra",
-          "rating": 1,
-          "date": "2019-09-20",
-          "text": "Worst bank ....dont open an account in this bank because it gave very bad service and manager Balaji pawar is also not responsible person."
-        },
-        {
-          "source": "Google Maps",
-          "context": "Kashipur, Uttarakhand",
-          "rating": 1,
-          "date": "2026-04-20",
-          "text": "Login fees lekar kaam ruk jata h .. poor service..."
-        },
-        {
           "source": "M Serve (Play Store)",
-          "context": "App v6.5.5.3",
-          "rating": 2,
-          "date": "2026-10-05",
-          "text": "Please add Repayment Payment, Download your own schedule statement, SOA and many more options in application."
-        },
-        {
-          "source": "M Serve (Play Store)",
-          "context": "App v6.5.5.3",
+          "context": "App vUnknown",
           "rating": 1,
-          "date": "2026-09-23",
-          "text": "Pathetic application with no details of outstanding loan. No statement, not any other documents we can download. They all are taking money for all documents request which is pathetic. Changing interest rates any time. Do not take any loan from this housing…"
-        }
-      ]
-    },
-    {
-      "id": "upfront_fees",
-      "label": "Upfront / Filing Fees & Non-Refund",
-      "rbiFlag": "Transparency & Mis-selling",
-      "description": "Borrowers charged filing/login/processing fees upfront with non-refund after rejection or delay.",
-      "mapsNegCount": 15,
-      "playNegCount": 7,
-      "totalNegCount": 22,
-      "quotes": [
-        {
-          "source": "Google Maps",
-          "context": "Bhopal, Madhya Pradesh",
-          "rating": 1,
-          "date": "2026-05-04",
-          "text": "Without reasoning extra charges... Bahut bura hal h yaha ka charge waha ka charge yahi chlta rehta h yaha  farjii bank h lgtaa h"
+          "date": "2025-11-18",
+          "text": "it's just freeze and gets close again and again just frustrated from these app pls don't use these"
         },
         {
           "source": "Google Maps",
-          "context": "Gomti Nagar, Lucknow, Uttar Pradesh",
+          "context": "Gurgaon, Haryana",
           "rating": 1,
-          "date": "2022-08-10",
-          "text": "Bahut hi bekar Bank h inka dusti kist Dene mekarmchari bahut bhrst va ghuskhor h  Bina paise ka koi kam ni laxhmi Kant pande chinhat Lucknow bahut hi ghuskhor h"
+          "date": "2026-08-17",
+          "text": "Extremely disappointing experience. We were made to run around for almost two months regarding the home loan process, and throughout we were repeatedly told that everything was done and the loan would be approved. Despite this, we were never provided any fo…"
         },
         {
           "source": "Google Maps",
-          "context": "Gomti Nagar, Lucknow, Uttar Pradesh",
+          "context": "Badlapur, Maharashtra",
           "rating": 1,
-          "date": "2024-01-06",
-          "text": "Worst .... agents ke through ye logon ko fasate h yaha pr ..uske baad penalty ke taur pe khoob paisa vasulte h..."
+          "date": "2025-11-19",
+          "text": "I would like to bring to your notice the highly unprofessional and misleading practices followed by the Badlapur East branch of Shubham Finance.\n\nThey first collect all the loan documents and assure that the cheque will be issued and EMI will start. Once th…"
         },
         {
-          "source": "M Serve (Play Store)",
-          "context": "App v6.5.5.3",
+          "source": "Google Maps",
+          "context": "Dombivali, Maharashtra",
           "rating": 1,
-          "date": "2026-10-01",
-          "text": "these fraud are using my cibil account and make my cibil low"
+          "date": "2026-06-20",
+          "text": "Ye bank puri fraud bank hai koi bhi loan mat lo yaha se maine yaha pe loan liya loan lene ke time alag rate of interest batate h aur loan approval ke baad aur jadta rate of interest lagate h\nMaine mera loan pura close kiya NEFT se or loan close karne ke baa…"
         }
       ]
     },
@@ -326,6 +262,7 @@
       "id": "interest_rate_terms",
       "label": "Interest Rate Hike / EMI & Terms Mismatch",
       "rbiFlag": "Key Facts Statement (KFS)",
+      "exposureNote": "RBI KFS & floating-rate reset disclosure norms — Ombudsman escalation trigger.",
       "description": "Discrepancies between quoted vs sanctioned ROI, unexpected floating-rate hikes, or opaque ledger.",
       "mapsNegCount": 17,
       "playNegCount": 4,
@@ -362,9 +299,90 @@
       ]
     },
     {
+      "id": "upfront_fees",
+      "label": "Upfront / Filing Fees & Non-Refund",
+      "rbiFlag": "Transparency & Mis-selling",
+      "exposureNote": "Fair Practices Code exposure on non-refundable login/filing charges for informal-income borrowers.",
+      "description": "Borrowers charged filing/login/processing fees upfront with non-refund after rejection or delay.",
+      "mapsNegCount": 15,
+      "playNegCount": 7,
+      "totalNegCount": 22,
+      "quotes": [
+        {
+          "source": "Google Maps",
+          "context": "Bhopal, Madhya Pradesh",
+          "rating": 1,
+          "date": "2026-05-04",
+          "text": "Without reasoning extra charges... Bahut bura hal h yaha ka charge waha ka charge yahi chlta rehta h yaha  farjii bank h lgtaa h"
+        },
+        {
+          "source": "Google Maps",
+          "context": "Gomti Nagar, Lucknow, Uttar Pradesh",
+          "rating": 1,
+          "date": "2022-08-10",
+          "text": "Bahut hi bekar Bank h inka dusti kist Dene mekarmchari bahut bhrst va ghuskhor h  Bina paise ka koi kam ni laxhmi Kant pande chinhat Lucknow bahut hi ghuskhor h"
+        },
+        {
+          "source": "Google Maps",
+          "context": "Gomti Nagar, Lucknow, Uttar Pradesh",
+          "rating": 1,
+          "date": "2024-01-06",
+          "text": "Worst .... agents ke through ye logon ko fasate h yaha pr ..uske baad penalty ke taur pe khoob paisa vasulte h..."
+        },
+        {
+          "source": "M Serve (Play Store)",
+          "context": "App v6.5.5.3",
+          "rating": 1,
+          "date": "2026-10-01",
+          "text": "these fraud are using my cibil account and make my cibil low"
+        }
+      ]
+    },
+    {
+      "id": "staff_conduct_support",
+      "label": "Rude Staff & Unresponsive Support",
+      "rbiFlag": "Fair Practices Code",
+      "exposureNote": "Branch-level conduct and grievance redressal SLA risk across semi-urban branches.",
+      "description": "Branch officers unreachable post-login, rude staff behaviour, or poor escalation handling.",
+      "mapsNegCount": 36,
+      "playNegCount": 6,
+      "totalNegCount": 42,
+      "quotes": [
+        {
+          "source": "Google Maps",
+          "context": "Rajahmundary, Andhra Pradesh",
+          "rating": 1,
+          "date": "2026-02-19",
+          "text": "Shubham Housing Finance is the worst finance in Rajahmundry,because Rajahmundry branch people and MD is not give customer support to the customers."
+        },
+        {
+          "source": "Google Maps",
+          "context": "Rajendra Place, Delhi / NCR",
+          "rating": 1,
+          "date": "2026-01-31",
+          "text": "Ghatiya bank h\nKoi support nhi h loan lene k bad jhuut bolte h\nLoan loge to fasoge"
+        },
+        {
+          "source": "Google Maps",
+          "context": "Burari, Delhi / NCR",
+          "rating": 1,
+          "date": "2024-05-09",
+          "text": "Prosess very slow DD Dene m late krte h customer care number pr call kro to uthae nhi h faltu ki documentation jada krte h bakwaas h zingi m shubham se kabhi lone nhi lunga or na hi kisi ko lene ki salah dunga"
+        },
+        {
+          "source": "Google Maps",
+          "context": "Mayur Vihar, Delhi / NCR",
+          "rating": 1,
+          "date": "2025-09-22",
+          "text": "They never responded our call and they never replied us"
+        }
+      ]
+    },
+    {
       "id": "delays_disbursement",
       "label": "Disbursement & Loan Processing Delays",
       "rbiFlag": "TAT & Service SLA",
+      "exposureNote": "Sanction-to-disbursement drop-off and borrower churn to rival affordable HFCs.",
       "description": "Weeks or months of waiting post-sanction or fee collection with no clear disbursement timeline.",
       "mapsNegCount": 10,
       "playNegCount": 3,
@@ -401,41 +419,42 @@
       ]
     },
     {
-      "id": "property_docs_noc",
-      "label": "Property Papers / NOC & Closure Delays",
-      "rbiFlag": "RBI ₹5,000/day Penalty Rule",
-      "description": "Delays returning original title deeds or issuing NOC after loan closure or cancellation.",
-      "mapsNegCount": 4,
-      "playNegCount": 1,
-      "totalNegCount": 5,
+      "id": "app_tech_friction",
+      "label": "App / Login / OTP & Payment Glitches",
+      "rbiFlag": "Digital Service Reliability",
+      "exposureNote": "UPI/EMI reconciliation failures risk unwarranted bounce charges and credit bureau disputes.",
+      "description": "M Serve login failures, OTP timeouts, missing loan statements, or UPI/EMI payment errors.",
+      "mapsNegCount": 5,
+      "playNegCount": 22,
+      "totalNegCount": 27,
       "quotes": [
         {
+          "source": "Google Maps",
+          "context": "Nanded, Maharashtra",
+          "rating": 1,
+          "date": "2019-09-20",
+          "text": "Worst bank ....dont open an account in this bank because it gave very bad service and manager Balaji pawar is also not responsible person."
+        },
+        {
+          "source": "Google Maps",
+          "context": "Kashipur, Uttarakhand",
+          "rating": 1,
+          "date": "2026-04-20",
+          "text": "Login fees lekar kaam ruk jata h .. poor service..."
+        },
+        {
           "source": "M Serve (Play Store)",
-          "context": "App vUnknown",
-          "rating": 1,
-          "date": "2025-11-18",
-          "text": "it's just freeze and gets close again and again just frustrated from these app pls don't use these"
+          "context": "App v6.5.5.3",
+          "rating": 2,
+          "date": "2026-10-05",
+          "text": "Please add Repayment Payment, Download your own schedule statement, SOA and many more options in application."
         },
         {
-          "source": "Google Maps",
-          "context": "Gurgaon, Haryana",
+          "source": "M Serve (Play Store)",
+          "context": "App v6.5.5.3",
           "rating": 1,
-          "date": "2026-08-17",
-          "text": "Extremely disappointing experience. We were made to run around for almost two months regarding the home loan process, and throughout we were repeatedly told that everything was done and the loan would be approved. Despite this, we were never provided any fo…"
-        },
-        {
-          "source": "Google Maps",
-          "context": "Badlapur, Maharashtra",
-          "rating": 1,
-          "date": "2025-11-19",
-          "text": "I would like to bring to your notice the highly unprofessional and misleading practices followed by the Badlapur East branch of Shubham Finance.\n\nThey first collect all the loan documents and assure that the cheque will be issued and EMI will start. Once th…"
-        },
-        {
-          "source": "Google Maps",
-          "context": "Dombivali, Maharashtra",
-          "rating": 1,
-          "date": "2026-06-20",
-          "text": "Ye bank puri fraud bank hai koi bhi loan mat lo yaha se maine yaha pe loan liya loan lene ke time alag rate of interest batate h aur loan approval ke baad aur jadta rate of interest lagate h\nMaine mera loan pura close kiya NEFT se or loan close karne ke baa…"
+          "date": "2026-09-23",
+          "text": "Pathetic application with no details of outstanding loan. No statement, not any other documents we can download. They all are taking money for all documents request which is pathetic. Changing interest rates any time. Do not take any loan from this housing…"
         }
       ]
     }
@@ -498,10 +517,10 @@
         "content": "This app is practically useless for tracking a loan. It shows basic details everyone already knows—rate type, disbursal date, due date, and balance installments—while hiding what matters most: \"Principle Outstanding\" and \"Future Principle\" are both masked as \"XXXXX\". Previously these were visible. Without the pending balance, borrowers can't verify if EMIs are updating. Support even asks Rs. 590 for a certificate just to check it. Please unhide the live pending balance in the summary screen.",
         "hasReply": false,
         "themes": [
-          "staff_conduct_support",
-          "app_tech_friction",
           "interest_rate_terms",
-          "delays_disbursement"
+          "staff_conduct_support",
+          "delays_disbursement",
+          "app_tech_friction"
         ]
       },
       {
@@ -666,8 +685,8 @@
         "content": "Please add Repayment Payment, Download your own schedule statement, SOA and many more options in application.",
         "hasReply": false,
         "themes": [
-          "app_tech_friction",
-          "interest_rate_terms"
+          "interest_rate_terms",
+          "app_tech_friction"
         ]
       },
       {
@@ -719,9 +738,9 @@
         "content": "Pathetic application with no details of outstanding loan. No statement, not any other documents we can download. They all are taking money for all documents request which is pathetic. Changing interest rates any time. Do not take any loan from this housing finance.",
         "hasReply": false,
         "themes": [
+          "interest_rate_terms",
           "staff_conduct_support",
-          "app_tech_friction",
-          "interest_rate_terms"
+          "app_tech_friction"
         ]
       },
       {
@@ -828,8 +847,8 @@
         "content": "Very disappointing experience. Before approving the loan, the staff were very polite, but their attitude changed afterward. There were too many charges, and I was even asked to pay commission for transferring funds. Getting information about my loan was difficult, and customer support was often rude and unhelpful. I would not recommend Subham Finance based on my experience. sabsa ghatiya company hai",
         "hasReply": false,
         "themes": [
-          "staff_conduct_support",
-          "upfront_fees"
+          "upfront_fees",
+          "staff_conduct_support"
         ]
       },
       {
@@ -899,8 +918,8 @@
         "content": "“Very poor experience with Shubham Housing Development Finance Company. Non-transparent charges, no proper receipts, and continuous pressure for additional payments. Even after multiple emails and escalations, no response has been provided. Highly unprofessional service.",
         "hasReply": false,
         "themes": [
-          "staff_conduct_support",
-          "upfront_fees"
+          "upfront_fees",
+          "staff_conduct_support"
         ]
       },
       {
@@ -968,8 +987,8 @@
         "content": "app working well and one problem loan statement not available in this app so I suggest statement option please available in your app Thank you so much Subham housing finance private limited company.❤️",
         "hasReply": false,
         "themes": [
-          "app_tech_friction",
-          "interest_rate_terms"
+          "interest_rate_terms",
+          "app_tech_friction"
         ]
       },
       {
@@ -1017,8 +1036,8 @@
         "content": "worst app very slow",
         "hasReply": false,
         "themes": [
-          "app_tech_friction",
-          "delays_disbursement"
+          "delays_disbursement",
+          "app_tech_friction"
         ]
       },
       {
@@ -1235,8 +1254,8 @@
         "content": "it's just freeze and gets close again and again just frustrated from these app pls don't use these",
         "hasReply": false,
         "themes": [
-          "app_tech_friction",
-          "property_docs_noc"
+          "property_docs_noc",
+          "app_tech_friction"
         ]
       },
       {
@@ -1260,8 +1279,8 @@
         "content": "too much slow while loading the app and taking time to proceed to the next step.",
         "hasReply": false,
         "themes": [
-          "app_tech_friction",
-          "delays_disbursement"
+          "delays_disbursement",
+          "app_tech_friction"
         ]
       },
       {
@@ -1611,7 +1630,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "upfront_fees",
       "sampledReviews": [
         {
           "reviewId": "vijayawada-r1",
@@ -1620,10 +1639,10 @@
           "relativeTime": "a month ago",
           "text": "Please don't choose this finance this is very worst experience ever in my life ... 1.\nVery very worst process ,and\n2.to many irritations ,dead slow process,.\n3.those guys are waste my time 1 month to approve my loan .4. seller given time was completed .i was paid money extra for seller. ,,\n5.aslo I was provide travelling money 50 thousand provided penalty for seller . because loan cheque not received by subham finance by time ..\n6. those guys are again waste time to 7 days to for clarity loan approved or not\n7.after successfully waste my time 50 days approximately 10k (login fees or extra fees ) didn't given any clarity I was decided to cancel loan in this finance\n8.after I was cancelled again he waste time time. To provide my documents !which is requirement for loan process was not given\n9.day by day I was visited to request and after my looss patience I was arguing till now those guys taken time cancel my e.nach and bank link  didn't not provide documents.\n10.most irritate mater is, manager (Sunil )he was treat me like a begger..no respect in words i was confused I am customer r any thing ( i am working aslo a assistant manager in respectble position and respectable company )\n11.he didn't explain any thing else properly.that particular time I was very sad and even aslo cry feel ...\n12 .(most satisfactory feel  is excutive name is \"nazeer\" is a best employee ever .he was explained each every point ☝️ and he was answer my calls any situations explained 😔 manager and company process is worst but  employee is good )\n\nActually i don't like this type comment written,and I don't want to put by bad experience in public..but this is very very helpful a person who particularly decide and choose subham housing pvt Ltd this for u read my review and take some time think wisely 99.9 % don't go with finance after your decision.my personal feel no one suffer like me this my opinion 😔",
           "themes": [
-            "staff_conduct_support",
-            "app_tech_friction",
             "upfront_fees",
-            "delays_disbursement"
+            "staff_conduct_support",
+            "delays_disbursement",
+            "app_tech_friction"
           ]
         },
         {
@@ -2280,7 +2299,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": [
         {
           "reviewId": "mahavir-enclave-r1",
@@ -2297,8 +2316,8 @@
           "relativeTime": "2 years ago",
           "text": "I regret to inform you that my experience with your institution has been less than satisfactory and really pathetic. Despite my initial optimism, I have encountered a series of challenges and difficulties throughout the process, which have left me concerned about the feasibility and viability of continuing with them. Will BT my loan to another bank. I wanted to highlight some to the people from Mundka branch- Pratish Shukla, Vijay and & chandan Chouhan they made fake promises they don't know how talk with Customer. Pratish shukla was my relationship manager and he alway pass the worng information just to make his customers. Bank started deducting my EMI amount without giving me my loan amount.\nI will never recommend this Bank to anyone.",
           "themes": [
-            "staff_conduct_support",
-            "interest_rate_terms"
+            "interest_rate_terms",
+            "staff_conduct_support"
           ]
         },
         {
@@ -2353,7 +2372,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": []
     },
     {
@@ -2534,7 +2553,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": []
     },
     {
@@ -3298,7 +3317,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "delays_disbursement",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": [
         {
           "reviewId": "gurgaon-r1",
@@ -3307,8 +3326,8 @@
           "relativeTime": "4 months ago",
           "text": "Extremely disappointing experience. We were made to run around for almost two months regarding the home loan process, and throughout we were repeatedly told that everything was done and the loan would be approved. Despite this, we were never provided any formal sanction letter or proper written confirmation of the loan status.\n\nAfter wasting so much of our time and keeping us assured until the very end, we were suddenly informed about an issue regarding the registry of the floor we intended to purchase. This information should have been clarified much earlier instead of repeatedly giving us false hope that everything would be sorted.\n\nWe also had to make arrangements and shift our living situation based on the assurance that the purchase would go through. The amount of time, stress and inconvenience caused by this entire process has been extremely frustrating.\n\nIf you are considering dealing with them, get every commitment, loan status and property/registry detail in writing before making any payment or making any arrangements. Do not rely on repeated verbal assurances like “ho jayega.”",
           "themes": [
-            "delays_disbursement",
-            "property_docs_noc"
+            "property_docs_noc",
+            "delays_disbursement"
           ]
         },
         {
@@ -3375,7 +3394,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "delays_disbursement",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": []
     },
     {
@@ -4624,9 +4643,9 @@
           "relativeTime": "a year ago",
           "text": "I would like to bring to your notice the highly unprofessional and misleading practices followed by the Badlapur East branch of Shubham Finance.\n\nThey first collect all the loan documents and assure that the cheque will be issued and EMI will start. Once the EMI begins, they suddenly raise new queries in the documents. They do not return the EMI amount, nor do they provide the registration papers.\n\nWhenever we question them, they simply say that we have signed the agreement and therefore we will not get anything back. This behaviour is completely unacceptable and raises serious concerns about the integrity of this branch.\n\nThe staff at the Badlapur East branch are engaging in fraudulent activities. I strongly advise others not to approach this branch or take any loan from them.",
           "themes": [
-            "staff_conduct_support",
+            "property_docs_noc",
             "interest_rate_terms",
-            "property_docs_noc"
+            "staff_conduct_support"
           ]
         },
         {
@@ -4706,7 +4725,7 @@
       "phone": null,
       "phoneStatus": "missing",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "upfront_fees",
       "sampledReviews": [
         {
           "reviewId": "belapur-r1",
@@ -4723,8 +4742,8 @@
           "relativeTime": "7 months ago",
           "text": "Unprofessional and non-transparent practices by Shubham Housing Development Finance Company. Extra charges demanded without clarity, no receipts given, and even agents are being pressured for payments from their payouts. No response despite repeated complaints. Very disappointing experience.”",
           "themes": [
-            "staff_conduct_support",
-            "upfront_fees"
+            "upfront_fees",
+            "staff_conduct_support"
           ]
         },
         {
@@ -4926,7 +4945,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "upfront_fees",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": [
         {
           "reviewId": "dombivali-r1",
@@ -4945,9 +4964,9 @@
           "relativeTime": "6 months ago",
           "text": "Ye bank puri fraud bank hai koi bhi loan mat lo yaha se maine yaha pe loan liya loan lene ke time alag rate of interest batate h aur loan approval ke baad aur jadta rate of interest lagate h\nMaine mera loan pura close kiya NEFT se or loan close karne ke baad hume ek ek charges add kar kar ke 5000 rs extra pay karne ke liye bole\nInka staff koi bhi aapko kuch help nahi karta aap jabhi inke branch mai jaaoge tabhi wo batate h aise wo kahte\n1 mahine ke baad hume or charges bharne bolke\nKoi bhi is bank se mat loan lena ye bank pura fraud hai sab chiz ke charges lete h",
           "themes": [
-            "upfront_fees",
+            "property_docs_noc",
             "interest_rate_terms",
-            "property_docs_noc"
+            "upfront_fees"
           ]
         },
         {
@@ -5055,7 +5074,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": [
         {
           "reviewId": "kalyan-r1",
@@ -5064,9 +5083,9 @@
           "relativeTime": "11 months ago",
           "text": "Big fraud company a\nShubham finance housing development company fraud a aap log ko barbaad karenge\nMeine loan liya tha 15 lakh ka 16 % par 15 saal k liye aur emi 21875 tha. Subham finance wale interest rate 18% kiya emi 22986 kiya aur 15 saal ka 20 saal kiya . may 4 saal say continue emi bara 11 lakh pura sab interest may liya may poucha tha manager say aur customer care say par koi proper answer nhai diya mujhe aur company ka manager b kuch kaam ka nhai a aur koi help nahi karenge isliye aap sab ko bol raha ki is company say loan mat nikalo may aap log ko proof bheja dekho repayment shedule jo may bara",
           "themes": [
-            "staff_conduct_support",
+            "interest_rate_terms",
             "upfront_fees",
-            "interest_rate_terms"
+            "staff_conduct_support"
           ]
         },
         {
@@ -5173,7 +5192,7 @@
       "phone": null,
       "phoneStatus": "missing",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": [
         {
           "reviewId": "latur-r1",
@@ -5182,8 +5201,8 @@
           "relativeTime": "4 years ago",
           "text": "Worst don't go for it at all worst staff worst service too much high rate of interest not recommended at all",
           "themes": [
-            "staff_conduct_support",
-            "interest_rate_terms"
+            "interest_rate_terms",
+            "staff_conduct_support"
           ]
         },
         {
@@ -5228,7 +5247,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "upfront_fees",
       "sampledReviews": [
         {
           "reviewId": "nagpur-c-a-road-r1",
@@ -5269,8 +5288,8 @@
           "relativeTime": "10 months ago",
           "text": "Very disappointing experience with Shubham Finance.\n\nLoan process start karne se pehle mujhse processing fees le li gayi,\nlekin loan ke important terms, conditions aur chances pehle clear nahi kiye gaye.\n\nFees lene ke baad response kaafi poor raha,\ncalls aur messages ka proper reply nahi mila,\naur end me bina clear explanation ke loan reject kar diya gaya.\n\nIs process me customer ka time aur paisa dono waste hota hai.\nCustomer support aur transparency par serious improvement ki zarurat hai.\n\nFuture applicants ko strongly suggest karunga ki\nprocessing fees dene se pehle sab kuch written me clearly confirm kar lein.",
           "themes": [
-            "staff_conduct_support",
-            "upfront_fees"
+            "upfront_fees",
+            "staff_conduct_support"
           ]
         }
       ]
@@ -5299,7 +5318,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "upfront_fees",
       "sampledReviews": []
     },
     {
@@ -5817,7 +5836,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "upfront_fees",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": []
     },
     {
@@ -5916,7 +5935,7 @@
       "phone": null,
       "phoneStatus": "missing",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": [
         {
           "reviewId": "virar-r1",
@@ -5925,9 +5944,9 @@
           "relativeTime": "11 months ago",
           "text": "Big fraud company a\nShubham finance housing development company fraud a aap log ko barbaad karenge\nMeine loan liya tha 15 lakh ka 16 % par 15 saal k liye aur emi 21875 tha. Subham finance wale interest rate 18% kiya emi 22986 kiya aur 15 saal ka 20 saal kiya . may 4 saal say continue emi bara 11 lakh pura sab interest may liya may poucha tha manager say aur customer care say par koi proper answer nhai diya mujhe company manager ka naam Atul Pandey a in saab ka jimmedar b Atul Pandey a q ki usne mera loan nikala tha aur manager kuch kaam ka nhai a aur customer care b koi help nahi karenge isliye aap sab ko bol raha hoon ki is company say loan mat nikalo may aap log ko pura proof rakha photo dekho jara repayment shedule jo may bara",
           "themes": [
-            "staff_conduct_support",
+            "interest_rate_terms",
             "upfront_fees",
-            "interest_rate_terms"
+            "staff_conduct_support"
           ]
         },
         {
@@ -6977,7 +6996,7 @@
       "phone": "070489 51418",
       "phoneStatus": "official_whatsapp",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": [
         {
           "reviewId": "chidambaram-r1",
@@ -6986,8 +7005,8 @@
           "relativeTime": "7 months ago",
           "text": "I have maintained sufficient balance in my account for EMI auto-debit. However, the EMI payment is repeatedly getting delayed from your side, which has severely affected my CIBIL score.\nThis issue has already happened multiple times. I tried contacting customer support, but I did not receive any proper response or resolution. This delay is causing me financial loss and inconvenience.\nKindly resolve this issue immediately and correct my CIBIL records. If this is not resolved at the earliest, I will be forced to take legal action and file a case against the company for the inconvenience and damage caused to my credit score.\nI expect your immediate response and resolution.",
           "themes": [
-            "staff_conduct_support",
             "interest_rate_terms",
+            "staff_conduct_support",
             "delays_disbursement"
           ]
         }
@@ -7204,7 +7223,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": []
     },
     {
@@ -7500,7 +7519,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "delays_disbursement",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": []
     },
     {
@@ -8471,7 +8490,7 @@
       "phone": null,
       "phoneStatus": "missing",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "upfront_fees",
       "sampledReviews": [
         {
           "reviewId": "gorakhpur-r1",
@@ -8480,9 +8499,9 @@
           "relativeTime": "a week ago",
           "text": "Very disappointing experience with the Gorakhpur branch of Shubham Housing Development Finance Co. Ltd. Even after paying the official login fee on the portal, an employee repeatedly called and demanded ₹50,000 as his personal commission to get my loan approved. On his instructions, I transferred ₹6,450 (₹3,500 and ₹2,950) into personal UPI accounts for processing and legal fees, with a promise of a full refund if the loan was not sanctioned. The loan was never processed, and despite multiple follow-ups since October, my money has still not been refunded.\nAdditionally, during field verification, the credit manager behaved very rudely and inappropriately, entering a neighbour's house and questioning the women there disrespectfully. Extremely unprofessional conduct and unethical practices. Customers should be very careful before dealing with this branch.",
           "themes": [
+            "upfront_fees",
             "staff_conduct_support",
-            "app_tech_friction",
-            "upfront_fees"
+            "app_tech_friction"
           ]
         },
         {
@@ -8652,7 +8671,7 @@
       "phone": "1800 258 2225",
       "phoneStatus": "official_tollfree",
       "topReturnedNonShubham": null,
-      "primaryTheme": "upfront_fees",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": [
         {
           "reviewId": "kanpur-r1",
@@ -8669,9 +8688,9 @@
           "relativeTime": "4 months ago",
           "text": "Y bilkul sach hai shubham housing finance loan mt lena kabhi..mai ek govt. job pr hu. maine inse loan k liye apply kiya pr inlogo n verification k nam pr 3 month tk pareshan kiya y charges bharo wo charges bharo. y sab drama ki original documents le liya..mera previous loan chl rh tha uske ek emi or bouncing bake h to bolte hai usko jma kro... sare data clear hone k bad bhe y loan nhe diya... or fltu paise loot rh hai. in sare matter mai inke staff mai vikas or sneha nam ki ladki hai jinhone sare dramma kiya hai..inse sare condition btaye to y itna nautanki kr rh hai.. ap kahi se bhe loan le lena pr is shubham housing finance s loan mt lena",
           "themes": [
-            "upfront_fees",
+            "property_docs_noc",
             "interest_rate_terms",
-            "property_docs_noc"
+            "upfront_fees"
           ]
         },
         {
@@ -8708,7 +8727,7 @@
       "phone": null,
       "phoneStatus": null,
       "topReturnedNonShubham": null,
-      "primaryTheme": "upfront_fees",
+      "primaryTheme": "property_docs_noc",
       "sampledReviews": []
     },
     {
@@ -8940,7 +8959,7 @@
       "phone": null,
       "phoneStatus": "missing",
       "topReturnedNonShubham": null,
-      "primaryTheme": "staff_conduct_support",
+      "primaryTheme": "interest_rate_terms",
       "sampledReviews": [
         {
           "reviewId": "lucknow-iim-road-r1",
@@ -8957,9 +8976,9 @@
           "relativeTime": "2 years ago",
           "text": "This is absolutely wrong place for home loan\nWhen u ask for any paper.. they charge higher rate every time for a single paper. ...ROI aasman  me h yaha ke and  hr baar new new employee aapko call krke\nEmi ke baare me puchte h... System etne puraane jamane ka h  ke agr aap pehle payment krte h to uske liye aapko enge inform krna hoga .... automatic enke system me cheese show n hoti h.....aur penalty ke naam pe hazaaron lete h ye....\n\nAll over don't go with any NBFC for loan\nGo with only banks\nIf u don't want  get any risk.....",
           "themes": [
-            "staff_conduct_support",
+            "interest_rate_terms",
             "upfront_fees",
-            "interest_rate_terms"
+            "staff_conduct_support"
           ]
         },
         {

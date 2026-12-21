@@ -16,48 +16,55 @@ const play = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'playstore-latest.js
 
 const VALID_BRAND_RE = /shubham.*(housing|finance|home\s*loan|shdfc|development)/i;
 
+// Ordered by regulatory & financial exposure (NOT ranked by raw review count)
 const THEMES = [
   {
-    id: 'staff_conduct_support',
-    label: 'Rude Staff & Unresponsive Support',
-    rbiFlag: 'Fair Practices Code',
-    description: 'Branch officers unreachable post-login, rude staff behaviour, or poor escalation handling.',
-    re: /\b(rude|behaviour|behavior|arrogant|harass|bad staff|worst staff|no response|not picking|call|customer care|support|manager|agent|officer|misbehave|pathetic|unprofessional|helpline)\b/i,
-  },
-  {
-    id: 'app_tech_friction',
-    label: 'App / Login / OTP & Payment Glitches',
-    rbiFlag: 'Digital Service Reliability',
-    description: 'M Serve login failures, OTP timeouts, missing loan statements, or UPI/EMI payment errors.',
-    re: /\b(app|login|otp|crash|update|password|install|error|bug|not working|open|loading|server|payment fail|upi|receipt|download|statement|register)\b/i,
-  },
-  {
-    id: 'upfront_fees',
-    label: 'Upfront / Filing Fees & Non-Refund',
-    rbiFlag: 'Transparency & Mis-selling',
-    description: 'Borrowers charged filing/login/processing fees upfront with non-refund after rejection or delay.',
-    re: /\b(file charge|filing|processing fee|login fee|login charge|charges|refund|money taken|extra charge|hidden charge|penalty|bounce|foreclosure charge|cheat|fraud|scam|loot|paisa|paise)\b/i,
+    id: 'property_docs_noc',
+    label: 'Property Papers / NOC & Closure Delays',
+    rbiFlag: 'RBI ₹5,000/day Penalty Rule',
+    exposureNote: 'Direct per-day financial liability under RBI Sept 2023 title-deed directive (>30 days post-closure).',
+    description: 'Delays returning original title deeds or issuing NOC after loan closure or cancellation.',
+    re: /\b(noc|document|papers|registry|original|foreclos|closure|close|closed|deed|collateral|release)\b/i,
   },
   {
     id: 'interest_rate_terms',
     label: 'Interest Rate Hike / EMI & Terms Mismatch',
     rbiFlag: 'Key Facts Statement (KFS)',
+    exposureNote: 'RBI KFS & floating-rate reset disclosure norms — Ombudsman escalation trigger.',
     description: 'Discrepancies between quoted vs sanctioned ROI, unexpected floating-rate hikes, or opaque ledger.',
     re: /\b(interest|roi|rate|emi|tenure|hidden|floating|increase|high rate|principal|statement|ledger|balance)\b/i,
+  },
+  {
+    id: 'upfront_fees',
+    label: 'Upfront / Filing Fees & Non-Refund',
+    rbiFlag: 'Transparency & Mis-selling',
+    exposureNote: 'Fair Practices Code exposure on non-refundable login/filing charges for informal-income borrowers.',
+    description: 'Borrowers charged filing/login/processing fees upfront with non-refund after rejection or delay.',
+    re: /\b(file charge|filing|processing fee|login fee|login charge|charges|refund|money taken|extra charge|hidden charge|penalty|bounce|foreclosure charge|cheat|fraud|scam|loot|paisa|paise)\b/i,
+  },
+  {
+    id: 'staff_conduct_support',
+    label: 'Rude Staff & Unresponsive Support',
+    rbiFlag: 'Fair Practices Code',
+    exposureNote: 'Branch-level conduct and grievance redressal SLA risk across semi-urban branches.',
+    description: 'Branch officers unreachable post-login, rude staff behaviour, or poor escalation handling.',
+    re: /\b(rude|behaviour|behavior|arrogant|harass|bad staff|worst staff|no response|not picking|call|customer care|support|manager|agent|officer|misbehave|pathetic|unprofessional|helpline)\b/i,
   },
   {
     id: 'delays_disbursement',
     label: 'Disbursement & Loan Processing Delays',
     rbiFlag: 'TAT & Service SLA',
+    exposureNote: 'Sanction-to-disbursement drop-off and borrower churn to rival affordable HFCs.',
     description: 'Weeks or months of waiting post-sanction or fee collection with no clear disbursement timeline.',
     re: /\b(delay|late|months|weeks|slow|pending|waiting|disburs|sanction|time waste|waste of time|never came|not received|process.*slow)\b/i,
   },
   {
-    id: 'property_docs_noc',
-    label: 'Property Papers / NOC & Closure Delays',
-    rbiFlag: 'RBI ₹5,000/day Penalty Rule',
-    description: 'Delays returning original title deeds or issuing NOC after loan closure or cancellation.',
-    re: /\b(noc|document|papers|registry|original|foreclos|closure|close|closed|deed|collateral|release)\b/i,
+    id: 'app_tech_friction',
+    label: 'App / Login / OTP & Payment Glitches',
+    rbiFlag: 'Digital Service Reliability',
+    exposureNote: 'UPI/EMI reconciliation failures risk unwarranted bounce charges and credit bureau disputes.',
+    description: 'M Serve login failures, OTP timeouts, missing loan statements, or UPI/EMI payment errors.',
+    re: /\b(app|login|otp|crash|update|password|install|error|bug|not working|open|loading|server|payment fail|upi|receipt|download|statement|register)\b/i,
   },
 ];
 
@@ -206,6 +213,7 @@ const states = Object.values(stateMap)
     ...st,
     coveragePct: Number(((st.uniqueMatched / st.officialBranches) * 100).toFixed(1)),
     weightedAvgRating: st.totalReviews ? Number((st.weightedSum / st.totalReviews).toFixed(2)) : null,
+    ratingReliable: st.totalReviews >= 20,
   }))
   .sort((a, b) => b.officialBranches - a.officialBranches);
 
@@ -302,13 +310,14 @@ const themes = THEMES.map(t => {
     id: t.id,
     label: t.label,
     rbiFlag: t.rbiFlag,
+    exposureNote: t.exposureNote,
     description: t.description,
     mapsNegCount: mHits.length,
     playNegCount: pHits.length,
     totalNegCount: mHits.length + pHits.length,
     quotes,
   };
-}).sort((a, b) => b.totalNegCount - a.totalNegCount);
+});
 
 const gurgaonHO = uniqueMatched.find(b => b.slug === 'gurgaon' || b.slug === 'gurgaon-head-office');
 
