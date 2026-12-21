@@ -208,12 +208,13 @@ const markedClosed = uniqueMatched.filter(b => b.businessStatus && b.businessSta
 const missingPhone = uniqueMatched.filter(b => b.phoneStatus === 'missing');
 const zeroReviews = uniqueMatched.filter(b => b.userRatingCount === 0);
 
-// State rollups
+// State rollups (separate Gurgaon Head Office from Haryana's 11 retail branches so one building doesn't masquerade as a state rating)
 const stateMap = {};
 for (const b of branches) {
-  if (!stateMap[b.state]) {
-    stateMap[b.state] = {
-      state: b.state,
+  const bucket = b.slug === 'gurgaon-head-office' ? 'Gurgaon — Head Office (separate)' : (b.state === 'Haryana' ? 'Haryana (ex-Head Office)' : b.state);
+  if (!stateMap[bucket]) {
+    stateMap[bucket] = {
+      state: bucket,
       officialBranches: 0,
       uniqueMatched: 0,
       missingOrBroken: 0,
@@ -224,7 +225,7 @@ for (const b of branches) {
       weightedSum: 0,
     };
   }
-  const st = stateMap[b.state];
+  const st = stateMap[bucket];
   st.officialBranches++;
   if (b.matchStatus === 'matched' && b.isPrimaryForPlaceId) {
     st.uniqueMatched++;
@@ -245,7 +246,11 @@ const states = Object.values(stateMap)
     weightedAvgRating: st.totalReviews ? Number((st.weightedSum / st.totalReviews).toFixed(2)) : null,
     ratingReliable: st.totalReviews >= 20,
   }))
-  .sort((a, b) => b.officialBranches - a.officialBranches);
+  .sort((a, b) => {
+    if (a.state.startsWith('Gurgaon')) return 1;
+    if (b.state.startsWith('Gurgaon')) return -1;
+    return b.officialBranches - a.officialBranches;
+  });
 
 // Play Store processing
 const playReviews = (play.reviews || []).map(r => ({

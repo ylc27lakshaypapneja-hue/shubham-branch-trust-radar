@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T06:31:52.018Z",
+    "generatedAt": "2026-12-21T06:37:56.109Z",
     "pullDate": "2026-12-19",
     "officialBranchCount": 227,
-    "statesCount": 13,
+    "statesCount": 14,
     "officialTollFree": "1800-258-2225",
     "officialWhatsApp": "7048951418",
     "playStoreAppId": "com.nucleus.finnone.mobile.shubham.mserve.eng"
@@ -161,18 +161,18 @@
       "ratingReliable": false
     },
     {
-      "state": "Haryana",
-      "officialBranches": 12,
-      "uniqueMatched": 9,
+      "state": "Haryana (ex-Head Office)",
+      "officialBranches": 11,
+      "uniqueMatched": 8,
       "missingOrBroken": 3,
       "competitorOrUnrelated": 0,
       "markedClosed": 0,
       "missingPhone": 2,
-      "totalReviews": 153,
-      "weightedSum": 408.20000000000005,
-      "coveragePct": 75,
-      "weightedAvgRating": 2.67,
-      "ratingReliable": true
+      "totalReviews": 7,
+      "weightedSum": 14,
+      "coveragePct": 72.7,
+      "weightedAvgRating": 2,
+      "ratingReliable": false
     },
     {
       "state": "Karnataka",
@@ -215,6 +215,20 @@
       "coveragePct": 100,
       "weightedAvgRating": 3.5,
       "ratingReliable": false
+    },
+    {
+      "state": "Gurgaon — Head Office (separate)",
+      "officialBranches": 1,
+      "uniqueMatched": 1,
+      "missingOrBroken": 0,
+      "competitorOrUnrelated": 0,
+      "markedClosed": 0,
+      "missingPhone": 0,
+      "totalReviews": 146,
+      "weightedSum": 394.20000000000005,
+      "coveragePct": 100,
+      "weightedAvgRating": 2.7,
+      "ratingReliable": true
     }
   ],
   "themes": [

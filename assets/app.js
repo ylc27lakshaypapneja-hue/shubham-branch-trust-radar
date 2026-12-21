@@ -259,45 +259,22 @@ function renderHygieneTab() {
     )
     .join('');
 
-  // Full 13-state spread table with n & Indicative flags (Haryana split into ex-HO retail branches + Gurgaon Head Office)
+  // Full state spread table with n & Indicative flags (Haryana already split in dashboard-data.json into ex-HO + Gurgaon HO)
   const stateSpreadTbody = document.getElementById('tbody-state-spread');
   if (stateSpreadTbody) {
-    const rows = [];
-    for (const s of DATA.states) {
-      if (s.state === 'Haryana') {
-        const hoRev = DATA.kpis.gurgaonHOReviews || 146;
-        const hoRating = DATA.kpis.gurgaonHORating || 2.7;
-        const restBranches = s.officialBranches - 1;
-        const restMatched = s.uniqueMatched - 1;
-        const restCov = Number(((restMatched / restBranches) * 100).toFixed(1));
-        const restRev = s.totalReviews - hoRev;
-        const covCls = restCov < 50 ? 'text-danger' : restCov < 75 ? 'text-warn' : 'text-success';
-        rows.push(`
-          <tr>
-            <td><strong>Haryana (ex-Head Office)</strong></td>
-            <td class="mono">${restMatched} / ${restBranches}</td>
-            <td class="mono ${covCls}">${restCov.toFixed(1)}%</td>
-            <td><span class="badge badge-slate">Indicative (n=${restRev})</span></td>
-          </tr>`);
-        rows.push(`
-          <tr style="background:#f8fafc;">
-            <td><strong>Gurgaon — Head Office</strong> <span style="font-size:11px;color:#64748b;">(separated)</span></td>
-            <td class="mono">1 / 1</td>
-            <td class="mono text-success">100.0%</td>
-            <td><span class="mono text-warn"><strong>${hoRating.toFixed(2)}★</strong></span> <span class="mono" style="color:#64748b;">(n=${hoRev})</span></td>
-          </tr>`);
-      } else {
+    stateSpreadTbody.innerHTML = DATA.states
+      .map(s => {
         const covCls = s.coveragePct < 50 ? 'text-danger' : s.coveragePct < 75 ? 'text-warn' : 'text-success';
-        rows.push(`
-          <tr>
+        const rowStyle = s.state.startsWith('Gurgaon') ? ' style="background:#f8fafc;"' : '';
+        return `
+          <tr${rowStyle}>
             <td><strong>${esc(s.state)}</strong></td>
             <td class="mono">${s.uniqueMatched} / ${s.officialBranches}</td>
             <td class="mono ${covCls}">${s.coveragePct.toFixed(1)}%</td>
             <td>${formatStateRatingCell(s)}</td>
-          </tr>`);
-      }
-    }
-    stateSpreadTbody.innerHTML = rows.join('');
+          </tr>`;
+      })
+      .join('');
   }
 
   // State coverage stacked bar chart
@@ -340,10 +317,14 @@ function renderHygieneTab() {
 
 function populateBranchFilters() {
   const sel = document.getElementById('filter-state');
-  for (const s of DATA.states) {
+  const counts = {};
+  for (const b of DATA.branches) {
+    counts[b.state] = (counts[b.state] || 0) + 1;
+  }
+  for (const [st, cnt] of Object.entries(counts).sort((a, b) => b[1] - a[1])) {
     const opt = document.createElement('option');
-    opt.value = s.state;
-    opt.textContent = `${s.state} (${s.officialBranches})`;
+    opt.value = st;
+    opt.textContent = `${st} (${cnt})`;
     sel.appendChild(opt);
   }
 }
