@@ -100,10 +100,8 @@ function formatStateRatingCell(s) {
 
 function renderExecutiveBrief() {
   const { kpis } = DATA;
-  const hijacks = DATA.branches.filter(b => b.hygieneStatus === 'competitor_hijack');
-  const hijackList = hijacks
-    .map(b => `<strong>${esc(b.branchName)} (${esc(b.state)})</strong> &rarr; <em>${esc(b.topReturnedNonShubham)}</em>`)
-    .join('; ');
+  const ratedBranchesCount = kpis.uniqueMatched - kpis.zeroReviewsCount;
+  const invisibleCount = kpis.missingOrBroken + kpis.zeroReviewsCount;
   const nocTheme = DATA.themes.find(t => t.id === 'property_docs_noc');
   const nocTotal = nocTheme ? nocTheme.totalNegCount : 5;
   const nocMaps = nocTheme ? nocTheme.mapsNegCount : 4;
@@ -111,9 +109,9 @@ function renderExecutiveBrief() {
   const playOneStarAllRatingsPct = Math.round((kpis.playOneStarCount / kpis.playRatingsTotal) * 100);
 
   const bullets = [
-    `<strong>1. State-concentrated Maps gap, not a uniform national issue:</strong> Coverage collapses in <strong>Karnataka (0/9)</strong>, <strong>Rajasthan (7/21)</strong>, <strong>Gujarat (6/16)</strong>, and <strong>Tamil Nadu (11/27)</strong>, while <strong>Madhya Pradesh (15/17)</strong>, <strong>Uttar Pradesh (23/29)</strong>, and <strong>Maharashtra (26/34)</strong> are largely mapped. Plus <strong>${kpis.markedClosedCount} active branches are marked CLOSED</strong> on Google Maps.`,
-    `<strong>2. Five branches currently return a direct competitor on Google Maps (fixable in a week):</strong> ${hijackList}.`,
-    `<strong>3. Per-day RBI liability &amp; 0% Play Store replies:</strong> <strong>${nocTotal} borrowers (${nocMaps} Maps, ${nocPlay} Play Store) report delayed NOC or original property document return</strong> — against an RBI Sept 2023 rule that charges <strong>₹5,000/day past 30 days</strong>. Meanwhile, <strong>M Serve has 0 developer replies across all ${kpis.playTextReviews} written reviews</strong> (${kpis.playOneStarCount} of ${kpis.playTextReviews} written reviews = <strong>${kpis.playOneStarPct}%</strong> are 1★; ${kpis.playOneStarCount} of ${kpis.playRatingsTotal} total star ratings = <strong>${playOneStarAllRatingsPct}%</strong>).`,
+    `<strong>1. More than half the branch network is invisible on Maps (${invisibleCount} / ${kpis.officialBranches}):</strong> Only <strong>${ratedBranchesCount} of ${kpis.officialBranches} branches</strong> carry a rating — <strong>${kpis.missingOrBroken} have no unique local listing or a broken one</strong> (concentrated in Karnataka 0/9, Rajasthan 7/21, Gujarat 6/16, Tamil Nadu 11/27; plus ${kpis.markedClosedCount} marked CLOSED), and <strong>${kpis.zeroReviewsCount} matched listings have zero reviews</strong>.`,
+    `<strong>2. Immediate branch fixes — worst ratings &amp; ${kpis.competitorHijacksCount} competitor hijacks:</strong> The two sharpest branch alerts are <strong>Belapur (1.3★ from 13 reviews)</strong> and <strong>Ahmedabad (1.0★ from 11 reviews)</strong>. Five branches return a rival HFC on Maps (fixable in a week): <strong>Deoli (RJ)</strong> &amp; <strong>Rajsamand (RJ)</strong> &rarr; <em>Ummeed</em>; <strong>Theni (TN)</strong> &rarr; <em>Aham</em>; <strong>Raebareli (UP)</strong> &amp; <strong>Shahjahanpur (UP)</strong> &rarr; <em>Grihum</em>.`,
+    `<strong>3. Free digital quick win — 0 developer replies across all ${kpis.playTextReviews} M Serve Play Store reviews:</strong> Shubham has answered <strong>${kpis.playRepliedCount} of ${kpis.playTextReviews} written reviews</strong> (${kpis.playOneStarCount} of ${kpis.playTextReviews} written reviews = <strong>${kpis.playOneStarPct}%</strong> are 1★; ${kpis.playOneStarCount} of ${kpis.playRatingsTotal} total ratings = <strong>${playOneStarAllRatingsPct}%</strong>; app overall <strong>${kpis.playRating}★</strong>). ${nocTotal} public reviews (${nocMaps} Maps, ${nocPlay} Play) also mention delayed NOC/document return — worth an internal check given RBI's 30-day / ₹5,000-a-day directive.`,
   ];
   document.getElementById('exec-bullets').innerHTML = bullets
     .map(b => `<div class="exec-bullet">${b}</div>`)
@@ -143,15 +141,32 @@ function renderExecutiveBrief() {
 
 function renderHeadlineKpis() {
   const { kpis } = DATA;
-  const avgPerMatched = (kpis.totalMapsReviews / kpis.uniqueMatched).toFixed(1);
+  const ratedBranchesCount = kpis.uniqueMatched - kpis.zeroReviewsCount;
+  const invisibleCount = kpis.missingOrBroken + kpis.zeroReviewsCount;
+  const invisiblePct = ((invisibleCount / kpis.officialBranches) * 100).toFixed(1);
+  const gurgaonSharePct = Math.round((kpis.gurgaonHOReviews / kpis.totalMapsReviews) * 100);
   const playOneStarAllRatingsPct = Math.round((kpis.playOneStarCount / kpis.playRatingsTotal) * 100);
   const cards = [
     {
-      label: 'Missing / Broken on Maps',
-      tag: `${kpis.missingOrBrokenPct}%`,
-      value: `${kpis.missingOrBroken} / ${kpis.officialBranches}`,
-      sub: `Concentrated in KA (0/9), RJ (7/21), GJ (6/16), TN (11/27)`,
+      label: 'Invisible on Google Maps',
+      tag: `${invisiblePct}%`,
+      value: `${invisibleCount} / ${kpis.officialBranches}`,
+      sub: `${kpis.missingOrBroken} missing/broken + ${kpis.zeroReviewsCount} matched with 0 reviews · only ${ratedBranchesCount} rated`,
       cls: 'text-danger',
+    },
+    {
+      label: 'Two Worst Rated Branches',
+      tag: 'Call Today',
+      value: `1.3★ · 1.0★`,
+      sub: `Belapur 1.3★ (13 rev) · Ahmedabad 1.0★ (11 rev)`,
+      cls: 'text-danger',
+    },
+    {
+      label: `Maps Rating (${ratedBranchesCount} Rated)`,
+      tag: `Not ${kpis.officialBranches}`,
+      value: `${kpis.weightedAvgRating}★`,
+      sub: `${kpis.totalMapsReviews} rev across ${ratedBranchesCount} rated branches · Gurgaon HO is ${kpis.gurgaonHOReviews}/${kpis.totalMapsReviews} (${gurgaonSharePct}%, ${kpis.gurgaonHORating}★)`,
+      cls: 'text-warn',
     },
     {
       label: 'Competitor Hijacks + Closed',
@@ -161,24 +176,10 @@ function renderHeadlineKpis() {
       cls: 'text-danger',
     },
     {
-      label: 'National Maps Rating',
-      tag: `~${avgPerMatched}/branch`,
-      value: `${kpis.weightedAvgRating}★`,
-      sub: `${kpis.totalMapsReviews} rev across ${kpis.uniqueMatched} matched (${kpis.zeroReviewsCount} have 0) · low volume skews low`,
-      cls: 'text-warn',
-    },
-    {
-      label: 'NOC / Property Docs Risk',
-      tag: 'RBI ₹5k/day',
-      value: `5 reports`,
-      sub: `4 Maps + 1 Play Store · ₹5,000/day penalty past 30 days`,
-      cls: 'text-danger',
-    },
-    {
-      label: 'M Serve Play Store',
-      tag: `0/${kpis.playTextReviews} Replies`,
-      value: `${kpis.playRating}★`,
-      sub: `${kpis.playOneStarCount}/${kpis.playTextReviews} written (${kpis.playOneStarPct}%) are 1★ · ${playOneStarAllRatingsPct}% of ${kpis.playRatingsTotal} ratings`,
+      label: 'Play Store Dev Replies',
+      tag: 'Free Win',
+      value: `${kpis.playRepliedCount} / ${kpis.playTextReviews}`,
+      sub: `M Serve ${kpis.playRating}★ · ${kpis.playOneStarCount}/${kpis.playTextReviews} written (${kpis.playOneStarPct}%) are 1★ · ${playOneStarAllRatingsPct}% of ${kpis.playRatingsTotal} ratings`,
       cls: 'text-danger',
     },
   ];
